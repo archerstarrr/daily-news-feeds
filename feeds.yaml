@@ -1,8 +1,9 @@
 # 每日十条精选新闻 · RSS 源清单
 # 只收名单内媒体的官方 RSS。每条：source 媒体名，region 地区，url 地址。
 # 抓不到的源会记在 data/status.json，修好或删掉即可。
-# 没有官方 RSS 的（AP、Reuters、加拿大通讯社、AFP、澎湃、第一财经、21世纪经济报道、光明日报、经济日报等）
-# 由每日任务用网页搜索补充；AP/CP/AFP 的通稿也常出现在下面各家的源里。
+# 没有可用 RSS 的媒体由每日任务用网页搜索补充（清单见 README）；AP/CP/AFP 的通稿也常出现在下面各家的源里。
+# 2026-12-06 第一次运行后删掉：National Post、Financial Post（拒绝程序访问）、USA Today、中国日报、共同社（地址失效），
+# WSJ、新华社、人民日报、环球时报、NHK（RSS 已停更，最新一条是几个月甚至几年前）。
 
 feeds:
   # ---------- 加拿大 ----------
@@ -19,8 +20,6 @@ feeds:
   - {source: The Globe and Mail, region: 加拿大, url: "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/world/"}
   - {source: The Globe and Mail, region: 加拿大, url: "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/"}
   - {source: Toronto Star, region: 加拿大, url: "https://www.thestar.com/search/?f=rss&t=article&c=news*&l=50&s=start_time&sd=desc"}
-  - {source: National Post, region: 加拿大, url: "https://nationalpost.com/feed"}
-  - {source: Financial Post, region: 加拿大, url: "https://financialpost.com/feed"}
   - {source: CityNews, region: 加拿大, url: "https://toronto.citynews.ca/feed/"}
 
   # ---------- 美国 ----------
@@ -31,11 +30,6 @@ feeds:
   - {source: Washington Post, region: 美国, url: "https://feeds.washingtonpost.com/rss/world"}
   - {source: Washington Post, region: 美国, url: "https://feeds.washingtonpost.com/rss/national"}
   - {source: Washington Post, region: 美国, url: "https://feeds.washingtonpost.com/rss/politics"}
-  - {source: WSJ, region: 美国, url: "https://feeds.a.dj.com/rss/RSSWorldNews.xml"}
-  - {source: WSJ, region: 美国, url: "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml"}
-  - {source: WSJ, region: 美国, url: "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"}
-  - {source: USA Today, region: 美国, url: "https://rssfeeds.usatoday.com/UsatodaycomNation-TopStories"}
-  - {source: USA Today, region: 美国, url: "https://rssfeeds.usatoday.com/UsatodaycomWorld-TopStories"}
   - {source: Bloomberg, region: 美国, url: "https://feeds.bloomberg.com/markets/news.rss"}
   - {source: Bloomberg, region: 美国, url: "https://feeds.bloomberg.com/politics/news.rss"}
   - {source: Bloomberg, region: 美国, url: "https://feeds.bloomberg.com/technology/news.rss"}
@@ -60,19 +54,10 @@ feeds:
   - {source: Axios, region: 美国, url: "https://api.axios.com/feed/"}
 
   # ---------- 中国 ----------
-  - {source: 新华社, region: 中国, url: "https://english.news.cn/rss/worldrss.xml"}
-  - {source: 新华社, region: 中国, url: "https://english.news.cn/rss/chinarss.xml"}
-  - {source: 人民日报, region: 中国, url: "http://www.people.com.cn/rss/politics.xml"}
-  - {source: 人民日报, region: 中国, url: "http://www.people.com.cn/rss/world.xml"}
-  - {source: 人民日报, region: 中国, url: "http://www.people.com.cn/rss/finance.xml"}
   - {source: CGTN, region: 中国, url: "https://www.cgtn.com/subscribe/rss/section/china.xml"}
   - {source: CGTN, region: 中国, url: "https://www.cgtn.com/subscribe/rss/section/world.xml"}
-  - {source: 中国日报, region: 中国, url: "https://www.chinadaily.com.cn/rss/china_rss.xml"}
-  - {source: 中国日报, region: 中国, url: "https://www.chinadaily.com.cn/rss/world_rss.xml"}
-  - {source: 中国日报, region: 中国, url: "https://www.chinadaily.com.cn/rss/bizchina_rss.xml"}
   - {source: 中新社, region: 中国, url: "https://www.chinanews.com.cn/rss/scroll-news.xml"}
   - {source: 中新社, region: 中国, url: "https://www.chinanews.com.cn/rss/importnews.xml"}
-  - {source: 环球时报, region: 中国, url: "https://www.globaltimes.cn/rss/outbrain.xml"}
   - {source: 南华早报, region: 中国, url: "https://www.scmp.com/rss/4/feed"}
   - {source: 南华早报, region: 中国, url: "https://www.scmp.com/rss/91/feed"}
   - {source: 南华早报, region: 中国, url: "https://www.scmp.com/rss/92/feed"}
@@ -97,10 +82,6 @@ feeds:
   - {source: Euronews, region: 欧洲, url: "https://www.euronews.com/rss?format=mrss&level=theme&name=news"}
 
   # ---------- 日韩 ----------
-  - {source: NHK, region: 日韩, url: "https://www3.nhk.or.jp/rss/news/cat0.xml"}
-  - {source: NHK, region: 日韩, url: "https://www3.nhk.or.jp/rss/news/cat6.xml"}
-  - {source: 共同社, region: 日韩, url: "https://english.kyodonews.net/rss/news.xml"}
-  - {source: 共同社, region: 日韩, url: "https://english.kyodonews.net/feed/"}
   - {source: 日经亚洲, region: 日韩, url: "https://asia.nikkei.com/rss/feed/nar"}
   - {source: The Japan Times, region: 日韩, url: "https://www.japantimes.co.jp/feed/"}
   - {source: 韩联社, region: 日韩, url: "https://en.yna.co.kr/RSS/news.xml"}
