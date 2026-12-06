@@ -1,0 +1,106 @@
+# 每日十条精选新闻 · RSS 源清单
+# 只收名单内媒体的官方 RSS。每条：source 媒体名，region 地区，url 地址。
+# 抓不到的源会记在 data/status.json，修好或删掉即可。
+# 没有官方 RSS 的（AP、Reuters、加拿大通讯社、AFP、澎湃、第一财经、21世纪经济报道、光明日报、经济日报等）
+# 由每日任务用网页搜索补充；AP/CP/AFP 的通稿也常出现在下面各家的源里。
+
+feeds:
+  # ---------- 加拿大 ----------
+  - {source: CBC, region: 加拿大, url: "https://www.cbc.ca/webfeed/rss/rss-topstories"}
+  - {source: CBC, region: 加拿大, url: "https://www.cbc.ca/webfeed/rss/rss-canada"}
+  - {source: CBC, region: 加拿大, url: "https://www.cbc.ca/webfeed/rss/rss-world"}
+  - {source: CBC, region: 加拿大, url: "https://www.cbc.ca/webfeed/rss/rss-business"}
+  - {source: CBC, region: 加拿大, url: "https://www.cbc.ca/webfeed/rss/rss-canada-toronto"}
+  - {source: Radio-Canada, region: 加拿大, url: "https://ici.radio-canada.ca/rss/4159"}
+  - {source: CTV News, region: 加拿大, url: "https://www.ctvnews.ca/rss/ctvnews-ca-top-stories-public-rss-1.822009"}
+  - {source: Global News, region: 加拿大, url: "https://globalnews.ca/feed/"}
+  - {source: The Globe and Mail, region: 加拿大, url: "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/"}
+  - {source: The Globe and Mail, region: 加拿大, url: "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/world/"}
+  - {source: The Globe and Mail, region: 加拿大, url: "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/"}
+  - {source: Toronto Star, region: 加拿大, url: "https://www.thestar.com/search/?f=rss&t=article&c=news*&l=50&s=start_time&sd=desc"}
+  - {source: National Post, region: 加拿大, url: "https://nationalpost.com/feed"}
+  - {source: Financial Post, region: 加拿大, url: "https://financialpost.com/feed"}
+  - {source: CityNews, region: 加拿大, url: "https://toronto.citynews.ca/feed/"}
+
+  # ---------- 美国 ----------
+  - {source: NYT, region: 美国, url: "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"}
+  - {source: NYT, region: 美国, url: "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"}
+  - {source: NYT, region: 美国, url: "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"}
+  - {source: NYT, region: 美国, url: "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml"}
+  - {source: Washington Post, region: 美国, url: "https://feeds.washingtonpost.com/rss/world"}
+  - {source: Washington Post, region: 美国, url: "https://feeds.washingtonpost.com/rss/national"}
+  - {source: Washington Post, region: 美国, url: "https://feeds.washingtonpost.com/rss/politics"}
+  - {source: WSJ, region: 美国, url: "https://feeds.a.dj.com/rss/RSSWorldNews.xml"}
+  - {source: WSJ, region: 美国, url: "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml"}
+  - {source: WSJ, region: 美国, url: "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"}
+  - {source: USA Today, region: 美国, url: "https://rssfeeds.usatoday.com/usatoday-NewsTopStories"}
+  - {source: Bloomberg, region: 美国, url: "https://feeds.bloomberg.com/markets/news.rss"}
+  - {source: Bloomberg, region: 美国, url: "https://feeds.bloomberg.com/politics/news.rss"}
+  - {source: Bloomberg, region: 美国, url: "https://feeds.bloomberg.com/technology/news.rss"}
+  - {source: CNN, region: 美国, url: "http://rss.cnn.com/rss/edition.rss"}
+  - {source: CNN, region: 美国, url: "http://rss.cnn.com/rss/edition_world.rss"}
+  - {source: NBC, region: 美国, url: "https://feeds.nbcnews.com/nbcnews/public/news"}
+  - {source: ABC, region: 美国, url: "https://abcnews.go.com/abcnews/topstories"}
+  - {source: ABC, region: 美国, url: "https://abcnews.go.com/abcnews/internationalheadlines"}
+  - {source: CBS, region: 美国, url: "https://www.cbsnews.com/latest/rss/main"}
+  - {source: CBS, region: 美国, url: "https://www.cbsnews.com/latest/rss/world"}
+  - {source: Fox News, region: 美国, url: "https://moxie.foxnews.com/google-publisher/latest.xml"}
+  - {source: Fox News, region: 美国, url: "https://moxie.foxnews.com/google-publisher/world.xml"}
+  - {source: NPR, region: 美国, url: "https://feeds.npr.org/1001/rss.xml"}
+  - {source: NPR, region: 美国, url: "https://feeds.npr.org/1004/rss.xml"}
+  - {source: NPR, region: 美国, url: "https://feeds.npr.org/1006/rss.xml"}
+  - {source: PBS NewsHour, region: 美国, url: "https://www.pbs.org/newshour/feeds/rss/headlines"}
+  - {source: CNBC, region: 美国, url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"}
+  - {source: CNBC, region: 美国, url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100727362"}
+  - {source: CNBC, region: 美国, url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910"}
+  - {source: Los Angeles Times, region: 美国, url: "https://www.latimes.com/world-nation/rss2.0.xml"}
+  - {source: Politico, region: 美国, url: "https://rss.politico.com/politics-news.xml"}
+  - {source: Axios, region: 美国, url: "https://api.axios.com/feed/"}
+
+  # ---------- 中国 ----------
+  - {source: 新华社, region: 中国, url: "https://english.news.cn/rss/worldrss.xml"}
+  - {source: 新华社, region: 中国, url: "https://english.news.cn/rss/chinarss.xml"}
+  - {source: 人民日报, region: 中国, url: "http://www.people.com.cn/rss/politics.xml"}
+  - {source: 人民日报, region: 中国, url: "http://www.people.com.cn/rss/world.xml"}
+  - {source: 人民日报, region: 中国, url: "http://www.people.com.cn/rss/finance.xml"}
+  - {source: CGTN, region: 中国, url: "https://www.cgtn.com/subscribe/rss/section/china.xml"}
+  - {source: CGTN, region: 中国, url: "https://www.cgtn.com/subscribe/rss/section/world.xml"}
+  - {source: 中国日报, region: 中国, url: "http://www.chinadaily.com.cn/rss/china_rss.xml"}
+  - {source: 中国日报, region: 中国, url: "http://www.chinadaily.com.cn/rss/world_rss.xml"}
+  - {source: 中国日报, region: 中国, url: "http://www.chinadaily.com.cn/rss/bizchina_rss.xml"}
+  - {source: 中新社, region: 中国, url: "https://www.chinanews.com.cn/rss/scroll-news.xml"}
+  - {source: 中新社, region: 中国, url: "https://www.chinanews.com.cn/rss/importnews.xml"}
+  - {source: 环球时报, region: 中国, url: "https://www.globaltimes.cn/rss/outbrain.xml"}
+  - {source: 财新, region: 中国, url: "https://www.caixinglobal.com/rss/"}
+  - {source: 南华早报, region: 中国, url: "https://www.scmp.com/rss/4/feed"}
+  - {source: 南华早报, region: 中国, url: "https://www.scmp.com/rss/91/feed"}
+  - {source: 南华早报, region: 中国, url: "https://www.scmp.com/rss/92/feed"}
+
+  # ---------- 欧洲 ----------
+  - {source: BBC, region: 欧洲, url: "https://feeds.bbci.co.uk/news/rss.xml"}
+  - {source: BBC, region: 欧洲, url: "https://feeds.bbci.co.uk/news/world/rss.xml"}
+  - {source: BBC, region: 欧洲, url: "https://feeds.bbci.co.uk/news/business/rss.xml"}
+  - {source: BBC, region: 欧洲, url: "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"}
+  - {source: BBC 中文, region: 欧洲, url: "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml"}
+  - {source: Guardian, region: 欧洲, url: "https://www.theguardian.com/world/rss"}
+  - {source: Guardian, region: 欧洲, url: "https://www.theguardian.com/international/rss"}
+  - {source: Guardian, region: 欧洲, url: "https://www.theguardian.com/business/rss"}
+  - {source: Guardian, region: 欧洲, url: "https://www.theguardian.com/science/rss"}
+  - {source: Financial Times, region: 欧洲, url: "https://www.ft.com/rss/home"}
+  - {source: Financial Times, region: 欧洲, url: "https://www.ft.com/world?format=rss"}
+  - {source: The Economist, region: 欧洲, url: "https://www.economist.com/the-world-this-week/rss.xml"}
+  - {source: The Economist, region: 欧洲, url: "https://www.economist.com/international/rss.xml"}
+  - {source: 德国之声, region: 欧洲, url: "https://rss.dw.com/rdf/rss-en-all"}
+  - {source: 德国之声, region: 欧洲, url: "https://rss.dw.com/rdf/rss-chi-all"}
+  - {source: France 24, region: 欧洲, url: "https://www.france24.com/en/rss"}
+  - {source: Euronews, region: 欧洲, url: "https://www.euronews.com/rss?format=mrss&level=theme&name=news"}
+
+  # ---------- 日韩 ----------
+  - {source: NHK, region: 日韩, url: "https://www3.nhk.or.jp/rss/news/cat0.xml"}
+  - {source: NHK, region: 日韩, url: "https://www3.nhk.or.jp/rss/news/cat6.xml"}
+  - {source: 共同社, region: 日韩, url: "https://english.kyodonews.net/rss/all.xml"}
+  - {source: 日经亚洲, region: 日韩, url: "https://asia.nikkei.com/rss/feed/nar"}
+  - {source: The Japan Times, region: 日韩, url: "https://www.japantimes.co.jp/feed/"}
+  - {source: 韩联社, region: 日韩, url: "https://en.yna.co.kr/RSS/news.xml"}
+  - {source: The Korea Herald, region: 日韩, url: "https://www.koreaherald.com/common/rss_xml.php?ct=102"}
+  - {source: KBS, region: 日韩, url: "https://world.kbs.co.kr/rss/rss_news.htm?lang=e"}
