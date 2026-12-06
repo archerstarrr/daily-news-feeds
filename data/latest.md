@@ -1,7 +1,7 @@
 # 过去 24 小时 RSS 汇总
-更新：2026-12-06 18:16（多伦多，按 UTC-5 显示）· 共 853 条 · 源 80/90 正常
+更新：2026-12-06 18:17（多伦多，按 UTC-5 显示）· 共 996 条 · 源 83/92 正常
 
-## 加拿大（138）
+## 加拿大（230）
 ### CBC
 - 12-06 18:03 [These Kyiv students are learning without power in an underground shelter](https://www.cbc.ca/news/world/ukraine-war-school-9.7450286?cmp=rss)
   As Russia intensifies its attacks on Kyiv, students are being forced to spend more time sheltering — and trying to study — in underground classrooms.
@@ -54,6 +54,190 @@
   Canada has won its third CONCACAF W Championship with a 3-1 victory over Jamaica on Saturday in Houston.
 - 12-05 19:04 [Music icon Shania Twain performing opening anthem for Hockey Night in Canada’s PWHL games](https://www.cbc.ca/sports/hockey/pwhl/shania-twain-hockey-night-in-canada-opening-anthem-9.7449761?cmp=rss)
   For each of Hockey Night’s eight PWHL broadcasts this season, the opening anthem will feature global country music superstar and Timmins, Ont., native Shania Twain singing her 1991 hit single Man! I Feel Like A Woman!
+### CTV News
+- 12-06 22:10 [‘We’re here for the team’: Ottawa Charge fans embrace new home at Canadian Tire Centre](https://www.ctvnews.ca/ottawa/article/were-here-for-the-team-ottawa-charge-fans-embrace-new-home-at-canadian-tire-centre/)
+  The Charge opened their fourth Professional Women’s Hockey League (PWHL) season Sunday afternoon in front of a franchise-record home opener crowd of 10,608 fans at the Canadian Tire Centre, falling 3-2 in overtime to the Toronto Sceptres.
+- 12-06 21:57 [Holiday portrait event returns to Downtown Eastside](https://www.ctvnews.ca/vancouver/article/holiday-portrait-event-returns-to-downtown-eastside/)
+  The inside of Union Gospel Mission was lit up by camera flashes Saturday when residents of the Downtown Eastside gathered for an annual holiday portrait event.
+- 12-06 21:56 [Scottie Scheffler ends the year with another win in the Bahamas as Tiger finishes last](https://www.ctvnews.ca/sports/article/scottie-scheffler-ends-the-year-with-another-win-in-the-bahamas-as-tiger-finishes-last/)
+  The return of Tiger Woods ended with a reminder that Scottie Scheffler never goes away. Scheffler was better than ever Sunday in the Hero World Challenge when he closed with an 8-under 64 for a two-shot victory in the Bahamas.
+- 12-06 21:56 [Dalton nets OT winner to lift Sceptres past Ottawa Charge 3-2](https://www.ctvnews.ca/ottawa/article/dalton-nets-ot-winner-to-lift-sceptres-past-ottawa-charge-3-2/)
+  Claire Dalton scored the game winner 49 seconds into overtime to lead the Toronto Sceptres to a 3-2 win over the Ottawa Charge in their season opener Sunday afternoon.
+- 12-06 21:40 [Eastbound Trans-Canada reopens following hours-long closure](https://www.ctvnews.ca/winnipeg/article/eastbound-trans-canada-closed-due-to-multi-vehicle-collision/)
+  Eastbound lanes of Trans-Canada Highway have reopened after an hours-long closure due to a multi-vehicle collision.
+- 12-06 21:39 [A man dressed as Santa takes on a marathon piano playing challenge to break world record](https://www.ctvnews.ca/lifestyle/article/a-man-dressed-as-santa-takes-on-a-marathon-piano-playing-challenge-to-break-world-record/)
+  Working as Santa Claus in a mall can be hard work — especially if you’re playing the piano almost continuously for a week in a bid to break a world record.
+- 12-06 21:37 [U.S. military kills 2 in strike on alleged drug boat in Caribbean](https://www.ctvnews.ca/world/article/us-military-kills-2-in-strike-on-alleged-drug-boat-in-caribbean/)
+  The U.S. military said Sunday it blew up a boat accused of smuggling drugs in the Caribbean Sea, killing two people as the Trump administration wages a campaign against suspected drug traffickers in Latin America.
+- 12-06 21:27 [Operations suspended at Canadian mine in Pakistan after militant attack](https://www.ctvnews.ca/world/article/operations-suspended-at-canadian-mine-in-pakistan-after-militant-attack/)
+  Canadian mining company Barrick suspended all operations at its Reko Diq copper and gold project in southwestern Pakistan after a group of militants killed eight hostages, including an Australian and two South Africans, as authorities Sunday mulled how to further beef up security in the region and elsewhere in the country.
+- 12-06 21:18 [Tehran is still bustling, but the cost of war is everywhere](https://www.ctvnews.ca/world/article/tehran-is-still-bustling-but-the-cost-of-war-is-everywhere/)
+  For the capital of a country at war, Tehran feels very much alive. From early morning, traffic is bumper-to-bumper and the deafening sound of drilling from construction sites reverberates through the streets. At midnight, garbage trucks rumble through narrow alleyways on their nightly rounds.
+- 12-06 21:18 [Federal minister approves army support for Nunavut power outage response](https://www.ctvnews.ca/canada/article/federal-minister-approves-army-support-for-nunavut-power-outage-response/)
+  Canadian Armed Forces members are being deployed to Nunavut’s remote community of Rankin Inlet as it deals with the aftermath of a string of power outages.
+- 12-06 21:15 [Canadian man missing for days in Latvia found dead in Riga canal: state police](https://www.ctvnews.ca/canada/article/canadian-man-missing-for-days-in-latvia-found-dead-in-riga-canal-state-police/)
+  Latvia’s state police say a Canadian citizen who went missing in the country’s capital last week was found dead in a city canal.
+- 12-06 21:13 [9th annual Pure Country Diaper Drive-By aims for 1,200 cases](https://www.ctvnews.ca/northern-ontario/article/9th-annual-pure-country-diaper-drive-by-aims-for-1200-cases/)
+  Pure Country's 9th annual Diaper Drive for the Pregnancy Care Centre and Infant Food Bank runs three times at the New Sudbury Centre this week, collecting diapers, wipes and cash toward a goal of 1,200 cases. (Supplied/Pure Country 91.7)
+- 12-06 21:13 [Israel’s Eisenkot says he has formed a new government for parliament approval](https://www.ctvnews.ca/world/article/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval/)
+  Israeli opposition leader Gadi Eisenkot has until midnight to cobble together a coalition government if he wants to wrest power from Benjamin Netanyahu, the longest-serving prime minister in Israel’s history.
+- 12-06 20:59 [2 in custody in connection with firearms complaint Saturday night at Crossiron Mills Mall](https://www.ctvnews.ca/calgary/article/2-in-custody-in-connection-with-firearms-complaint-saturday-night-at-crossiron-mills-mall/)
+  Charges are pending against two people in connection with a firearms complaint Saturday night at Crossiron Mills Mall.
+- 12-06 20:58 [F-16 crashed in the Mideast after ‘incorrect targeting’ by another U.S. aircraft, military says](https://www.ctvnews.ca/world/mideast-conflict/article/f-16-crashed-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft-military-says/)
+  The U.S. military said Sunday that an F-16 fighter jet went down in the Middle East two days ago after “incorrect targeting” by another American aircraft and the pilot made an emergency ejection.
+- 12-06 20:48 [Pearl Harbor sailor laid to rest alongside sister nearly 85 years after his death](https://www.ctvnews.ca/world/article/pearl-harbor-sailor-laid-to-rest-alongside-sister-nearly-85-years-after-his-death/)
+  Nearly 85 years after a sailor was killed during the attack on Pearl Harbor, he was laid to rest alongside his sister at Graceland Lutheran Cemetery in Blanchardville on Dec. 1.
+- 12-06 20:47 [Two people with life-threatening injuries after fire in northeast London](https://www.ctvnews.ca/london/article/two-people-with-life-threatening-injuries-after-fire-in-northeast-london/)
+  Two people have been sent to hospital with life threatening injuries after an overnight fire in northeast London, Ont.
+- 12-06 20:46 [Ceremonies mark 109th anniversary of the Halifax Explosion](https://www.ctvnews.ca/atlantic/nova-scotia/article/ceremonies-mark-109th-anniversary-of-the-halifax-explosion/)
+  Dozens of people took part in ceremonies in Halifax and Dartmouth on Sunday, marking the 109th anniversary of the Halifax Explosion.
+- 12-06 20:45 [‘The smiles are incredible’: MacEwan hosts accessible Christmas party](https://www.ctvnews.ca/edmonton/article/the-smiles-are-incredible-macewan-hosts-accessible-christmas-party/)
+  MacEwan University decked the halls Sunday afternoon for Albertans with disabilities and their loved ones.
+- 12-06 20:43 [Ukraine army chief says battlefield losses fell 25 per cent after reinforcement changes](https://www.ctvnews.ca/world/russia-ukraine-war/article/ukraine-army-chief-says-battlefield-losses-fell-25-per-cent-after-reinforcement-changes/)
+  The head of Ukraine’s army said Sunday the country has reduced battlefield losses and stabilized parts of the front, while acknowledging that the embattled eastern Ukrainian city of Kostiantynivka remains the most difficult battleground.
+- 12-06 20:43 [Bereaved families hang ornaments on Angel Tree in Victoria Park](https://www.ctvnews.ca/london/article/bereaved-families-hang-ornaments-on-angel-tree-in-victoria-park/)
+  Dozens of bereaved families gathered Sunday morning at the Tree of Remembrance in Victoria Park.
+- 12-06 20:42 [Duhaime says Quebec bill to freeze MNA salaries doesn’t go far enough](https://www.ctvnews.ca/montreal/article/duhaime-says-quebec-bill-to-freeze-mna-salaries-doesnt-go-far-enough/)
+  Conservative Leader Éric Duhaime is calling on Premier Paul St-Pierre Plamondon to amend his bill freezing MNA salaries, arguing that it does not go far enough, particularly regarding the salaries of state-owned enterprise executives.
+- 12-06 20:38 [Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South](https://www.ctvnews.ca/climate-and-environment/article/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south/)
+  A tornado whipped through a small city in northwestern Arkansas early Sunday, tearing apart buildings, knocking down power lines and leaving more than two dozen people injured.
+- 12-06 20:38 [Saskatchewan child shot and killed in Esterhazy](https://www.ctvnews.ca/regina/article/saskatchewan-child-shot-and-killed-in-esterhazy/)
+  A young child has been shot and killed by their relative in Esterhazy, according to Saskatchewan RCMP.
+- 12-06 20:25 [Bode Laylin fires the goal that triggers the final teddy bear toss at Saddledome](https://www.ctvnews.ca/calgary/article/bode-laylin-fires-the-goal-that-triggers-the-final-teddy-bear-toss-at-saddledome/)
+  It didn’t take long for the teddy bears to rain down on the ice one final time at the Saddledome Sunday afternoon.
+- 12-06 20:24 [‘Strong wind gusts’ expected in Niagara Region starting Sunday evening and into Monday morning: Environment Canada](https://www.ctvnews.ca/toronto/local/niagara/article/strong-wind-gusts-expected-in-niagara-region-starting-sunday-evening-and-into-monday-morning-environment-canada/)
+  Parts of Niagara Region are under a special weather statement amid reports of “strong wind gusts” starting tonight and heading into Monday morning, Environment Canada says.
+- 12-06 20:22 [Pats lose to Blades in Saturday shootout](https://www.ctvnews.ca/regina/article/pats-lose-to-blades-in-saturday-shootout/)
+  The Regina Pats lost to the Saskatoon Blades on Saturday night in a shootout at the Brand Centre.
+- 12-06 20:22 [Montreal region under wind warning](https://www.ctvnews.ca/montreal/article/montreal-region-under-wind-warning/)
+  Parts of southern Quebec, including the Montreal area, are under a wind warning.
+- 12-06 20:17 [Security experts warn criminals might be selecting homes to rob from real estate listings](https://www.ctvnews.ca/business/real-estate/article/online-real-estate-listing-can-give-criminals-a-blueprint-to-break-into-your-home/)
+  If you look at the for-sale listing online, you can virtually walk through the property, view high-end finishings, locate the home’s security motion sensors, entranceways, and windows.
+- 12-06 20:10 [Top stories of the week: Taxi driver sues after Kitchener overpass car launching, Guelph teen with invasive disease, and a Cambridge vice-principal pleads guilty to luring](https://www.ctvnews.ca/kitchener/article/top-stories-of-the-week-taxi-driver-sues-after-kitchener-overpass-car-launching-guelph-teen-with-invasive-disease-and-a-cambridge-vice-principal-pleads-guilty-to-luring/)
+  A taxi driver launched legal action after his cab went over the edge of a Kitchener overpass, public health warns of a Guelph teen with invasive meningococcal disease, and a Cambridge vice-principal pleads guilty to luring a 14-year-old girl
+- 12-06 20:05 [Victoire cap banner-raising night with win over Havoc: 'Gives you goosebumps'](https://www.ctvnews.ca/montreal/article/victoire-cap-banner-raising-night-with-win-over-havoc-gives-you-goosebumps/)
+  The Victoire celebrated their championship season with a banner-raising ceremony Saturday night, capping the occasion with a 1-0 win over the expansion Hamilton Havoc.
+- 12-06 20:04 [72-year-old woman dead after crash in north Edmonton](https://www.ctvnews.ca/edmonton/article/72-year-old-woman-dead-after-crash-in-north-edmonton/)
+  A woman is dead after being hit by a car while crossing 167 Avenue near 97 Street on Sunday morning.
+- 12-06 19:55 [Ministry of Labour investigating after worker injured at Creighton Mine](https://www.ctvnews.ca/northern-ontario/article/ministry-of-labour-investigating-after-worker-injured-at-creighton-mine/)
+  Ontario's Ministry of Labour is investigating after a worker was injured at Sudbury's Creighton Mine on Dec. 1. An inspector issued one health and safety order to Vale Canada and the investigation is ongoing.
+- 12-06 19:30 [5 children killed as heavy rains in Ecuador unleash landslide and floods](https://www.ctvnews.ca/climate-and-environment/article/5-children-killed-as-heavy-rains-in-ecuador-unleash-landslide-and-floods/)
+  A landslide in northwest Ecuador killed at least five children from the same family as heavy rains pelted the area, authorities said Sunday.
+- 12-06 19:30 [Sensory friendly teddy-bear toss gives everyone the chance to enjoy popular tradition](https://www.ctvnews.ca/calgary/article/sensory-friendly-teddy-bear-toss-gives-everyone-the-chance-to-enjoy-popular-tradition/)
+  The Calgary Hitmen’s annual Teddy Bear Toss taking place Sunday afternoon at the Saddledome, but the Calgary North Stars hosted a preview of sorts Sunday morning at Max Bell arena.
+- 12-06 19:29 [Alberta premier defends daylight saving time despite concerns about dark mornings](https://www.ctvnews.ca/calgary/article/alberta-premier-defends-daylight-savings-time-despite-concerns-about-dark-mornings/)
+  The Alberta premier says she loves being on daylight savings time.
+- 12-06 19:27 [67-year-old N.B. man ran seven marathons in seven days on seven continents](https://www.ctvnews.ca/atlantic/new-brunswick/article/67-year-old-nb-man-ran-seven-marathons-in-seven-days-on-seven-continents/)
+  A 67-year-old New Brunswick man ran seven marathons in seven days last month, accomplishing a feat of endurance he once thought to be impossible for someone his age.
+- 12-06 19:27 [Calgary’s Ingrid Wilm earns individual, relay bronze at short course swimming worlds](https://www.ctvnews.ca/calgary/article/calgarys-ingrid-wilm-earns-individual-relay-bronze-at-short-course-swimming-worlds/)
+  Canada’s Ingrid Wilm picked up a bronze medal in the women’s 200-metre backstroke on Sunday at the short course swimming world championships.
+- 12-06 19:27 [Andreescu leads Toronto North over New York Empire in World Team Tennis](https://www.ctvnews.ca/toronto/sports/article/andreescu-leads-toronto-north-over-new-york-empire-in-world-team-tennis/)
+  Bianca Andreescu won twice Saturday as the Toronto North Racquet Club team beat New York Empire 4-1 in World Team Tennis action on Saturday at Coca-Cola Coliseum.
+- 12-06 19:26 [One of two men wanted in Perth homicide arrested in Ottawa](https://www.ctvnews.ca/ottawa/article/one-of-two-men-wanted-in-perth-homicide-arrested-in-ottawa/)
+  Ontario Provincial Police say one of two men wanted for first-degree murder in relation to the death of a man in Perth in April has been arrested following a months-long search.
+- 12-06 19:23 [‘It’s time to step aside’: Peter Guthrie passes Tory Party torch, won’t seek reelection](https://www.ctvnews.ca/calgary/article/its-time-to-step-aside-peter-guthrie-passes-tory-party-torch-wont-seek-reelection/)
+  Peter Guthrie has stepped down as leader of the Progressive Tory Party of Alberta.
+- 12-06 19:20 [Gostisbehere scores power-play winner in OT to lift Hurricanes over Maple Leafs 4-3](https://www.ctvnews.ca/toronto/sports/article/gostisbehere-scores-power-play-winner-in-ot-to-lift-hurricanes-over-maple-leafs-4-3/)
+  Shayne Gostisbehere scored a power-play goal 1:49 into overtime to lift the Carolina Hurricanes past the Toronto Maple Leafs 4-3 on Saturday night.
+- 12-06 19:16 [1 person critical following crash in Vaughan](https://www.ctvnews.ca/toronto/article/1-person-critical-following-crash-in-vaughan/)
+  One person is fighting for their life following a collision on Sunday afternoon in Vaughan.
+- 12-06 19:15 [Key Man City leadership figures implicated in scandal as Premier League releases 958-page ruling](https://www.ctvnews.ca/sports/article/key-man-city-leadership-figures-implicated-in-scandal-as-premier-league-releases-958-page-ruling/)
+  Key figures in Manchester City’s leadership including chairman Khaldoon Al Mubarak and chief executive Ferran Soriano knew about a scheme to artificially inflate revenues that is at the heart of a financial scandal embroiling the English soccer club, an investigatory panel has ruled in a 958-page dossier published by the Premier League on Sunday.
+- 12-06 19:03 [Windsor-Essex gambling treatment numbers climb as calls grow for ad restrictions](https://www.ctvnews.ca/london/article/windsor-essex-gambling-treatment-numbers-climb-as-calls-grow-for-ad-restrictions/)
+  A growing number of people in Windsor-Essex are seeking treatment for gambling addictions as the prevalence of online betting advertisements comes under the microscope.
+- 12-06 19:02 [A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise](https://www.ctvnews.ca/world/mideast-conflict/article/a-skyscraper-in-saudi-arabias-capital-is-hit-by-iran-backed-houthis-as-regional-tensions-rise/)
+  A skyscraper in Saudi Arabia’s capital was hit Sunday by Iran-backed Houthis based in neighbouring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.
+- 12-06 18:57 [Toy Mountain takes over CF Polo Park](https://www.ctvnews.ca/winnipeg/article/toy-mountain-takes-over-cf-polo-park/)
+  This year’s Toy Mountain holiday drive has officially begun at CF Polo Park. The annual event supports the Salvation Army and helps bring holiday joy to kids and families.
+- 12-06 18:56 [Toronto conservation authority urges water safety amid rainy forecast](https://www.ctvnews.ca/toronto/local/article/toronto-conservation-authority-urges-water-safety-amid-rainy-forecast/)
+  Toronto and Region Conservation Authority is urging people to avoid riverbanks, shorelines and nearby trails as a weather system moves in that could bring up to 40 millimetres of rain in some areas by Monday.
+- 12-06 18:49 [Christmas festival in Moncton raises money for soldiers in Ukraine](https://www.ctvnews.ca/atlantic/new-brunswick/article/christmas-festival-in-moncton-raises-money-for-soldiers-in-ukraine/)
+  Ukrainians living in the Greater Moncton area celebrated Christmas on Sunday by helping their soldiers back home.
+- 12-06 18:48 [Three young people seriously injured in armed assault in Longueuil: police](https://www.ctvnews.ca/montreal/article/three-young-people-seriously-injured-in-armed-assault-in-longueuil-police/)
+  Three young people were seriously injured in an armed assault on Montreal’s South Shore on Friday night, according to police.
+- 12-06 18:46 [American choir’s rendition of 500-year-old Indian song in Swiss church racks up 4M views on YouTube](https://www.ctvnews.ca/world/article/american-choirs-rendition-of-500-year-old-indian-song-in-swiss-church-racks-up-4m-views-on-youtube/)
+  A recent YouTube video that racked up millions of views showed 12 tuxedo-clad Americans in an a cappella choir performing a song by a 15th century Hindu poet. They were standing under the ornate, baroque arches of a 1,000-year-old Swiss church in a small town along the Rhine river.
+- 12-06 18:32 [U.S. Senate Democratic leader Chuck Schumer won’t run in 2028, ending a career that’s shaped his party](https://www.ctvnews.ca/world/article/us-senate-democratic-leader-chuck-schumer-wont-run-in-2028/)
+  New York Sen. Chuck Schumer, after fending off a bid to oust him as the Democratic leader, will not seek reelection in 2028, making way for generational change after his decades-long run as a dominant force in the party.
+- 12-06 18:20 [Ceremonies honour the memory of the 14 victims of the Polytechnique attack, 37 years later](https://www.ctvnews.ca/montreal/article/ceremonies-honour-the-memory-of-the-14-victims-of-the-polytechnique-attack-37-years-later/)
+  White roses were laid outside a Montreal engineering school Sunday in memory of 14 women murdered 37 years ago, as the school’s president warned about the rise of misogyny among young people.
+- 12-06 18:19 [St. Thomas police investigate possible military ordnance discovery](https://www.ctvnews.ca/london/article/st-thomas-police-investigate-possible-military-ordnance-discovery/)
+  St. Thomas police have reopen King Street after investigating a possible discovery of what may be historical military ordnance.
+- 12-06 18:18 [Police investigate death in Huron-Kinloss](https://www.ctvnews.ca/kitchener/article/police-investigate-death-in-huron-kinloss/)
+  South Bruce OPP said officers were called to a property on Washington Street at about 9:20 a.m. Saturday where one person was found deceased.
+- 12-06 18:16 [Almost 7 years after his death, this World War II veteran now officially has a gravestone](https://www.ctvnews.ca/winnipeg/article/almost-7-years-after-his-death-this-world-war-ii-veteran-now-officially-has-a-gravestone/)
+  A World War II veteran now rests with a gravestone with his name instead of a number.
+- 12-06 18:04 [Pedestrian suffers life-threatening injuries in Kitchener collision: police](https://www.ctvnews.ca/kitchener/article/pedestrian-suffers-life-threatening-injuries-in-kitchener-collision-police/)
+  Police are asking anyone who witnessed the collision or has dashcam footage to contact the Traffic Services Unit at 519-570-9777, ext. 8856.
+- 12-06 18:02 [Canadian cheese recalled over potential health risk](https://www.ctvnews.ca/canada/article/fleurs-dail-cheese-recalled-over-listeria-risk/)
+  A garlic-flavoured cheese sold in Ontario and Quebec has been recalled over possible contamination with Listeria monocytogenes.
+- 12-06 18:01 [Shoreline conditions statement issued as strong winds approach](https://www.ctvnews.ca/windsor/article/shoreline-conditions-statement-issued-as-strong-winds-approach/)
+  A shoreline conditions statement is in effect for Pelee Island and parts of the Lake Erie shoreline as strong winds and rainfall are expected through Monday morning.
+- 12-06 17:57 [Winds could gust up to 80 km/h, Environment Canada says](https://www.ctvnews.ca/barrie/article/winds-could-gust-up-to-80-kmh-environment-canada-says/)
+  Environment Canada has issued a special weather statement for extra windy conditions for much of Simcoe County.
+- 12-06 17:46 [Pedestrian taken to hospital after being struck by vehicle in Blackburn Hamlet](https://www.ctvnews.ca/ottawa/article/pedestrian-taken-to-hospital-with-minor-injuries-after-being-struck-by-vehicle-in-blackburn-hamlet/)
+  A pedestrian was taken to the hospital with minor injuries after being struck by a vehicle in Blackburn Hamlet Sunday morning.
+- 12-06 17:40 [Barrie Transit drivers help to stuff their buses for worthy causes](https://www.ctvnews.ca/barrie/article/barrie-transit-drivers-help-to-stuff-their-buses-for-worthy-causes/)
+- 12-06 17:32 [‘We’re stuck doing a life sentence’: MADD joins police, sheriffs, RCMP at Stoney Trail checkstop](https://www.ctvnews.ca/calgary/article/were-stuck-doing-a-life-sentence-madd-joins-police-sheriffs-rcmp-at-stoney-trail-checkstop/)
+  Mothers Against Drunk Driving (MADD) Calgary joined police, RCMP and Alberta Sheriffs at a checkstop Saturday night to mark National Impaired Driving Prevention Day.
+- 12-06 17:21 [Man charged with impaired driving after pickup lands in ditch in rural south Ottawa](https://www.ctvnews.ca/ottawa/article/driver-injured-after-pickup-lands-in-ditch-in-rural-south-ottawa/)
+  Ottawa police say a man is facing impaired driving charges after his pickup truck swerved off the road in Ottawa’s rural south end on Saturday afternoon.
+- 12-06 16:52 [Elon Musk’s robot army would be his most ambitious plan yet. And maybe his biggest mistake](https://www.ctvnews.ca/sci-tech/article/elon-musks-robot-army-would-be-his-most-ambitious-plan-yet-and-maybe-his-biggest-mistake/)
+  Elon Musk is betting that the future of Tesla, the world’s most valuable automaker, will not be in cars. Instead, its growth will be tied to humanoid robots.
+- 12-06 16:33 [Driver slams into bakery and house in St. Thomas, narrowly missing gas meter](https://www.ctvnews.ca/london/article/driver-slams-into-bakery-and-house-in-st-thomas-narrowly-missing-gas-meter/)
+  Walt Schneider was watching the Toronto Maple Leafs game in his front room when heard the revving of a vehicle.
+- 12-06 16:27 [Police watchdog investigating after man injured during Chilliwack arrest](https://www.ctvnews.ca/vancouver/article/police-watchdog-investigating-after-man-injured-during-chilliwack-arrest/)
+  A man was injured during a “struggle” in Chilliwack involving police and a bystander Friday, according to the Independent Investigations Office of B.C.
+- 12-06 16:13 [Saskatoon firefighters respond to morning fire at office building](https://www.ctvnews.ca/saskatoon/article/saskatoon-firefighters-respond-to-morning-fire-at-office-building/)
+  Saskatoon fire crews responded to a blaze in a commercial office building Sunday morning.
+- 12-06 16:00 [78th annual CTV Lions Children’s Christmas Telethon raised funds for thousands of northeastern Ontario families](https://www.ctvnews.ca/northern-ontario/article/78th-annual-ctv-lions-childrens-christmas-telethon-raised-funds-for-thousands-of-northeastern-ontario-families/)
+  The 78th CTV Lions Children's Christmas Telethon raised $378,958, surpassing its $325,000 goal. More than 40 acts performed at Place des Arts as numerous cheques and pledge calls were taken at CTV Studios.
+- 12-06 15:59 [Multiple lanes blocked after three-vehicle crash in downtown Toronto](https://www.ctvnews.ca/toronto/article/multiple-lanes-blocked-after-three-vehicle-crash-in-downtown-toronto/)
+  Toronto police are investigating a three-vehicle collision in the city’s downtown core Sunday morning.
+- 12-06 15:55 [Danielle Smith offers to help Calgary lobby Ottawa for tariff relief on new C-Train cars](https://www.ctvnews.ca/calgary/article/danielle-smith-offers-to-help-calgary-lobby-ottawa-for-tariff-relief-on-new-c-train-cars/)
+  Premier Danielle Smith says the province can also flag to Ottawa the tariff issue Calgary faces with its C-Train order from an American supplier that was the city’s best option.
+- 12-06 14:51 [PQ backtracking on promise to suspend activities at Quebec office in Tel Aviv, QS says](https://www.ctvnews.ca/montreal/article/pq-backtracking-on-promise-to-suspend-activities-at-quebec-office-in-tel-aviv-qs-says/)
+  The new Parti Québécois (PQ) government is backtracking on its promise to suspend the activities of the Quebec office in Tel Aviv, according to Québec solidaire (QS).
+- 12-06 14:41 [Essa’s first red light camera in effect today. Here’s what you need to know](https://www.ctvnews.ca/barrie/article/essas-first-red-light-camera-in-effect-today-heres-what-you-need-to-know/)
+  The first red-light camera in Essa has been installed and fully operational as of Sunday.
+- 12-06 14:35 [Spanish police seize 98 ivory items advertised for sale online](https://www.ctvnews.ca/climate-and-environment/article/spanish-police-seize-98-ivory-items-advertised-for-sale-online/)
+  Spanish police have seized 98 elephant ivory items put up for sale online and are investigating two people suspected of trafficking in protected species, the Guardia Civil said on Sunday.
+- 12-06 14:34 [Algeria journalist sentenced after saying mosques are dangerous for children](https://www.ctvnews.ca/world/article/algeria-journalist-sentenced-after-saying-children-at-risk-at-mosques/)
+  An Algerian journalist was sentenced to a year’s prison for defamation on Sunday after she called mosques a “danger for children” where they risked sexual abuse.
+- 12-06 14:30 [‘It’s eye-opening’: Father-son team helping the homeless in Moncton](https://www.ctvnews.ca/atlantic/new-brunswick/article/its-eye-opening-father-son-team-helping-the-homeless-in-moncton/)
+  It was wet and cold Saturday night in Moncton, but that didn’t stop Chris and Cameron Erskine from bringing some warmth to people living on the streets.
+- 12-06 13:30 [‘Good luck, Houston’: Edmonton teen codes game inspired by Canada’s first spacewalk](https://www.ctvnews.ca/edmonton/article/good-luck-houston-edmonton-teen-codes-game-inspired-by-canadas-first-spacewalk/)
+  An Edmonton teenager has coded an out-of-this-world game as a tribute to Canada’s first-ever spacewalker.
+- 12-06 13:23 [Advocates sound alarm as misogynist views grow amid rise in Quebec femicides](https://www.ctvnews.ca/montreal/article/advocates-sound-alarm-as-misogynist-views-grow-amid-rise-in-quebec-femicides/)
+  Many people have grown bolder in expressing misogynistic views in a landscape where Quebec is recording a rise in the number of femicides, say advocates working with women affected by domestic violence.
+- 12-06 13:11 [Teenager dead after single-vehicle crash on Oneida Nation of the Thames](https://www.ctvnews.ca/london/article/serious-crash-in-southwold/)
+  Oneida Police and the Middlesex County OPP are investigating a fatal single vehicle crash on Oneida Nation of the Thames First Nation.
+- 12-06 11:33 [Spy agency employees complained to ombudsperson about open disrespect, harassment](https://www.ctvnews.ca/canada/article/spy-agency-employees-complained-to-ombudsperson-about-open-disrespect-harassment/)
+  Canadian Security Intelligence Service employees reported “systemic issues rooted in unprofessional conduct,” including open disrespect and dismissive communication that at times escalated to harassment or discrimination, says a new report by the spy service’s ombudsperson.
+- 12-06 11:12 [Cyclist taken to hospital after vehicle collision in downtown Toronto](https://www.ctvnews.ca/toronto/article/cyclist-taken-to-hospital-after-vehicle-collision-in-downtown-toronto/)
+  A cyclist has been rushed to hospital after being struck by a vehicle in downtown Toronto Sunday morning, police say.
+- 12-06 10:57 [NeeDoh advent calendars are among the most in-demand holiday gifts. This Toronto store decided to donate its entire supply](https://www.ctvnews.ca/toronto/article/needoh-advent-calendars-are-among-the-most-in-demand-holiday-gifts-this-toronto-store-decided-to-donate-its-entire-supply/)
+  A gift store in Toronto has taken on the season of giving literally by donating its limited supply of hard-to-get advent calendars to charity rather than cashing-in on their popularity from one of its thousands of interested customers.
+- 12-06 10:00 [Environment and Climate Change Minister won’t say whether Carney government will set new emissions targets](https://www.ctvnews.ca/politics/article/will-carney-government-ever-set-emissions-reduction-targets-minister-wont-say/)
+  Environment and Climate Change Minister Julie Dabrusin would not say whether the Liberals will set new benchmarks to measure emissions reduction progress ahead of 2050, after the federal government’s new climate plan, the “Net Zero Action Agenda,” abandons the 2030 emissions reduction target set under former prime minister Justin Trudeau.
+- 12-06 10:00 [‘We’re frustrated’: B.C.’s new premier wants Section 338 tariffs gone in any new U.S. deal](https://www.ctvnews.ca/politics/article/were-frustrated-bcs-new-premier-wants-section-338-tariffs-gone-in-any-new-us-deal/)
+  The new premier of B.C. says he wants to see U.S. President Donald Trump’s Section 338 tariffs gone in any new trade deal between Canada and American officials.
+- 12-06 01:34 [Are Christmas tree prices going up this year? Here’s what the experts say](https://www.ctvnews.ca/canada/article/are-christmas-tree-prices-going-up-this-year-heres-what-the-experts-say/)
+  It’s Rob Ammaturo’s favourite time of the year – not just because it’s leading up to Christmas, but because the first Saturday of December is usually the busiest time of the year for Christmas trees sales. His Thornhill On. business, Woodhill Garden Centre, is seeing a flurry of activity.
+- 12-05 23:52 ['There's just so much to be grateful for': PWHL rookies respect league's roots](https://www.ctvnews.ca/vancouver/article/theres-just-so-much-to-be-grateful-for-pwhl-rookies-respect-leagues-roots/)
+  Jules Constantinople’s teammates told her to expect a boisterous Vancouver Goldeneyes crowd when she stepped on the ice for her first PWHL game on Saturday.
+- 12-05 21:03 [Montreal protesters urge Quebec government to reopen immigration program](https://www.ctvnews.ca/montreal/article/hundreds-of-protesters-in-montreal-call-on-new-pq-government-to-reopen-peq-program/)
+  Nearly 300 people gathered in Montreal on Saturday to call on Quebec’s new Parti Québécois government to reopen a popular immigration program whose closure has left many immigrants facing an uncertain future in the province.
+- 12-05 20:10 [29-year-old man arrested in connection to fatal Kitchener shooting](https://www.ctvnews.ca/kitchener/article/29-year-old-man-arrested-in-connection-to-fatal-kitchener-shooting/)
+  On Friday, police arrested the 29-year-old in connection to the fatal shooting.
+- 12-05 19:51 [Winkler joins free youth transit program](https://www.ctvnews.ca/winnipeg/article/winkler-joins-free-youth-transit-program/)
+  Parents in Winkler, you may not have to drive your kids to places with the new free transit program.
+- 12-05 19:17 [Hepatitis B breakthrough offers hope of reducing liver cancer risk](https://www.ctvnews.ca/health/article/new-drug-could-change-how-hepatitis-b-is-treated-in-canada/)
+  Health Canada’s approval of a new hepatitis B treatment is raising hopes that some patients could achieve a functional cure after six months of therapy. A Toronto liver specialist says the breakthrough could reduce long-term complications, while questions remain about cost and access.
+- 12-05 19:13 [Manager says he hopes Canadian influencer detained in U.S will be home for Christmas](https://www.ctvnews.ca/canada/article/manager-says-he-hopes-canadian-influencer-detained-in-us-will-be-home-for-christmas/)
+  The manager of a Canadian social media influencer currently detained by U.S. Immigration and Customs Enforcement says they’re still searching for a lawyer and waiting for word on a court date.
+- 12-05 18:32 [A lifeline for young mothers: NDG organization seeks help to secure its future](https://www.ctvnews.ca/montreal/article/a-lifeline-for-young-mothers-ndg-organization-seeks-help-to-secure-its-future/)
+  Maison Elizabeth House launched a $6.5-million fundraising campaign to renovate its two buildings on Marlowe Avenue. So far, $2.1 million has been raised, leaving $4.4 million still needed to reach the target.
 ### CityNews
 - 12-06 16:28 [Advocates sound alarm as misogynist views grow amid rise in Quebec femicides](https://toronto.citynews.ca/2026/12/06/advocates-sound-alarm-as-misogynist-views-grow-amid-rise-in-quebec-femicides/)
   Many people have grown bolder in expressing misogynistic views in a landscape where Quebec is recording a rise in the number of femicides, say advocates working with women affected by domestic violence.
@@ -284,7 +468,7 @@
 - 12-05 22:40 [Mike Waltz vows to be a fighter for Trump as the next press secretary](https://www.thestar.com/news/world/united-states/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary/article_2b48c62a-3419-5e86-8800-507383842b9e.html)
   Trump picked Waltz as his national security adviser at the start of his second term, but his tenure was derailed when he accidentally added a journalist to a Signal chat about strikes on Houthi rebels.
 
-## 美国（265）
+## 美国（266）
 ### ABC
 - 12-06 17:02 [Israeli opposition leader Eisenkot says he's formed new government](https://abcnews.com/International/wireStory/israeli-opposition-leader-gadi-eisenkot-formed-new-government-138700480)
   Eisenkot has been putting together coalition aimed at unseating Netanyahu.
@@ -562,6 +746,8 @@
 ### Fox News
 - 12-07 05:00 [Corporate greed or DC red tape? What’s really driving retailers slashing American jobs and hiring overseas](https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas)
   Kroger is cutting 3,000 U.S. corporate roles while hiring in Bangalore, as Sen. Eric Schmitt blasts it and economists blame Washington's cost policies.
+- 12-06 18:00 [Deadly Seattle highway ambush puts purple Dodge Challenger at center of troopers’ search](https://www.foxnews.com/us/deadly-seattle-highway-ambush-purple-dodge-challenger-center-troopers-search)
+  One woman died and two were hurt when gunfire erupted in their car on a Seattle highway, and a purple Dodge Challenger sped off southbound, troopers say.
 - 12-06 17:43 [CIA chief warns Iran's IRGC could oust Mojtaba Khamenei as army, clerics rally behind him](https://www.foxnews.com/world/cia-chief-warns-irans-irgc-could-oust-mojtaba-khamenei-army-clerics-rally-behind-him)
   CIA Director John Ratcliffe says Iran's IRGC put Mojtaba Khamenei in power and can remove him, as his long absence fuels questions about his health.
 - 12-06 17:41 [Singham-tied socialist groups protest Schumer as Dem announces retirement](https://www.foxnews.com/politics/singham-tied-socialist-groups-protest-schumer-dem-announces-retirement)
@@ -1351,7 +1537,7 @@
 - 12-06 13:27 [Fire, fog and a samba train: photos of the weekend](https://www.theguardian.com/news/gallery/2026/dec/06/fire-fog-and-a-samba-train-photos-of-the-weekend)
   The Guardian’s picture editors select photographs from around the world, updated throughout the day Continue reading...
 - 12-06 13:24 [European football: Real Madrid held at Athletic Club after Tchouaméni sees red](https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus)
-  Madrid trail Barça by eight points after 1-1 Bilbao draw Dortmund’s derby win at Schalke marred by fan clashes Real Madrid stumbled to a 1-1 draw at Athletic Club on Sunday, playing much of the game with 10 men after Aurelién Tchouaméni’s first-half dismissal. José Mourinho’s side trail Barcelona, the leaders, by eight points after Hansi Flick’s side thrashed Celta Vigo 4-1. The Portuguese coach s…
+  Madrid trail Barça by eight points after 1-1 Bilbao draw Dortmund’s derby win at Schalke marred by fan clashes Ez Abde struck in the final seconds to earn Real Betis a sensational 6-5 victory at Atlético Madrid in one of the wildest matches in La Liga history. Marc Pubill and Giuliano Simeone fired the hosts into an early two-goal lead but Isco pulled one back for Betis before half-time. Abde leve…
 - 12-06 13:10 [Burnham to make decision on BBC funding within days, sources say](https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister)
   PM likely to cut TV licence fee and offer discounts for poorer viewers in return for making streaming users pay Andy Burnham will decide the fate of the BBC within days, according to government sources, with the prime minister likely to offer a cut in the TV licence fee and discounts for poorer viewers in return for forcing more people to pay for the corporation. Burnham has been presented with a …
 - 12-06 12:30 [The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial](https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-lebanon-the-devastation-of-israels-spring-attacks-persists-and-fresh-threats-loom)
@@ -1532,7 +1718,7 @@
 - 12-05 20:49 [Human remains found after shark attack on surfer in Australia](https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf)
   A surfboard was also found by the search and rescue operation launched after the reported shark attack.
 
-## 日韩（98）
+## 日韩（148）
 ### KBS
 - 12-06 00:26 [Judges' Meetings to Continue Nationwide Over Chief Justice Impeachment Push](https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206055)
   [Politics] : Judges are stepping up discussions over efforts to impeach Supreme Court Chief Justice Jo Hee-de, with meetings scheduled at courts across the country through the end of this month. Seoul Central District Court, the country's largest court, will hold separate meetings of single-panel judges at 1 p.m. ... [more...]
@@ -1597,6 +1783,107 @@
   A senior Pentagon official will travel to Tokyo for talks on the issue this week as the Japanese government weighs a new five-year budget.
 - 12-05 18:36 [The hypermasculine world of sumo and the women who hold its secrets](https://www.japantimes.co.jp/sports/2026/12/06/sumo/secret-world-sumo-okamisan/)
   The wives of the stablemasters are the only woman in the hypermasculine world of sumo, where rank determines everything.
+### The Korea Herald
+- 12-06 18:00 [[Graphic News] S. Korea’s rice production falls for 5th year in 2026](https://www.koreaherald.com/article/10960596)
+  South Korea’s rice output declined for the fifth consecutive year in 2026 amid changing dietary habits, data showed, with the cultivation area also reaching a new low. Rice production decreased 0.9 percent on-year to 3.5 million tons this year, according to data compiled by the Ministry of Data and Statistics. It marked the fourth-lowest level since the government began compiling the data in 1965.…
+- 12-06 15:30 [[Andreas Kluth] Stop Russian space nuke](https://www.koreaherald.com/article/10960522)
+  What American spy agencies have feared for years now appears imminent: According to European intelligence, as reported by the German press, Russia has taken Sputnik-S, a satellite armed with a nuclear weapon, out of storage and seems to be preparing to launch it into space. If that happens, Clayton Swopes at the Center for Strategic and International Studies told me, humanity will have “a sword of…
+- 12-06 15:30 [[Yoo Choon-sik] Drunk on chip boom, policies pull apart in South Korea](https://www.koreaherald.com/article/10960516)
+  The Bank of Korea raised its benchmark interest rate in late November at its final policy meeting of the year, delivering a widely expected third hike in the current cycle and taking the rate to a two-year high. BOK Gov. Shin Hyun-song said further tightening was warranted because growth would substantially exceed earlier forecasts while inflation would remain above the central bank’s target. Inde…
+- 12-06 07:02 [K-beauty M&A stays hot even years into export boom](https://www.koreaherald.com/article/10960582)
+  Even after years of record exports, the Korean cosmetics industry still dazzles players across the board, and they keep bulking up through takeovers in a market they believe has yet to plateau. Most recently, APR — Korea's most valuable beauty company with a market capitalization of about 11 trillion won ($8.3 billion) — caught the industry off guard by buying an outside brand for the first time t…
+- 12-06 06:23 [Toss scraps series featuring former Ador CEO Min, putting Hybe business ties under scrutiny](https://www.koreaherald.com/article/10960577)
+  Korean fintech giant Toss abruptly scrapped an entire new web series featuring former Ador CEO Min Hee-jin on Saturday, citing business relationships. The series was produced for Moneygraphy, a popular YouTube channel the company has spent years building. The decision came just days after the release of the series' teaser, with filming already completed and the production team preparing for its pr…
+- 12-06 06:05 [Late LG chair’s daughter, husband cleared of insider trading charges](https://www.koreaherald.com/article/10960568)
+  The acquittal of Koo Yeon-kyung, the eldest daughter of late LG Chair Koo Bon-moo, and her husband Yoon Kwan on insider trading charges is now final after prosecutors decided not to take the case to the Supreme Court. According to legal sources Sunday, prosecutors decided not to appeal the Seoul High Court’s Nov. 11 ruling, which upheld the acquittal of Koo, head of the LG Welfare Foundation, and …
+- 12-06 06:02 [Korea to offer free AI subscriptions to university students from March](https://www.koreaherald.com/article/10960565)
+  The Ministry of Education said Sunday it will launch a program next year to give university students free access to generative artificial intelligence tools for academic work and research. The ministry plans to allocate around 20 billion won ($15.2 million) to the program, with universities sharing the subscription costs. All undergraduate, master’s and doctoral students enrolled at participating …
+- 12-06 05:30 [LG Energy Solution shuts down global IT systems after cyberattack](https://www.koreaherald.com/article/10960562)
+  LG Energy Solution shut down its IT systems worldwide Sunday following a suspected ransomware attack. The battery-maker’s internal systems were attacked early Sunday, according to industry sources. The company immediately cut power to its systems across its global operations and reported the incident to the Korea Internet & Security Agency and other relevant authorities. “We have confirmed an exte…
+- 12-06 02:59 [Hailstorm catches Jeju off guard in 20-degree weather](https://www.koreaherald.com/article/10960517)
+  Hail battered parts of Jeju Island on Sunday, shattering car windows, causing traffic accidents and damaging tangerine crops. The Jeju Fire Safety Headquarters received nine hail-related reports between 1:20 p.m. and 2:26 p.m., including three reports of people trapped in vehicles and two traffic accidents. No injuries were reported. The hail also bruised tangerines at farms across Seogwipo and da…
+- 12-06 02:38 [Ive's Rei misses China fan event amid strained China-Japan relations](https://www.koreaherald.com/article/10960511)
+  Ive's Japanese member Rei was absent from the group's latest promotional event in China as Geopolitical tensions present growing challenges for multinational K-pop groups promoting their music across Asia. Rei did not join her five Korean bandmates at a fan signing event Thursday in Qingdao, China, to promote the group's fifth EP, "Looks Can Kill." The group's agency, Starship Entertainment, did n…
+- 12-06 02:30 [Why has Korea's passport dropped in global ranking?](https://www.koreaherald.com/article/10960509)
+  South Korea has staked a claim to one of the world's most powerful passports in recent years, but its standing is considerably lower when factors beyond visa-free travel are taken into account. According to the latest passport ranking compiled by global investment migration consultancy Immigrant Invest, South Korea placed 29th out of 180 countries with a score of 76.16 out of 100, down three spots…
+- 12-06 01:50 [EU, Korea call for stronger human rights safeguards in AI era](https://www.koreaherald.com/article/10960488)
+  Artificial intelligence is creating new risks to fundamental rights, from intrusive surveillance to hiring discrimination, European Union and South Korean officials warned Friday. Speaking at a conference in Seoul ahead of Human Rights Day on Thursday, officials called for stronger oversight, clearer accountability and effective remedies for those harmed by AI. The conference was jointly organized…
+- 12-06 01:45 [Park Jun-yong beats Tulio to become second Korean to reach 10 UFC wins](https://www.koreaherald.com/article/10960483)
+  UFC middleweight fighter Park Jun-yong, nicknamed the "Iron Turtle," became the second South Korean fighter after Kim Dong-hyun to reach 10 career UFC victories. The 35-year-old defeated Brazil‘s Marco Tulio by split decision (29-28, 28-29, 29-28) after three rounds at UFC Fight Night at The Venue in Riyadh, Saudi Arabia, on Saturday. It was a successful comeback for Park, who returned to action a…
+- 12-06 01:37 [The Blue House is home again](https://www.koreaherald.com/article/10960474)
+  South Korea's presidency has come full circle. President Lee Jae Myung and first lady Kim Hea Kyung moved into the official presidential residence at Cheong Wa Dae on Sunday afternoon, completing the return of both the presidential office and residence to the historic compound that his predecessor, Yoon Suk Yeol, abandoned in 2022. The move ends Lee's 18-month stay at a state-owned residence in Ha…
+- 12-06 01:34 [S. Korea, Mercosur to resume FTA talks](https://www.koreaherald.com/article/10960472)
+  South Korea's trade ministry said Saturday free trade talks with the South American trade bloc Mercosur will resume, five years after negotiations had stalled. Mercosur consists of Brazil, Argentina, Paraguay, Uruguay and Bolivia, along with several associate members. South Korea and the bloc launched negotiations over a trade deal in 2018, but formal trade talks have been stalled since 2021. Acco…
+- 12-06 01:27 [Trump again hints at possibility of meeting N. Korean leader](https://www.koreaherald.com/article/10960462)
+  US President Donald Trump again hinted Friday at the possibility of a meeting with North Korean leader Kim Jong-un, following Kim's recent summit with Chinese President Xi Jinping in Beijing. "We'll be meeting. Yeah," Trump said after a reporter at the White House mentioned the Kim-Xi summit held Tuesday during the North Korean leader's state visit to China this week Trump did not explicitly ident…
+- 12-06 01:27 [Park Ji-woo finishes 16th in women's 1,500m at World Cup](https://www.koreaherald.com/article/10960460)
+  South Korea's leading female long-distance speed skater Park Ji-woo finished 16th in the women's 1,500-meter race at the third event of the 2026-27 International Skating Union (ISU) Speed Skating World Cup. Park clocked 1 minute, 59.388 seconds to finish 16th among 20 competitors in Heerenveen, the Netherlands, on Saturday. Park was 19th after the opening 300 meters and slipped to 20th in the seco…
+- 12-06 01:24 [Global crypto industry raises concerns over Korea's proposed rules](https://www.koreaherald.com/article/10960459)
+  Overseas industry participants warn that South Korea's proposed limits on crypto exchange ownership and its push for a bank-led stablecoin model could create market-entry barriers and complicate compliance. Under the Financial Services Commission's proposal, major shareholders would generally be limited to a 20 percent stake in crypto exchanges, with exceptions allowing holdings of up to 34 percen…
+- 12-06 01:17 [Lions retain free agent pitcher Won Tae-in on record-setting deal](https://www.koreaherald.com/article/10960454)
+  The Samsung Lions on Sunday re-signed their own free agent pitcher Won Tae-in to a record-setting contract, keeping their franchise star after losing some key pieces this offseason. The Lions said Won agreed to a four-year deal worth 19.5 billion won ($14.8 million), which includes a signing bonus of 10 billion won. In annual salary, Won will make 3 billion won in 2027, 2 billion won each in 2028 …
+- 12-06 01:14 [Accolades are piling up for 'Possible Love.' Is an Oscar possible?](https://www.koreaherald.com/article/10960452)
+  With the jaw-dropping Oscar sweep of "Parasite" in 2020 now a distant memory, an ever-struggling Korean film industry has had painfully little to brag about on the world stage ever since. So Koreans would love to know whether Lee Chang-dong's "Possible Love" will be the one to get the champagne flowing again. Anticipation around the arthouse auteur's latest only grew on Friday, when the Critics Ch…
+- 12-06 01:08 [Kim Si-woo tied for sixth at Hero World Challenge, Scheffler shares lead](https://www.koreaherald.com/article/10960443)
+  South Korean golfer Kim Si-woo was tied for sixth after the third round of the Hero World Challenge, an invitational tournament hosted by golf legend Tiger Woods. Kim carded a 6-under 66 with one eagle, five birdies and one bogey in the third round at the par-72 Albany Golf Course in New Providence, the Bahamas, on Saturday. With a three-round total of 12-under 204, Kim shared sixth place with Ame…
+- 12-06 01:08 [Racist remarks on Singapore: What’s at stake for Han’s nomination?](https://www.koreaherald.com/article/10960442)
+  An old interview in which South Korea’s interior minister nominee described Singapore’s three largest ethnic groups as “the dirtiest races in the world” has sparked controversy well beyond Korea’s borders. Han Jun-ho, a former television announcer nominated to lead the Ministry of the Interior and Safety, apologized Friday after his racist remarks resurfaced in Korean media. “I apologize for havin…
+- 12-06 01:04 [Georgia's blue turn puts Korean manufacturers on watch](https://www.koreaherald.com/article/10960440)
+  South Korean companies with billions of dollars invested in Georgia are watching closely as the state prepares for its first Democratic governor in more than two decades, raising questions about whether the pro-business policies that helped make the state a key Korean manufacturing hub will continue. The election of Keisha Lance Bottoms, a former Atlanta mayor, marks a historic change, with Democr…
+- 12-06 01:01 [FIFA delegation expects KFA presidential election by second quarter of 2027](https://www.koreaherald.com/article/10960438)
+  A joint FIFA and Asian Football Confederation (AFC) delegation visiting South Korea to review governance reforms at the Korea Football Association (KFA) has proposed holding the association's next presidential election by the second quarter of 2027 under the leadership of the KFA itself. Vahid Kardany, AFC deputy general secretary for member associations and head of the delegation, spoke to report…
+- 12-06 00:44 [Samsung nears record $15b deal for US cooling firm Modexus: report](https://www.koreaherald.com/article/10960428)
+  Samsung Electronics is close to acquiring US data center cooling equipment maker Modexus Solutions for about $15 billion in what would be its biggest acquisition to date, Bloomberg reported Friday. Citing people familiar with the matter, Bloomberg said Samsung was working to finalize an all-cash deal that could be announced as early as this week. No final decision has been made, however, meaning t…
+- 12-06 00:41 [Hyundai Santa Fe hybrid sales hit annual record in US](https://www.koreaherald.com/article/10960423)
+  Sales of the hybrid version of Hyundai Motor's Santa Fe sport utility vehicle in the US reached an annual record this year, the South Korean automaker said Sunday. According to Hyundai's investor relations data, a total of 63,801 Santa Fe hybrid electric vehicles were sold in the US from January through November this year. The figure has already surpassed the previous annual record of 58,811 units…
+- 12-06 00:40 [Lee Jae-sung scores winner four minutes after coming on as Mainz beats Leipzig 3-1](https://www.koreaherald.com/article/10960422)
+  Veteran South Korean international midfielder Lee Jae-sung scored the winning goal just four minutes after coming off the bench to lead Mainz to a victory over RB Leipzig. The 34-year-old netted the decisive goal in the 83rd minute to break a 1-1 deadlock as Mainz secured a 3-1 away victory over Leipzig in the 12th round of the 2026-27 Bundesliga season at Red Bull Arena in Leipzig, Germany, on Sa…
+- 12-06 00:35 [Platini sues FIFA, seeking damages over derailed presidential bid](https://www.koreaherald.com/article/10960420)
+  MARSEILLE, France (Reuters) -- Former UEFA president Michel Platini has filed a civil lawsuit against FIFA in Marseille seeking damages for losses he says he suffered after his bid to become president of world soccer's governing body was derailed in 2015. L'Equipe reported he is seeking more than $55 million. The French soccer great was cleared of corruption charges by a Swiss court in 2025, more …
+- 12-06 00:34 [SK hynix upgrades Japan operations to advance custom AI memory](https://www.koreaherald.com/article/10960419)
+  SK hynix is elevating its Japanese operations and expanding research and development in Taiwan as the world's leading supplier of high-bandwidth memory seeks greater involvement in next-generation AI chips. The Korean chipmaker plans to put a senior executive with division-head rank in charge of its Japanese operations, according to industry sources Sunday. The position is among the company's high…
+- 12-06 00:27 [Woods struggles in third round but sees positives](https://www.koreaherald.com/article/10960415)
+  Tiger Woods was at the bottom of the leaderboard after his third round at the Hero World Challenge but saw signs of improvement. He returned to competitive golf Thursday in the Bahamas after 867 days away due to injury and trouble with the law. By Saturday, bogeys were still common, but four birdies soothed the pain in a 1-over-par 73. He is 9 over for the tournament. "Each day has gotten faster a…
+- 12-05 23:49 [Woori Bank CEO wins reappointment as peers face leadership changes](https://www.koreaherald.com/article/10960403)
+  Woori Bank CEO Jung Jin-wan was the only chief among South Korea’s four major commercial lenders to secure an additional term, backed by strong earnings and the bank’s avoidance of the security breaches that swept the financial sector. The terms of the CEOs of the country’s four major commercial banks — KB Kookmin, Shinhan, Hana and Woori — are set to expire at the end of December. Following selec…
+- 12-05 23:45 [Trump’s 300% tariff threat piles pressure on Samsung, SK hynix](https://www.koreaherald.com/article/10960400)
+  US President Donald Trump has renewed his threat of tariffs of up to 300 percent on companies that fail to build factories in the US, adding to pressure on Samsung Electronics and SK hynix as Washington challenges Korea’s expansion of memory chip production at home. Speaking at the Reagan National Defense Forum in California on Friday, Trump singled out South Korea alongside China, Japan, Mexico a…
+- 12-05 23:27 [Ex-DP leader calls for sweeping party reform amid growing internal tensions](https://www.koreaherald.com/article/10960388)
+  Former Democratic Party leader Jung Chung-rae called for a sweeping overhaul of the party Sunday, criticizing the current leadership amid an escalating factional rift. Rep. Jung made the call at a press conference at the National Assembly, accusing the leadership of turning a party he said was "the most democratic, the fairest and the most caring toward its members" into one at risk of being brand…
+- 12-05 23:18 [Korean cities court foreign diplomats for investment, partnerships](https://www.koreaherald.com/article/10960383)
+  South Korea’s local governments turned to foreign diplomats Friday to help attract investment, create jobs and forge international partnerships on climate change and clean energy. The Governors Association of Korea hosted its annual gathering with foreign diplomatic missions at The Shilla Seoul, bringing together about 120 participants, including 88 ambassadors and other diplomats representing 84 …
+- 12-05 23:17 [Trump names Waltz as White House Press Secretary](https://www.koreaherald.com/article/10960382)
+  WASHINGTON (AFP) -- US President Donald Trump tapped UN ambassador Mike Waltz on Friday to be the next White House press secretary, as his administration prepared for stronger oversight from a Democrat-controlled Congress. Trump has been searching for a replacement for Karoline Leavitt, a staunch ally who defended him at combative media briefings before stepping down in August. Her successor Katie…
+- 12-05 23:15 [Hezbollah vows to protest Lebanon government](https://www.koreaherald.com/article/10960380)
+  BEIRUT (AFP) -- Hezbollah supporters hit the streets for a fifth day on Saturday after their chief Naim Qassem vowed the movement would keep up protests "indefinitely" against Lebanon's government, which is cracking down on the group. As Beirut saw fresh skirmishes, Prime Minister Nawaf Salam said more than 80 soldiers and security forces were hurt in clashes since Tuesday, when the government dec…
+- 12-05 23:14 [Australia PM says more needed to fight antisemitism](https://www.koreaherald.com/article/10960379)
+  SYDNEY (AFP) -- Australian leader Anthony Albanese said Sunday that more needed to be done to fight antisemitism almost a year on from a mass shooting at a Hanukkah festival that killed 16 people and wounded dozens. The Dec. 14 alleged attack on Bondi beach by a father and son was Australia's deadliest mass shooting in decades. Speaking to national broadcaster ABC, Prime Minister Albanese accepted…
+- 12-05 23:12 [US Democrats see leverage to restrict Iran war](https://www.koreaherald.com/article/10960377)
+  WASHINGTON (AP) — After months of trying, US Democrats believe they finally have leverage to rein in President Donald Trump's war in Iran as they negotiate with Republicans before this week’s government funding deadline. Republicans will need some Democratic votes in the Senate to avoid a federal shutdown. Democrats are making the war central to those negotiations and pressing for restrictions on …
+- 12-05 23:11 [China's test lifts veil on space warfare: US](https://www.koreaherald.com/article/10960375)
+  China's first-ever test of a weapon fired from an orbital satellite has lifted the veil on space warfare, a top US admiral said Saturday, expressing surprise at ‌Beijing's brazenness and warning of a new military challenge. Reuters exclusively reported on Friday that China conducted a groundbreaking weapons test in late October, attempting to intercept a missile launched from Earth with a projecti…
+- 12-05 23:09 [Over 600,000 Russian troops killed in Ukraine](https://www.koreaherald.com/article/10960374)
+  More than 600,000 Russian troops have been killed in Ukraine since Moscow launched its full-scale invasion nearly five years ago, the head of Britain’s foreign intelligence agency said Saturday. MI6 chief Blaise Metreweli said Russia had suffered more than 1.6 million casualties in Ukraine. Speaking at the Doha Forum, she said 50,000 troops were being killed or wounded each month, including people…
+- 12-05 22:56 [South Korea's exports forecast to hit $1.4 trillion in 2027 on AI boom](https://www.koreaherald.com/article/10960367)
+  South Korea's exports are forecast to rise 18.6 percent to a record $1.4 trillion in 2027, nearly twice their 2025 level, as global spending on artificial intelligence infrastructure keeps demand and prices for memory chips high. The Korea International Trade Association estimated Sunday that exports would reach $1.18 trillion this year, up 66.4 percent from 2025. With imports forecast to rise 5.7…
+- 12-05 22:17 [$1 land, 1% tax: Uzbekistan’s pitch to Korean investors](https://www.koreaherald.com/article/10960355)
+  Uzbekistan is offering heavily discounted land, preferential corporate tax rates as low as 1 percent and interest-free installment payments to attract Korean investors to New Tashkent, a planned city designed to accommodate 2 million residents. Speaking at an investment seminar in Seoul on Thursday, Uzbek Ambassador to Korea Alisher Abdusalomov invited Korean companies to participate in projects s…
+- 12-05 21:37 [Vietnam takes over 14% of South Korea’s chip exports](https://www.koreaherald.com/article/10960339)
+  Vietnam has emerged as South Korea’s third-largest semiconductor export market, accounting for more than 14 percent of outbound chip shipments as Korean manufacturers expand their production networks in Southeast Asia, a report showed Sunday. According to the Korea Institute for Industrial Economics and Trade, semiconductor exports to Vietnam reached $24.6 billion in 2025, trailing only China ($47…
+- 12-05 21:36 [Global IB forecasts for S. Korea's 2027 growth range from 2.9% to 4.2%](https://www.koreaherald.com/article/10960338)
+  Global investment banks are split over South Korea's economic growth outlook for next year, with forecasts ranging from 2.9 percent to 4.2 percent, even after the Bank of Korea sharply raised its projection to 4.1 percent. The central bank on Nov. 26 revised up its 2027 growth outlook by 1.2 percentage points from its previous forecast of 2.9 percent released in August, citing strong exports of se…
+- 12-05 21:26 ['Wealthy' Koreans surpass 1% of population: KB Financial](https://www.koreaherald.com/article/10960336)
+  The number of wealthy South Koreans, defined as those holding over 1 billion won ($756,000) in financial assets, reached a record 545,000, surpassing 1 percent of the country's total population for the first time, according to a report released Sunday. KB Financial Group's Korea Wealth Report 2026 estimated the figure at 545,000 as of the end of 2025, up 14.6 percent from 476,000 a year earlier. T…
+- 12-05 21:07 [Part-time worker at Isaac Toast receives W5m in rewards after video draws 13.5 million views](https://www.koreaherald.com/article/10960331)
+  A part-time worker at South Korea’s toast chain Isaac Toast received a 5 million won ($3,800) reward in cash after a video of her cooking went viral on social media. The company said Sunday that the video had encouraged viewers to try its sandwiches and thanked the worker for showing how quickly and skillfully she handles orders. In the 15-minute-long video uploaded to YouTube on Nov. 25, the work…
+- 12-05 21:05 [Hidden fingerprints? Korean scientists make them glow in 10 seconds](https://www.koreaherald.com/article/10960330)
+  A new chemical solution developed by South Korean researchers could help police unlock clues hidden on one of the trickiest pieces of crime scene evidence: the sticky side of adhesive tape. The water-based reagent can reveal otherwise invisible fingerprints in about 10 seconds under ultraviolet light, without compromising DNA evidence under tested conditions, the Korean National Police University …
+- 12-05 20:57 [2 of 5 major banks exceed annual household loan growth targets](https://www.koreaherald.com/article/10960320)
+  Growth in household loans at two of South Korea's five major banks has already significantly exceeded their annual targets, data showed Sunday. Outstanding household loans, excluding policy loans, at the five major lenders ㅡ KB Kookmin Bank, Shinhan Bank, Hana Bank, Woori Bank and NH NongHyup Bank ㅡ stood at 651.78 trillion won ($493.77 billion) as of Thursday, according to data compiled by the ba…
+- 12-05 20:49 [[Exclusive] Who invaded whom? Korean Veterans Ministry fixes translation blunder](https://www.koreaherald.com/article/10960317)
+  Who invaded whom? Until Friday, the English-language website of South Korea’s ministry tasked with honoring Korean War veterans appeared to get one of the most fundamental facts about the war backward. The Ministry of Patriots and Veterans Affairs corrected the mistranslation following an inquiry by The Korea Herald, replacing the heading “Invasion of North Korea” with “North Korea’s Invasion of S…
+- 12-05 20:39 [Winter or monsoon? Seoul drenched by unusual December rain](https://www.koreaherald.com/article/10960307)
+  Seoul recorded its third-wettest December day on record Saturday as unseasonably warm, torrential rain swept across South Korea. More rain is forecast through Thursday before temperatures drop below freezing next week. According to the Korea Meteorological Administration on Sunday, the capital received 42.5 millimeters of rain Saturday, marking its third-highest daily rainfall for December, behind…
 ### 日经亚洲
 - 12-06 18:16 [Nikon's new chipmaking tools to feature patterning tech from US company](https://asia.nikkei.com/business/tech/semiconductors/nikon-s-new-chipmaking-tools-to-feature-patterning-tech-from-us-company)
 - 12-06 18:16 [Asia's AI dependent markets move to defend stock prices](https://asia.nikkei.com/business/markets/trading-asia/asia-s-ai-dependent-markets-move-to-defend-stock-prices)
@@ -1685,13 +1972,12 @@
   SEOUL, Dec. 6 (Yonhap) -- Growth in household loans at two of South Korea's five...
 
 ## 本次没抓到的源
-- CTV News · https://www.ctvnews.ca/rss/ctvnews-ca-top-stories-public-rss-1.822009 · HTTP 404
 - National Post · https://nationalpost.com/feed · <unknown>:2:0: syntax error
 - Financial Post · https://financialpost.com/feed · <unknown>:2:0: syntax error
-- USA Today · https://rssfeeds.usatoday.com/usatoday-NewsTopStories · <unknown>:2:0: syntax error
-- 中国日报 · http://www.chinadaily.com.cn/rss/china_rss.xml · HTTP 404
-- 中国日报 · http://www.chinadaily.com.cn/rss/world_rss.xml · HTTP 404
-- 中国日报 · http://www.chinadaily.com.cn/rss/bizchina_rss.xml · HTTP 404
-- 财新 · https://www.caixinglobal.com/rss/ · HTTP 403
-- 共同社 · https://english.kyodonews.net/rss/all.xml · HTTP 404
-- The Korea Herald · https://www.koreaherald.com/common/rss_xml.php?ct=102 · <unknown>:59:2: mismatched tag
+- USA Today · https://rssfeeds.usatoday.com/UsatodaycomNation-TopStories · <unknown>:2:0: syntax error
+- USA Today · https://rssfeeds.usatoday.com/UsatodaycomWorld-TopStories · <unknown>:2:0: syntax error
+- 中国日报 · https://www.chinadaily.com.cn/rss/china_rss.xml · HTTP 404
+- 中国日报 · https://www.chinadaily.com.cn/rss/world_rss.xml · HTTP 404
+- 中国日报 · https://www.chinadaily.com.cn/rss/bizchina_rss.xml · HTTP 404
+- 共同社 · https://english.kyodonews.net/rss/news.xml · HTTP 404
+- 共同社 · https://english.kyodonews.net/feed/ · HTTP 404
