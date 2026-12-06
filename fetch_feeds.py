@@ -118,6 +118,7 @@ def main():
             "source": res["source"], "region": res["region"], "url": res["url"],
             "ok": res["ok"], "http": res.get("http"), "count": len(res["items"]),
             "error": res["error"],
+            "newest": max((i["published"] for i in res["items"] if i["published"]), default=None),
             "last_ok": now.isoformat() if res["ok"] else prev.get("last_ok"),
         })
 

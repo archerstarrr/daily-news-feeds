@@ -12,7 +12,8 @@ feeds:
   - {source: CBC, region: 加拿大, url: "https://www.cbc.ca/webfeed/rss/rss-business"}
   - {source: CBC, region: 加拿大, url: "https://www.cbc.ca/webfeed/rss/rss-canada-toronto"}
   - {source: Radio-Canada, region: 加拿大, url: "https://ici.radio-canada.ca/rss/4159"}
-  - {source: CTV News, region: 加拿大, url: "https://www.ctvnews.ca/rss/ctvnews-ca-top-stories-public-rss-1.822009"}
+  - {source: CTV News, region: 加拿大, url: "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"}
+  - {source: CTV News, region: 加拿大, url: "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/canada/?outputType=xml"}
   - {source: Global News, region: 加拿大, url: "https://globalnews.ca/feed/"}
   - {source: The Globe and Mail, region: 加拿大, url: "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/"}
   - {source: The Globe and Mail, region: 加拿大, url: "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/world/"}
@@ -33,7 +34,8 @@ feeds:
   - {source: WSJ, region: 美国, url: "https://feeds.a.dj.com/rss/RSSWorldNews.xml"}
   - {source: WSJ, region: 美国, url: "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml"}
   - {source: WSJ, region: 美国, url: "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"}
-  - {source: USA Today, region: 美国, url: "https://rssfeeds.usatoday.com/usatoday-NewsTopStories"}
+  - {source: USA Today, region: 美国, url: "https://rssfeeds.usatoday.com/UsatodaycomNation-TopStories"}
+  - {source: USA Today, region: 美国, url: "https://rssfeeds.usatoday.com/UsatodaycomWorld-TopStories"}
   - {source: Bloomberg, region: 美国, url: "https://feeds.bloomberg.com/markets/news.rss"}
   - {source: Bloomberg, region: 美国, url: "https://feeds.bloomberg.com/politics/news.rss"}
   - {source: Bloomberg, region: 美国, url: "https://feeds.bloomberg.com/technology/news.rss"}
@@ -65,13 +67,12 @@ feeds:
   - {source: 人民日报, region: 中国, url: "http://www.people.com.cn/rss/finance.xml"}
   - {source: CGTN, region: 中国, url: "https://www.cgtn.com/subscribe/rss/section/china.xml"}
   - {source: CGTN, region: 中国, url: "https://www.cgtn.com/subscribe/rss/section/world.xml"}
-  - {source: 中国日报, region: 中国, url: "http://www.chinadaily.com.cn/rss/china_rss.xml"}
-  - {source: 中国日报, region: 中国, url: "http://www.chinadaily.com.cn/rss/world_rss.xml"}
-  - {source: 中国日报, region: 中国, url: "http://www.chinadaily.com.cn/rss/bizchina_rss.xml"}
+  - {source: 中国日报, region: 中国, url: "https://www.chinadaily.com.cn/rss/china_rss.xml"}
+  - {source: 中国日报, region: 中国, url: "https://www.chinadaily.com.cn/rss/world_rss.xml"}
+  - {source: 中国日报, region: 中国, url: "https://www.chinadaily.com.cn/rss/bizchina_rss.xml"}
   - {source: 中新社, region: 中国, url: "https://www.chinanews.com.cn/rss/scroll-news.xml"}
   - {source: 中新社, region: 中国, url: "https://www.chinanews.com.cn/rss/importnews.xml"}
   - {source: 环球时报, region: 中国, url: "https://www.globaltimes.cn/rss/outbrain.xml"}
-  - {source: 财新, region: 中国, url: "https://www.caixinglobal.com/rss/"}
   - {source: 南华早报, region: 中国, url: "https://www.scmp.com/rss/4/feed"}
   - {source: 南华早报, region: 中国, url: "https://www.scmp.com/rss/91/feed"}
   - {source: 南华早报, region: 中国, url: "https://www.scmp.com/rss/92/feed"}
@@ -98,9 +99,10 @@ feeds:
   # ---------- 日韩 ----------
   - {source: NHK, region: 日韩, url: "https://www3.nhk.or.jp/rss/news/cat0.xml"}
   - {source: NHK, region: 日韩, url: "https://www3.nhk.or.jp/rss/news/cat6.xml"}
-  - {source: 共同社, region: 日韩, url: "https://english.kyodonews.net/rss/all.xml"}
+  - {source: 共同社, region: 日韩, url: "https://english.kyodonews.net/rss/news.xml"}
+  - {source: 共同社, region: 日韩, url: "https://english.kyodonews.net/feed/"}
   - {source: 日经亚洲, region: 日韩, url: "https://asia.nikkei.com/rss/feed/nar"}
   - {source: The Japan Times, region: 日韩, url: "https://www.japantimes.co.jp/feed/"}
   - {source: 韩联社, region: 日韩, url: "https://en.yna.co.kr/RSS/news.xml"}
-  - {source: The Korea Herald, region: 日韩, url: "https://www.koreaherald.com/common/rss_xml.php?ct=102"}
+  - {source: The Korea Herald, region: 日韩, url: "https://www.koreaherald.com/rss/newsAll"}
   - {source: KBS, region: 日韩, url: "https://world.kbs.co.kr/rss/rss_news.htm?lang=e"}
