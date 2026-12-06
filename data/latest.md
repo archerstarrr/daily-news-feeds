@@ -1,7 +1,7 @@
 # 过去 24 小时 RSS 汇总
-更新：2026-12-06 18:17（多伦多，按 UTC-5 显示）· 共 996 条 · 源 83/92 正常
+更新：2026-12-06 18:50（多伦多，按 UTC-5 显示）· 共 1018 条 · 源 72/72 正常
 
-## 加拿大（230）
+## 加拿大（235）
 ### CBC
 - 12-06 18:03 [These Kyiv students are learning without power in an underground shelter](https://www.cbc.ca/news/world/ukraine-war-school-9.7450286?cmp=rss)
   As Russia intensifies its attacks on Kyiv, students are being forced to spend more time sheltering — and trying to study — in underground classrooms.
@@ -55,12 +55,20 @@
 - 12-05 19:04 [Music icon Shania Twain performing opening anthem for Hockey Night in Canada’s PWHL games](https://www.cbc.ca/sports/hockey/pwhl/shania-twain-hockey-night-in-canada-opening-anthem-9.7449761?cmp=rss)
   For each of Hockey Night’s eight PWHL broadcasts this season, the opening anthem will feature global country music superstar and Timmins, Ont., native Shania Twain singing her 1991 hit single Man! I Feel Like A Woman!
 ### CTV News
+- 12-06 22:42 [U-Haul truck blasts through Barrie jewelry store. Here’s what we know](https://www.ctvnews.ca/barrie/article/u-haul-truck-blasts-through-barrie-jewelry-store-heres-what-we-know/)
+  A U-Haul smashed through a jewelry store in Barrie’s north end in broad daylight.
+- 12-06 22:34 [Saskatchewan child shot and killed in Esterhazy](https://www.ctvnews.ca/regina/article/saskatchewan-child-shot-and-killed-in-esterhazy/)
+  A young child has been shot and killed by their relative in Esterhazy, according to Saskatchewan RCMP.
+- 12-06 22:32 [‘Good luck, Houston’: Edmonton teen codes game inspired by Canada’s first spacewalk](https://www.ctvnews.ca/edmonton/article/good-luck-houston-edmonton-teen-codes-game-inspired-by-canadas-first-spacewalk/)
+  An Edmonton teenager has coded an out-of-this-world game as a tribute to Canada’s first-ever spacewalker.
+- 12-06 22:26 [Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South](https://www.ctvnews.ca/climate-and-environment/article/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south/)
+  A tornado whipped through a small city in northwestern Arkansas early Sunday, tearing apart buildings, knocking down power lines and leaving more than two dozen people injured.
+- 12-06 22:23 [Scottie Scheffler ends the year with another win in the Bahamas as Tiger finishes last](https://www.ctvnews.ca/sports/article/scottie-scheffler-ends-the-year-with-another-win-in-the-bahamas-as-tiger-finishes-last/)
+  The return of Tiger Woods ended with a reminder that Scottie Scheffler never goes away. Scheffler was better than ever Sunday in the Hero World Challenge when he closed with an 8-under 64 for a two-shot victory in the Bahamas.
 - 12-06 22:10 [‘We’re here for the team’: Ottawa Charge fans embrace new home at Canadian Tire Centre](https://www.ctvnews.ca/ottawa/article/were-here-for-the-team-ottawa-charge-fans-embrace-new-home-at-canadian-tire-centre/)
   The Charge opened their fourth Professional Women’s Hockey League (PWHL) season Sunday afternoon in front of a franchise-record home opener crowd of 10,608 fans at the Canadian Tire Centre, falling 3-2 in overtime to the Toronto Sceptres.
 - 12-06 21:57 [Holiday portrait event returns to Downtown Eastside](https://www.ctvnews.ca/vancouver/article/holiday-portrait-event-returns-to-downtown-eastside/)
   The inside of Union Gospel Mission was lit up by camera flashes Saturday when residents of the Downtown Eastside gathered for an annual holiday portrait event.
-- 12-06 21:56 [Scottie Scheffler ends the year with another win in the Bahamas as Tiger finishes last](https://www.ctvnews.ca/sports/article/scottie-scheffler-ends-the-year-with-another-win-in-the-bahamas-as-tiger-finishes-last/)
-  The return of Tiger Woods ended with a reminder that Scottie Scheffler never goes away. Scheffler was better than ever Sunday in the Hero World Challenge when he closed with an 8-under 64 for a two-shot victory in the Bahamas.
 - 12-06 21:56 [Dalton nets OT winner to lift Sceptres past Ottawa Charge 3-2](https://www.ctvnews.ca/ottawa/article/dalton-nets-ot-winner-to-lift-sceptres-past-ottawa-charge-3-2/)
   Claire Dalton scored the game winner 49 seconds into overtime to lead the Toronto Sceptres to a 3-2 win over the Ottawa Charge in their season opener Sunday afternoon.
 - 12-06 21:40 [Eastbound Trans-Canada reopens following hours-long closure](https://www.ctvnews.ca/winnipeg/article/eastbound-trans-canada-closed-due-to-multi-vehicle-collision/)
@@ -99,13 +107,9 @@
   Dozens of bereaved families gathered Sunday morning at the Tree of Remembrance in Victoria Park.
 - 12-06 20:42 [Duhaime says Quebec bill to freeze MNA salaries doesn’t go far enough](https://www.ctvnews.ca/montreal/article/duhaime-says-quebec-bill-to-freeze-mna-salaries-doesnt-go-far-enough/)
   Conservative Leader Éric Duhaime is calling on Premier Paul St-Pierre Plamondon to amend his bill freezing MNA salaries, arguing that it does not go far enough, particularly regarding the salaries of state-owned enterprise executives.
-- 12-06 20:38 [Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South](https://www.ctvnews.ca/climate-and-environment/article/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south/)
-  A tornado whipped through a small city in northwestern Arkansas early Sunday, tearing apart buildings, knocking down power lines and leaving more than two dozen people injured.
-- 12-06 20:38 [Saskatchewan child shot and killed in Esterhazy](https://www.ctvnews.ca/regina/article/saskatchewan-child-shot-and-killed-in-esterhazy/)
-  A young child has been shot and killed by their relative in Esterhazy, according to Saskatchewan RCMP.
 - 12-06 20:25 [Bode Laylin fires the goal that triggers the final teddy bear toss at Saddledome](https://www.ctvnews.ca/calgary/article/bode-laylin-fires-the-goal-that-triggers-the-final-teddy-bear-toss-at-saddledome/)
   It didn’t take long for the teddy bears to rain down on the ice one final time at the Saddledome Sunday afternoon.
-- 12-06 20:24 [‘Strong wind gusts’ expected in Niagara Region starting Sunday evening and into Monday morning: Environment Canada](https://www.ctvnews.ca/toronto/local/niagara/article/strong-wind-gusts-expected-in-niagara-region-starting-sunday-evening-and-into-monday-morning-environment-canada/)
+- 12-06 20:24 [Special weather statement issued for parts of Niagara Region due to expected ‘strong wind gusts’](https://www.ctvnews.ca/toronto/local/niagara/article/strong-wind-gusts-expected-in-niagara-region-starting-sunday-evening-and-into-monday-morning-environment-canada/)
   Parts of Niagara Region are under a special weather statement amid reports of “strong wind gusts” starting tonight and heading into Monday morning, Environment Canada says.
 - 12-06 20:22 [Pats lose to Blades in Saturday shootout](https://www.ctvnews.ca/regina/article/pats-lose-to-blades-in-saturday-shootout/)
   The Regina Pats lost to the Saskatoon Blades on Saturday night in a shootout at the Brand Centre.
@@ -139,7 +143,7 @@
   Peter Guthrie has stepped down as leader of the Progressive Tory Party of Alberta.
 - 12-06 19:20 [Gostisbehere scores power-play winner in OT to lift Hurricanes over Maple Leafs 4-3](https://www.ctvnews.ca/toronto/sports/article/gostisbehere-scores-power-play-winner-in-ot-to-lift-hurricanes-over-maple-leafs-4-3/)
   Shayne Gostisbehere scored a power-play goal 1:49 into overtime to lift the Carolina Hurricanes past the Toronto Maple Leafs 4-3 on Saturday night.
-- 12-06 19:16 [1 person critical following crash in Vaughan](https://www.ctvnews.ca/toronto/article/1-person-critical-following-crash-in-vaughan/)
+- 12-06 19:16 [Male fighting for his life following Vaughan collision](https://www.ctvnews.ca/toronto/article/1-person-critical-following-crash-in-vaughan/)
   One person is fighting for their life following a collision on Sunday afternoon in Vaughan.
 - 12-06 19:15 [Key Man City leadership figures implicated in scandal as Premier League releases 958-page ruling](https://www.ctvnews.ca/sports/article/key-man-city-leadership-figures-implicated-in-scandal-as-premier-league-releases-958-page-ruling/)
   Key figures in Manchester City’s leadership including chairman Khaldoon Al Mubarak and chief executive Ferran Soriano knew about a scheme to artificially inflate revenues that is at the heart of a financial scandal embroiling the English soccer club, an investigatory panel has ruled in a 958-page dossier published by the Premier League on Sunday.
@@ -206,8 +210,6 @@
   An Algerian journalist was sentenced to a year’s prison for defamation on Sunday after she called mosques a “danger for children” where they risked sexual abuse.
 - 12-06 14:30 [‘It’s eye-opening’: Father-son team helping the homeless in Moncton](https://www.ctvnews.ca/atlantic/new-brunswick/article/its-eye-opening-father-son-team-helping-the-homeless-in-moncton/)
   It was wet and cold Saturday night in Moncton, but that didn’t stop Chris and Cameron Erskine from bringing some warmth to people living on the streets.
-- 12-06 13:30 [‘Good luck, Houston’: Edmonton teen codes game inspired by Canada’s first spacewalk](https://www.ctvnews.ca/edmonton/article/good-luck-houston-edmonton-teen-codes-game-inspired-by-canadas-first-spacewalk/)
-  An Edmonton teenager has coded an out-of-this-world game as a tribute to Canada’s first-ever spacewalker.
 - 12-06 13:23 [Advocates sound alarm as misogynist views grow amid rise in Quebec femicides](https://www.ctvnews.ca/montreal/article/advocates-sound-alarm-as-misogynist-views-grow-amid-rise-in-quebec-femicides/)
   Many people have grown bolder in expressing misogynistic views in a landscape where Quebec is recording a rise in the number of femicides, say advocates working with women affected by domestic violence.
 - 12-06 13:11 [Teenager dead after single-vehicle crash on Oneida Nation of the Thames](https://www.ctvnews.ca/london/article/serious-crash-in-southwold/)
@@ -236,9 +238,11 @@
   Health Canada’s approval of a new hepatitis B treatment is raising hopes that some patients could achieve a functional cure after six months of therapy. A Toronto liver specialist says the breakthrough could reduce long-term complications, while questions remain about cost and access.
 - 12-05 19:13 [Manager says he hopes Canadian influencer detained in U.S will be home for Christmas](https://www.ctvnews.ca/canada/article/manager-says-he-hopes-canadian-influencer-detained-in-us-will-be-home-for-christmas/)
   The manager of a Canadian social media influencer currently detained by U.S. Immigration and Customs Enforcement says they’re still searching for a lawyer and waiting for word on a court date.
-- 12-05 18:32 [A lifeline for young mothers: NDG organization seeks help to secure its future](https://www.ctvnews.ca/montreal/article/a-lifeline-for-young-mothers-ndg-organization-seeks-help-to-secure-its-future/)
-  Maison Elizabeth House launched a $6.5-million fundraising campaign to renovate its two buildings on Marlowe Avenue. So far, $2.1 million has been raised, leaving $4.4 million still needed to reach the target.
 ### CityNews
+- 12-06 18:19 [Fresh faces set to take centre stage as Toronto city council meets this week](https://toronto.citynews.ca/2026/12/06/fresh-faces-set-to-take-centre-stage-as-toronto-city-council-meets-this-week/)
+  Toronto's new city council will gather to discuss new business for the first time since October's election with nearly a third of the wards sporting new councillors and a new speaker at the helm.
+- 12-06 16:36 [US stock markets to launch overnight trading late Sunday](https://toronto.citynews.ca/2026/12/06/us-stock-markets-to-launch-overnight-trading-late-sunday/)
+  WASHINGTON (AP) — Major U.S. financial exchanges will extend trading to overnight hours starting late Sunday in a move mostly intended to serve overseas investors.
 - 12-06 16:28 [Advocates sound alarm as misogynist views grow amid rise in Quebec femicides](https://toronto.citynews.ca/2026/12/06/advocates-sound-alarm-as-misogynist-views-grow-amid-rise-in-quebec-femicides/)
   Many people have grown bolder in expressing misogynistic views in a landscape where Quebec is recording a rise in the number of femicides, say advocates working with women affected by domestic violence.
 - 12-06 15:49 [F-16 crashed in the Mideast after ‘incorrect targeting’ by another US aircraft, military says](https://toronto.citynews.ca/2026/12/06/us-military-says-f-16-went-down-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft/)
@@ -270,6 +274,10 @@
 - 12-06 06:00 [Spy agency employees complained to ombudsperson about open disrespect, harassment](https://toronto.citynews.ca/2026/12/06/spy-agency-employees-complained-to-ombudsperson-about-open-disrespect-harassment/)
   OTTAWA — Canadian Security Intelligence Service employees reported "systemic issues rooted in unprofessional conduct," including open disrespect and dismissive communication that at times escalated to harassment or discrimination, says a new report by the spy service's ombudsperson.
 ### Global News
+- 12-06 18:42 [Canadiens’ Ivan Demidov out against Senators](https://globalnews.ca/news/12181390/canadiens-ivan-demidov-out-against-senators/)
+  Montreal Canadiens forward Ivan Demidov will miss Sunday night's game against the Ottawa Senators.
+- 12-06 18:17 [B.C. man details fighting croc that bit hand: ‘I’m a friggin’ beast’](https://globalnews.ca/news/12181169/bc-man-crocodile-attack-mexico/)
+  Roland Marcotte was scuba diving in Mexico when he got a gut instinct to get out of the water, seconds before he was then bitten by a crocodile.
 - 12-06 17:37 [F-16 crash in Mideast due to ‘incorrect targeting’ by U.S. aircraft: military](https://globalnews.ca/news/12181337/f16-crash-us-military-friendly-fire-incorrect-targeting/)
   The fighter jet crash shows the risks inherent in the large U.S. military presence in the region more than nine months into the Iran war.
 - 12-06 15:25 [Israel’s Eisenkot says he’s formed government for parliamentary approval](https://globalnews.ca/news/12181258/israel-eisenkot-government-parliament-approval/)
@@ -291,10 +299,10 @@
 - 12-06 09:43 [No Canadians impacted by attack at Pakistan gold mine: Anand](https://globalnews.ca/news/12181077/pakistan-accuses-india-spy-agency-gold-mine-attack/)
   Canadian mining company Barrick said it was suspending all operations at the site after the attack. The company gave no timeline for resuming work.
 ### Radio-Canada
+- 12-06 18:34 [Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement](https://ici.radio-canada.ca/article/info/2305361/israel-eisenkot-netanyahou-elections-gouvernement)
+  Le chef du parti centriste Yashar travaille depuis des semaines à écarter du pouvoir Benyamin Nétanyahou.
 - 12-06 17:32 [Le F-16 tombé près de l’Iran avait été ciblé par erreur par un autre avion américain](https://ici.radio-canada.ca/article/info/2305421/f16-iran-cible-avion-americain)
   L'armée américaine a confirmé l'information dimanche, ce qui semble corroborer la version donnée par Téhéran.
-- 12-06 15:32 [Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement](https://ici.radio-canada.ca/article/info/2305361/israel-eisenkot-netanyahou-elections-gouvernement)
-  Il travaille depuis des semaines à écarter du pouvoir Benyamin Nétanyahou.
 - 12-06 15:26 [Récolte record de 11 médailles pour le Canada à Pékin](https://ici.radio-canada.ca/article/sports/2305357/courtney-sarault-pekin-or-courte-piste)
   Le Canada a ajouté sept médailles à sa récolte, dimanche, à la Coupe du monde qui se tient à Pékin, en Chine.
 - 12-06 15:25 [Élissa Legault bat son propre record québécois du marathon](https://ici.radio-canada.ca/article/sports/2305392/elissa-legault-record-quebecois-marathon)
@@ -369,6 +377,8 @@
 ### Toronto Star
 - 12-06 17:53 [Conditional sentence for B.C. man in $100K Lululemon theft investigation](https://www.thestar.com/news/canada/british-columbia/conditional-sentence-for-b-c-man-in-100k-lululemon-theft-investigation/article_a750ad44-15eb-5dda-ac9e-233c14fb5cee.html)
   A man linked to the trafficking of nearly $100,000 worth of stolen Lululemon clothing in British Columbia's Lower Mainland has been handed a sentence of two years less a day to be served in the community, with conditions.
+- 12-06 17:02 [Heavy rain expected in Toronto on Sunday into Monday](https://www.thestar.com/news/gta/heavy-rain-expected-in-toronto-on-sunday-into-monday/article_a28b19cf-be03-49ac-8279-27960c2c28fe.html)
+  Environment Canada's forecast calls for 15 to 25 mm of rain on Sunday evening, with winds gusting between 30 and 50 kilometres per hour and a night time high of 6 C.
 - 12-06 17:01 [US military kills 2 in strike on alleged drug boat in Caribbean](https://www.thestar.com/news/world/united-states/us-military-kills-2-in-strike-on-alleged-drug-boat-in-caribbean/article_9a90d869-3152-56d8-b5ec-a6a77c5c0321.html)
   WASHINGTON (AP) — The U.S. military said Sunday it blew up a boat accused of smuggling drugs in the Caribbean Sea, killing two people as the Trump administration wages a campaign against suspected drug traffickers in Latin America.
 - 12-06 16:36 [US stock markets to launch overnight trading late Sunday](https://www.thestar.com/news/world/united-states/us-stock-markets-to-launch-overnight-trading-late-sunday/article_2f9ba39b-3234-5324-87ba-36f879d7f5d1.html)
@@ -468,7 +478,7 @@
 - 12-05 22:40 [Mike Waltz vows to be a fighter for Trump as the next press secretary](https://www.thestar.com/news/world/united-states/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary/article_2b48c62a-3419-5e86-8800-507383842b9e.html)
   Trump picked Waltz as his national security adviser at the start of his second term, but his tenure was derailed when he accidentally added a journalist to a Signal chat about strikes on Houthi rebels.
 
-## 美国（266）
+## 美国（276）
 ### ABC
 - 12-06 17:02 [Israeli opposition leader Eisenkot says he's formed new government](https://abcnews.com/International/wireStory/israeli-opposition-leader-gadi-eisenkot-formed-new-government-138700480)
   Eisenkot has been putting together coalition aimed at unseating Netanyahu.
@@ -480,6 +490,8 @@
   Schumer, 76, has represented New York for decades.
 - 12-06 13:26 [Ebola relief supply workers killed in Congo armed attack, WHO chief says](https://abcnews.com/International/wireStory/ebola-relief-supply-workers-killed-congo-armed-attack-138704388)
   Two men carrying Ebola response supplies in Congo were killed in an armed attack, World Health Organization Director-General Tedros Adhanom Ghebreyesus said on Sunday, warning that insecurity is hampering efforts to halt the spread of the outbreak
+- 12-06 13:10 [5 children killed as heavy rains in Ecuador unleash landslide and floods](https://abcnews.com/International/wireStory/5-children-killed-heavy-rains-ecuador-unleash-landslide-138706425)
+  Authorities say a landslide in northwest Ecuador has killed at least five children from the same family as heavy rains pelt the area
 - 12-06 12:12 [2 men arrested after 11-year-old girl dies crossing English Channel](https://abcnews.com/International/wireStory/2-men-arrested-after-11-year-girl-dies-138705825)
   Police have arrested two men on suspicion of manslaughter after an 11-year-old girl died during what's believed to be a migrant boat crossing in the English Channel
 - 12-06 12:10 [A man dressed as Santa takes on a marathon piano playing challenge to break world record](https://abcnews.com/International/wireStory/man-dressed-santa-takes-marathon-piano-playing-challenge-138703291)
@@ -488,6 +500,8 @@
   A retired Chilean police major wanted for crimes against humanity has been arrested in Ecuador, Interior Minister John Reimberg announced on X late Saturday
 - 12-06 12:10 [Russian airstrikes in Ukraine's Zaporizhzhia wound at least 24 people](https://abcnews.com/International/wireStory/russian-airstrikes-ukraines-zaporizhzhia-wound-24-people-138703830)
   Russian airstrikes on Zaporizhzhia have wounded at least 24 people, including three children
+- 12-06 12:09 [Le Pen meets Meloni in Rome as Europe's conservatives and far-right weigh their next moves](https://abcnews.com/International/wireStory/le-pen-meets-meloni-rome-europes-conservatives-weigh-138703927)
+  Italian Prime Minister Giorgia Meloni and French presidential candidate Marine Le Pen have met in Rome as Europe’s emboldened conservative and far-right parties look to build their influence and explore possible alliances
 - 12-06 11:43 [Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says](https://abcnews.com/Politics/nvidia-ceo-jensen-huang-us-truth-gop-rep/story?id=138701448)
   Michigan Republican Rep. John Moolenaar was among lawmakers who questioned Nvidia CEO Jensen Huang behind closed doors.
 - 12-06 07:53 [At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria](https://abcnews.com/International/wireStory/72-people-killed-gunmen-simultaneous-attacks-north-central-138700687)
@@ -496,6 +510,8 @@
   Two British men detained in the United Arab Emirates for 18 years have been released and returned home
 - 12-06 07:50 [Nepal returns remains of 10 flood victims to families after DNA matches](https://abcnews.com/International/wireStory/nepal-returns-remains-10-flood-victims-families-after-138701054)
   Nepalese authorities have returned the remains of 10 victims of the devastating August floods to their families for funerals
+- 12-06 07:42 [Fighting for control of Somalia’s Baidoa city flares again and wounds 8 people](https://abcnews.com/International/wireStory/fighting-control-somalias-baidoa-city-flares-wounds-8-138700671)
+  Gunfire and explosions have rattled Baidoa, Somalia, as fighting erupted over control of South West state
 - 12-06 07:42 [Slovenia votes on sweeping economic reforms critics say favor the wealthy](https://abcnews.com/International/wireStory/slovenia-votes-sweeping-economic-reforms-critics-favor-wealthy-138700777)
   Voters in Slovenia are casting ballots in a referendum to decide on adopting a broad package of economic and social reforms
 - 12-06 05:27 [A surfer was killed in a suspected shark attack in southeastern Australia](https://abcnews.com/International/wireStory/surfer-killed-suspected-shark-attack-southeastern-australia-138700116)
@@ -528,6 +544,8 @@
 - 12-06 06:00 [Advent calendar craze takes over social media, holiday shopping](https://www.axios.com/2026/12/06/advent-calendar-viral-videos-beauty)
   Sarah Lynn Morris had already opened around 40 Advent calendars by the start of December — filled with spices, perfumes and more for her tens of thousands of followers vicariously counting down to Christmas . The big picture: Social media has turned a holiday tradition inherently built around delayed gratification into an all-at-once unboxing extravaganza, as more and more over-the-top Advent cale…
 ### Bloomberg
+- 12-06 18:41 [Monex Group CEO on Opportunities in Crypto, AI](https://www.bloomberg.com/news/videos/2026-12-06/monex-group-ceo-on-opportunities-in-crypto-ai-video)
+  Monex Group CEO Yuko Seimei says the company is leveraging AI-powered trading tools and integrating AI into its brokerage services, while pursuing growth opportunities in digital assets. Seimei spoke with Bloomberg News' Ryo Horiuchi on the sidelines of Bloomberg Invest Tokyo. (Source: Bloomberg)
 - 12-06 18:15 [A Leading Sports Agent Says There Will Be No Baseball Next Year](https://www.bloomberg.com/news/newsletters/2026-12-06/a-leading-sports-agent-says-there-will-be-no-baseball-next-year)
   “I hope I’m wrong,” said Michael Levine, co-head of sports at Creative Artists Agency. “But I’m concerned.”
 - 12-06 18:07 [EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise](https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise)
@@ -542,14 +560,14 @@
   Major US stock exchanges are switching to 23-hour trading, five days a week, opening for business on Monday morning in Asia when markets across the region are in full swing.
 - 12-06 18:00 [Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk](https://www.bloomberg.com/news/articles/2026-12-06/offshore-yuan-traders-boost-hedges-as-rally-faces-reversal-risk)
   Overseas traders are increasingly acting to protect themselves from a further drop in the yuan against the dollar, reflecting growing expectations of US interest-rate hikes and China’s efforts to slow its currency’s gains.
-- 12-06 17:46 [Warburg Pincus Drops Out of Ingenia Takeover as AVID Bid Remains](https://www.bloomberg.com/news/articles/2026-12-06/warburg-pincus-drops-out-of-ingenia-takeover-as-avid-bid-remains)
-  Ingenia Communities Group said Warburg Pincus decided not to progress its earlier takeover bid, leaving a A$2.3 billion ($1.5 billion) offer from AVID Property Group Holdings on the table.
+- 12-06 17:46 [Ingenia Shares Sink as Warburg Pincus Drops Takeover Plan](https://www.bloomberg.com/news/articles/2026-12-06/warburg-pincus-drops-out-of-ingenia-takeover-as-avid-bid-remains)
+  Ingenia Communities Group shares sank as much 13% after Warburg Pincus’s decision not to proceed with its earlier takeover bid sowed uncertainty around the firm’s future.
 - 12-06 17:46 [The New Face of One of the World’s Largest Sports Companies](https://www.bloomberg.com/news/articles/2026-12-06/the-new-face-of-one-of-the-world-s-largest-sports-companies)
   After 25 years working alongside sports mogul Casey Wasserman, Mike Watts has taken control of his old firm and is looking to capitalize on a booming business for sports.
 - 12-06 17:30 [US Frustrates Japanese Push to Expand Patriot Missile Production](https://www.bloomberg.com/news/articles/2026-12-06/us-frustrates-japanese-push-to-expand-patriot-missile-production)
   The US has rebuffed requests by Japan to build more Patriot missiles domestically, according to people familiar with the matter, as Washington seeks to maintain control over the in-demand air-defense interceptors and boost its own production.
-- 12-06 17:12 [Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap)
-  Asian stocks may open lower Monday, tracking losses in US peers as weak jobs data and renewed concerns over the artificial-intelligence trade dimmed hopes for a year-end rally.
+- 12-06 17:12 [US Stock Futures Edge Higher, Bitcoin Fluctuates: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap)
+  US equity-index futures edged higher in early Asian trading, suggesting a steadier start for stocks after renewed concerns about the artificial intelligence trade triggered a selloff on Wall Street Friday. Bitcoin fluctuated over the weekend.
 - 12-06 16:47 [Australia’s Ruling Labor Party Falls Behind Opposition in Poll](https://www.bloomberg.com/news/articles/2026-12-06/australia-s-ruling-labor-party-falls-behind-opposition-in-poll)
   Australia’s ruling Labor party slumped further in a new opinion poll and now trails the center-right Liberal-National Coalition, giving Opposition Leader Angus Taylor his first lead since taking the helm early this year.
 - 12-06 16:31 [Schumer’s Exit Plan Creates Path for Dealmaking With Trump, GOP](https://www.bloomberg.com/news/articles/2026-12-06/schumer-s-exit-plan-creates-path-for-dealmaking-with-trump-gop)
@@ -633,6 +651,8 @@
 - 12-05 20:57 [Standard Chartered Suffers Mass Outage After Security Curbs](https://www.bloomberg.com/news/articles/2026-12-06/standard-chartered-suffers-widespread-digital-banking-outage)
   Standard Chartered Plc suspended digital banking services in numerous markets over the weekend after abruptly moving to tighten security measures, leading to outages that affected customers across Asia and Africa.
 ### CBS
+- 12-06 18:30 [DOJ investigating Alice Huang for potential foreign agent violations: sources](https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/)
+  The investigation is separate from a preexisting federal probe into possible violations of U.S. export control laws involving the transfer of artificial intelligence technology to China, the sources said.
 - 12-06 17:43 [Multiple tornados as storm system pushes across South](https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas/)
   More than 25,000 people and businesses in Texas, Arkansas, Mississippi and Louisiana were without power Sunday morning.
 - 12-06 16:06 [Israeli opposition leader says he has formed a new government](https://www.cbsnews.com/news/israel-gadi-eisenkot-new-government-netanyahu/)
@@ -693,8 +713,6 @@
   A surfer has been killed in a suspected shark attack on a beach in southeastern Australia.
 - 12-05 21:20 [Head Start could soon see major changes under White House proposal](https://www.cbsnews.com/news/head-start-could-see-major-changes-white-house-proposal/)
   Founded in 1965, Head Start, an early childhood education program, has historically seen itself as an anti-poverty program.
-- 12-05 18:30 [12/5: CBS Weekend News](https://www.cbsnews.com/video/120526-cbs-weekend-news/)
-  Details of Fort Hood shooter's execution; Outrage over killing of Chinese man in NYC.
 ### CNBC
 - 12-06 17:50 [NSA is weighing restrictions on AI-powered cryptography work](https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html)
   Alphabet's Google, ​OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, Reuters reported.
@@ -746,6 +764,16 @@
 ### Fox News
 - 12-07 05:00 [Corporate greed or DC red tape? What’s really driving retailers slashing American jobs and hiring overseas](https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas)
   Kroger is cutting 3,000 U.S. corporate roles while hiring in Bangalore, as Sen. Eric Schmitt blasts it and economists blame Washington's cost policies.
+- 12-06 18:37 [Ex-Raptors forward Jontay Porter admits betting $500 million, rigging his own NBA props for mafia creditors](https://www.foxnews.com/outkick-sports/ex-raptors-forward-jontay-porter-admits-betting-500-million-rigging-nba-props-mafia-creditors)
+  Jontay Porter told "60 Minutes" he bet roughly $500 million, fueling debts to mob creditors and a wire fraud conviction tied to fixed Raptors player props.
+- 12-06 18:31 [Jesse Eisenberg slams Hollywood actor as a 'complete blowhard'](https://www.foxnews.com/entertainment/jesse-eisenberg-slams-hollywood-actor-complete-blowhard)
+  Jesse Eisenberg tells The New York Times he did a movie with a "complete blowhard" co-star, recalling a back injury and a telling chiropractor remark.
+- 12-06 18:26 [Joe Sweeny calls out media coverage of Chinese immigrant Brooklyn chef assaulted by teens](https://www.foxnews.com/media/joe-sweeney-calls-out-media-coverage-chinese-immigrant-brooklyn-chef-assaulted-teens)
+  Joe Sweeny accuses CNN and other media of gaslighting over its coverage of chef Jacky Liang's subway death, asking where the "Stop Asian hate" outrage went.
+- 12-06 18:18 [Browns gave Joe Burrow a bigger problem than the rain as his case for NFL MVP took another hit](https://www.foxnews.com/outkick-sports/browns-gave-joe-burrow-bigger-problem-than-rain-his-case-nfl-mvp-took-another-hit)
+  Joe Burrow and the Cincinnati Bengals fell 27-10 to the Cleveland Browns as the QB took five sacks and a career-most 18 hits, clouding his NFL MVP case.
+- 12-06 18:17 [US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings](https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings)
+  U.S. forces disabled the Iran-linked tanker M/T Fogas in the Gulf of Oman after its crew ignored repeated warnings from American forces, CENTCOM said.
 - 12-06 18:00 [Deadly Seattle highway ambush puts purple Dodge Challenger at center of troopers’ search](https://www.foxnews.com/us/deadly-seattle-highway-ambush-purple-dodge-challenger-center-troopers-search)
   One woman died and two were hurt when gunfire erupted in their car on a Seattle highway, and a purple Dodge Challenger sped off southbound, troopers say.
 - 12-06 17:43 [CIA chief warns Iran's IRGC could oust Mojtaba Khamenei as army, clerics rally behind him](https://www.foxnews.com/world/cia-chief-warns-irans-irgc-could-oust-mojtaba-khamenei-army-clerics-rally-behind-him)
@@ -802,6 +830,8 @@
 - 12-06 06:00 [El Niño's fury is hitting California with full force as most severe forecasts come true](https://www.latimes.com/california/story/2026-12-06/el-ninos-fury-is-hitting-california-with-full-force-as-most-severe-forecasts-come-true)
   The destructive weather to hit California in the last few weeks appears to be growing proof that the region is in the grips of a super El Niño climate pattern, with indications of more challenging weather in the coming weeks.
 ### NBC
+- 12-06 18:16 [Shedeur Sanders helps keep the Cleveland Browns’ playoff hopes alive](https://www.nbcnews.com/sports/nfl/shedeur-sanders-nfl-cleveland-browns-cincinnati-bengals-rcna613159)
+  The Cleveland Browns’ rollercoaster season is making another climb.
 - 12-06 18:00 [Here’s the biggest news you missed this weekend](https://www.nbcnews.com/news/us-news/weekend-rundown-december-6-rcna612956)
   Former Army Maj. Nidal Hasan was executed by firing squad Saturday at Fort Hood, where he carried out a mass shooting in 2009, killing 13 people and injuring more than 30 others.
 - 12-06 14:30 [Israel’s Gadi Eisenkot says he has formed a government that could oust Netanyahu](https://www.nbcnews.com/world/middle-east/eisenkot-israel-new-prime-minister-netanyahu-coalition-knesset-rcna612158)
@@ -818,7 +848,7 @@
   Actor Marlyne Barrett, known for her roles in “Chicago Med” and “The Wire,” died Saturday at the age of 48 following a “brief illness,” according to a statement from Wolf Entertainment.
 - 12-06 10:10 [Attorney general Todd Blanche says he hasn’t seen evidence that Nvidia CEO Jensen Huang committed crimes after tense congressional hearing](https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080)
   Attorney General Todd Blanche said he did not believe “based on watching the hearing” that Nvidia CEO Jensen Huang or the company had broken any laws.
-- 12-06 09:53 [Sen. Chris van Hollen says he’s prepared to withhold Commerce funding over Nvidia scandal](https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074)
+- 12-06 09:53 [Sen. Chris van Hollen says he’s prepared to withhold funding over Nvidia scandal](https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074)
   Sen. Chris van Hollen said he is prepared to withhold funding from the Commerce Department over Secretary Howard Lutnick’s handling of the Nvidia chips scandal.
 - 12-06 09:42 [Todd Blanche says he doesn’t believe Jensen Huang, Nvidia broke laws: Full interview](https://www.nbcnews.com/meet-the-press/video/todd-blanche-says-he-doesn-t-believe-jensen-huang-nvidia-broke-laws-full-interview-274736709978)
   Attorney General Todd Blanche tells Meet the Press the White House and Justice Department need to let investigations into Jensen Huang and Nvidia “run their course.”
@@ -852,6 +882,8 @@
 - 12-06 03:53 [Canada's Barrick suspends Pakistan mining operations after militants kill 8](https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8)
   Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans
 ### NYT
+- 12-06 18:34 [Gadi Eisenkot Says He Is Ready to Form New Government in Israel](https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html)
+  The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.
 - 12-06 18:09 [Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia](https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html)
   In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.
 - 12-06 18:06 [Gadi Eisenkot Says He Is Ready to Form Government in Israel](https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government)
@@ -921,17 +953,15 @@
   A bar in Stockholm that admits only older customers as an antidote to loneliness has grown so popular there are often lines out the door.
 - 12-05 22:29 [New Caps on Some Private Medicare Plans Shut Out Older Americans](https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html)
   People have been racing to find insurance coverage against Monday’s enrollment deadline. Some have had to search for alternate plans because their initial choices were rejected under limits on membership.
-- 12-05 18:49 [M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.](https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html)
-  Team owners have different incentives.
-- 12-05 18:31 [Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says](https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html)
-  “We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.
 ### PBS NewsHour
+- 12-06 18:14 [Gambian President Adama Barrow secures third term](https://www.pbs.org/newshour/world/gambian-president-adama-barrow-secures-third-term)
+  Barrow had been criticized for seeking a third presidential term after he had pledged earlier to introduce a two-term limit.
 - 12-06 16:49 [F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says](https://www.pbs.org/newshour/world/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by-another-u-s-aircraft-military-says)
   U.S. Central Command said on social media that the downing on Friday followed multiple "aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz" by Iran's paramilitary Revolutionary Guard.
 - 12-06 16:24 [GOP midterm losses mean new openings and risks for potential 2028 presidential candidates](https://www.pbs.org/newshour/politics/gop-midterm-losses-mean-new-openings-and-risks-for-potential-2028-presidential-candidates)
   Sensing an opening, politicians who had previously demurred or tiptoed around pursuing their ambitions are now reconsidering their options. Others are making moves to boost their visibility.
 - 12-06 15:45 [Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South](https://www.pbs.org/newshour/nation/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south)
-  A radar-confirmed tornado destroyed multiple buildings early Sunday in the city of Siloam Springs, Arkansas, near the state line with Oklahoma. Other twisters were reported in Alabama, Louisiana, Texas and Mississippi on Sunday.
+  A radar-confirmed tornado destroyed or damaged more than 200 buildings early Sunday in Siloam Springs, a city of fewer than 25,000 people near the Arkansas line with Oklahoma. Other twisters were reported in Alabama, Louisiana, Texas and Mississippi.
 - 12-06 15:07 [Israeli opposition leader Eisenkot says he has formed a new government for parliament approval](https://www.pbs.org/newshour/world/israeli-opposition-leader-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval)
   The Knesset, or parliament, will vote in the coming days on approval of the government, followed by swearing-in and an official handoff of power. The vote must take place within seven days of Eisenkot's notification.
 - 12-06 13:55 [The quest to understand a tick-borne allergy to red meat](https://www.pbs.org/newshour/health/the-quest-to-understand-a-tick-borne-allergy-to-red-meat)
@@ -952,16 +982,16 @@
 - 12-06 10:38 [‘Senator AOC’: Chuck Schumer's retirement avoids a brewing 2028 challenge](https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068)
   Rep. Alexandria Ocasio-Cortez has the right of first refusal for the now-open New York Senate seat, more than a dozen Democrats told POLITICO.
 ### Washington Post
-- 12-06 18:11 [Officials tap $300M TikTok settlement to pay for Trump’s arch](https://www.washingtonpost.com/politics/2026/12/06/officials-tap-300m-tiktok-settlement-pay-trumps-arch/)
-  The move comes as President Donald Trump tries to rapidly remake Washington without seeking approval or money from the current Congress — which he has touted as a boon to taxpayers.
+- 12-06 18:32 [Israel’s Eisenkot says he has votes to oust Netanyahu and form government](https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/)
+  The new government, announced by former military chief Gadi Eisenkot after weeks of tumultuous negotiations, must be approved by Israel’s parliament.
+- 12-06 18:11 [Officials plan to tap $300M TikTok settlement to pay for Trump’s arch](https://www.washingtonpost.com/politics/2026/12/06/officials-tap-300m-tiktok-settlement-pay-trumps-arch/)
+  The plan comes as President Donald Trump tries to rapidly remake Washington without seeking approval or money from the current Congress — which he has touted as a boon to taxpayers.
 - 12-06 17:00 [Birth of rare polar bear triplets celebrated at Danish wildlife park](https://www.washingtonpost.com/world/2026/12/05/birth-rare-polar-bear-triplets-celebrated-danish-wildlife-park/)
   The park’s chief zoologist described the births as a boost for European breeding efforts.
 - 12-06 16:49 [Chuck Schumer won’t seek reelection in 2028: ‘This is where we pass the baton’](https://www.washingtonpost.com/politics/2026/12/06/schumer-says-he-will-not-seek-re-election-2028/)
   The longtime senator vowed to spend the next two years fighting President Donald Trump’s political movement and working to set Democrats up to capture the White House.
 - 12-06 16:44 [Ocasio-Cortez draws speculation as contender to succeed Schumer in Senate](https://www.washingtonpost.com/politics/2026/12/06/aoc-draws-speculation-potential-contender-chuck-schumer-senate-seat/)
   Multiple U.S. senators on Sunday praised the New York congresswoman's credentials for a possible Senate bid.
-- 12-06 16:33 [Israel’s Gadi Eisenkot announces plan for new government that would oust Netanyahu](https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/)
-  The new government, announced by former military chief Gadi Eisenkot after weeks of tumultuous negotiations, must be approved by Israel’s parliament.
 - 12-06 15:49 [What Schumer’s departure means for the future of the Democratic Party](https://www.washingtonpost.com/politics/2026/12/06/what-schumers-departure-means-future-democratic-party/)
   Sen. Chuck Schumer’s departure triggers high-profile succession contests in 2028 to represent New York in the Senate and to lead Senate Democrats.
 - 12-06 15:45 [Iran ends legal limbo for women who use motorcycles](https://www.washingtonpost.com/world/2026/12/06/iran-ends-legal-limbo-women-who-use-motorcycles/)
@@ -1003,7 +1033,7 @@
 - 12-05 18:56 [Army executes Fort Hood shooter Nidal Hasan by firing squad](https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad/)
   The former Army psychiatrist carried out a 2009 massacre that left 13 people dead and more than 30 injured. It was the military’s first execution since 1961.
 
-## 中国（124）
+## 中国（125）
 ### CGTN
 - 12-05 21:26 [Zero tariffs power Asia's largest cold-brew freeze-dried coffee hub](https://news.cgtn.com/news/2026-12-06/Zero-tariffs-power-Asia-s-largest-cold-brew-freeze-dried-coffee-hub-1SD3sEBIky4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China)
   Zero tariffs power Asia's largest cold-brew freeze-dried coffee hub
@@ -1038,6 +1068,8 @@
 - 12-05 19:10 [Elon Musk supports “Chinese lives matter” post on X](https://newsus.cgtn.com/news/2026-12-06/Elon-Musk-supports-Chinese-lives-matter-post-on-X-1SE2f32AZgc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World)
   Billionaire Elon Musk has voiced support for the message “Chinese lives matter” following the death of a Chinese chef who was beaten on a New York City subway.
 ### 中新社
+- 12-06 18:18 [妻子驾车撞伤2人 日本防卫大臣小泉进次郎道歉](https://www.chinanews.com.cn/gj/2026/12-07/10743962.shtml)
+  中新网12月7日电 据日本TBS电视台报道，当地时间6日晚，日本防卫大臣小泉进次郎就妻子驾车撞伤2人一事致歉。
 - 12-06 18:00 [“我做到了” 艾森科特宣布成功组建以色列政府](https://www.chinanews.com.cn/gj/2026/12-07/10743961.shtml)
   中新网12月7日电 据《以色列时报》报道，当地时间12月6日晚，以色列总统发言人发布消息，获以总统授权组阁的正直党领导人艾森科特当晚正式通知以总统赫尔佐格，他已成功组建政府，并将提交议会批准。
 - 12-06 17:45 [12月7日新闻早报](https://www.chinanews.com.cn/iframe/2026/12-07/10743960.shtml)
@@ -1255,10 +1287,14 @@
 - 12-05 19:00 [Amid live music, talk show boom in China, shopping centres attempt to cash in](https://www.scmp.com/business/china-business/article/3376839/amid-live-music-talk-show-boom-china-shopping-centres-attempt-cash)
   China’s real estate industry has received an unexpected boost from entertainment businesses like talk shows and pop concerts, with some operators chasing venues in prime locations to meet consumers’ rising demand for personal enrichment and culture. Performances by artists emerged as a key driver for occupancy growth in major cities like Shanghai, with shopping plazas among the top beneficiaries o…
 
-## 欧洲（228）
+## 欧洲（233）
 ### BBC
+- 12-06 18:27 ['We know what they're capable of now' - can Spurs push for Champions League?](https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss)
+  Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.
 - 12-06 17:51 [Watch: What hurdles remain before a new Israeli government forms?](https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss)
   Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.
+- 12-06 17:06 [Who has made Troy's Premier League team of the week?](https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss)
+  After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?
 - 12-06 16:45 [Kevin Godley: 10cc star and music video pioneer dies aged 81](https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss)
   He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.
 - 12-06 16:31 [Extraordinary era is over - but Arsenal set pace in throwback season](https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss)
@@ -1492,16 +1528,22 @@
 - 12-06 04:55 [Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares](https://www.france24.com/en/hezbollah-vows-to-protest-lebanon-govt-indefinitely-as-violence-flares)
   Lebanese President Joseph Aoun on Sunday warned against escalation following clashes between pro-Hezbollah protesters and security forces.
 ### Guardian
-- 12-06 18:04 [Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates](https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates)
-  Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister The American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a statement : “Earlier today, Gadi Eisenkot took the next step toward forming a new Israeli governing coalition, announcing that he has the votes needed to be swor…
-- 12-06 18:00 [NFL week 13: Bills v Patriots, Panthers v Vikings and more – live](https://www.theguardian.com/sport/live/2026/dec/06/nfl-week-13-bengals-v-browns-49ers-v-giants-and-more-live)
+- 12-06 18:41 [NFL week 13: Bills v Patriots, Panthers v Vikings and more – live](https://www.theguardian.com/sport/live/2026/dec/06/nfl-week-13-bengals-v-browns-49ers-v-giants-and-more-live)
   Lions hit by injuries in win, Bears fightback floors Jags NFL investigate handling of Hurts’ clots | Mail Graham It’s GOOD! 49ers 0-3 Giants 11:57, 1st quarter D Zvada 31 yard field goal D Samson 17 yard rush Continue reading...
+- 12-06 18:27 [European football: Betis strike late to seal incredible 6-5 win over Atlético](https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus)
+  Atlético and Real Madrid drop points in pursuit of Barça Fan clashes mar Dortmund win, Lazio draw with Atalanta Ez Abde struck in the final seconds to earn Real Betis a sensational 6-5 victory at Atlético Madrid in one of the wildest matches in La Liga history. Marc Pubill and Giuliano Simeone fired the hosts into an early two-goal lead but Isco pulled one back for Betis before half-time. Abde lev…
+- 12-06 18:24 [US military kills 2 in strike on alleged drug boat in Caribbean](https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean)
+  Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025 The US military said on Sunday it blew up a boat accused of smuggling drugs in the Caribbean Sea, killing two people as the Trump administration wages a campaign against suspected drug traffickers in Latin America. The latest attack on Saturday brings the number of people who have been killed…
+- 12-06 18:12 [F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says](https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting)
+  US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft. US Central Command (Centcom) said on social media on Sunday that the downing on Friday followed multiple “aerial drone and missile threats launched …
+- 12-06 18:04 [Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened](https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates)
+  Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister The American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a statement : “Earlier today, Gadi Eisenkot took the next step toward forming a new Israeli governing coalition, announcing that he has the votes needed to be swor…
 - 12-06 17:57 [I See Buildings Fall Like Lightning named best British independent film](https://www.theguardian.com/film/2026/dec/06/i-see-buildings-fall-like-lightning-named-best-british-independent-film)
   Winning film takes home five prizes at British independent film awards as top contender Elsinore and its star, Andrew Scott, miss out The social realist drama I See Buildings Fall Like Lightning has been named the best British independent film of the year, in a ceremony that snubbed the top contender Elsinore and its star, Andrew Scott. The winning film, which follows five friends from a working-c…
 - 12-06 17:30 [NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis](https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis)
   Exclusive: Practice to be key performance measure for first time in England and failing hospital bosses will face sack Hospitals with the worst levels of corridor care are to be named and shamed in league tables and failing NHS bosses sacked under radical plans to end the practice, as a Guardian analysis reveals more than 100,000 patients are being left in overflow areas every month. Corridor care…
-- 12-06 17:03 [NSW resident isolating as possible first Ebola case in Australia](https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia)
-  Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast New South Wales health authorities say they are supporting a person who could have Ebola after recently returning from the Democratic Republic of the Congo, which has a current outbreak of the disease. NSW Health said …
+- 12-06 17:03 [NSW man isolating as possible first Ebola case in Australia](https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia)
+  Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast A New South Wales man with a possible Ebola infection has undergone testing at a biocontainment facility in Sydney after returning from the epicentre of a deadly outbreak. The man had recently returned from a work trip…
 - 12-06 17:00 [NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary](https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary)
   Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians Gaza documentary NAZA to stream on the Guardian for free on 7 December • NAZA is in cinemas worldwide and will screen for free on the Guardian’s website at 2pm on 7 December . Sign up here to be emailed a link when the film is live Continue reading...
 - 12-06 17:00 [UK’s online creators risk losing audience trust by flouting ad rules, report warns](https://www.theguardian.com/media/2026/dec/06/online-creators-risk-losing-audience-trust-by-flouting-ad-rules-report-warns)
@@ -1521,9 +1563,9 @@
 - 12-06 15:00 [Southern California beaches close after storm-related sewage spills into ocean](https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff)
   Closure affects beaches in Los Angeles and Ventura as discharge poses health risks to swimmers and surfers Several beaches in Los Angeles and Ventura are scheduled to be closed until Monday after millions of gallons of sewage and storm runoff were discharged, posing a health risk to swimmers and surfers in southern California. The Los Angeles county department of public health and the county of Ve…
 - 12-06 14:34 [After three decades and two comebacks, is this the end of Netanyahu’s political career?](https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics)
-  The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Israel politics live – latest updates Benjamin Netanyahu looks set to be ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary just yet – let alone declaring the end of the Netanyahu era. He has dominated Isra…
+  The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Benjamin Netanyahu looks set to be ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary just yet – let alone declaring the end of the Netanyahu era. He has dominated Israeli politics for three decades, but ha…
 - 12-06 14:22 [Israel’s Eisenkot announces he can form government and oust Netanyahu](https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change)
-  Confidence vote expected within days to determine whether opposition leader can unseat current PM After three decades and two comebacks, is this the end of Netanyahu’s political career? Israel politics live – latest updates Gadi Eisenkot announced late on Sunday that he had formed an “emergency government” to oust Benjamin Netanyahu, which he will put to a vote in the Knesset this week. If it pass…
+  Confidence vote expected within days to determine whether opposition leader can unseat current PM Is this the end of Netanyahu’s political career? Gadi Eisenkot announced late on Sunday that he had formed an “emergency government” to oust Benjamin Netanyahu, which he will put to a vote in the Knesset this week. If it passes, the former head of Israel’s military will become its 15th prime minister,…
 - 12-06 14:11 [Max Verstappen hauls his way back to win thrilling Abu Dhabi GP in final race of F1 season](https://www.theguardian.com/sport/2026/dec/06/max-verstappen-wins-abu-dhabi-f1-grand-prix-oscar-piastri-kimi-antonelli)
   Dutchman dedicates victory to recently deceased uncle Norris penalty hands Red Bull third in constructors’ race Max Verstappen once more delivered a definitive demonstration of why the four-time champion can never be written off and with it a reminder that he can be expected to line up front and centre in the title fight next season, after a mighty comeback victory where he took the lead on the pe…
 - 12-06 14:10 [Police advise pro-Palestine protester in Cornwall to add full stop to sign to avoid arrest](https://www.theguardian.com/world/2026/dec/06/police-cornwall-pro-palestine-protester-sign-full-stop)
@@ -1536,8 +1578,6 @@
   For the first time in a number of years, Tottenham brought hope into this bitter neighbour spat. They were in form, Roberto De Zerbi’s methods taking effect and the question that burned was whether they could free themselves from Arsenal’s vice-like grip. Mikel Arteta had overseen seven wins and a draw in the previous eight north London derbies. This fixture has been his. It belonged to Spurs on t…
 - 12-06 13:27 [Fire, fog and a samba train: photos of the weekend](https://www.theguardian.com/news/gallery/2026/dec/06/fire-fog-and-a-samba-train-photos-of-the-weekend)
   The Guardian’s picture editors select photographs from around the world, updated throughout the day Continue reading...
-- 12-06 13:24 [European football: Real Madrid held at Athletic Club after Tchouaméni sees red](https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus)
-  Madrid trail Barça by eight points after 1-1 Bilbao draw Dortmund’s derby win at Schalke marred by fan clashes Ez Abde struck in the final seconds to earn Real Betis a sensational 6-5 victory at Atlético Madrid in one of the wildest matches in La Liga history. Marc Pubill and Giuliano Simeone fired the hosts into an early two-goal lead but Isco pulled one back for Betis before half-time. Abde leve…
 - 12-06 13:10 [Burnham to make decision on BBC funding within days, sources say](https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister)
   PM likely to cut TV licence fee and offer discounts for poorer viewers in return for making streaming users pay Andy Burnham will decide the fate of the BBC within days, according to government sources, with the prime minister likely to offer a cut in the TV licence fee and discounts for poorer viewers in return for forcing more people to pay for the corporation. Burnham has been presented with a …
 - 12-06 12:30 [The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial](https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-lebanon-the-devastation-of-israels-spring-attacks-persists-and-fresh-threats-loom)
@@ -1665,6 +1705,8 @@
 - 12-05 22:26 [Tiger’s zoo escape in India prompts search using drones, commandos … and goats](https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna)
   Blood and live goats placed as bait to lure big cat named T37, which had been captured and kept in a zoo in Tamil Nadu after reports it had killed two people India’s southernmost state has deployed commandos, thermal drones and even goats in a bid to find a tiger that escaped from its zoo enclosure. The tiger, named T37, was found to be missing from its cage at the Arignar Anna zoological park, al…
 ### 德国之声
+- 12-06 18:26 [US says American aircraft mistakenly targeted F-16 downed near Iran](https://www.dw.com/en/us-says-american-aircraft-mistakenly-targeted-f-16-downed-near-iran/a-80154172?maca=en-rss-en-all-1573-rdf)
+  The US military says a preliminary assessment points to "incorrect targeting" by another American aircraft. Meanwhile, the Pentagon says it will no longer refer to such incidents as "friendly fire."
 - 12-06 14:30 [Gadi Eisenkot: A former IDF general and Israel's next prime minister](https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf)
   Gadi Eisenkot looks set to take on Israel's top job. A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu. But some key points stand out.
 - 12-06 14:20 [Israel: Gadi Eisenkot tells president he can form government](https://www.dw.com/en/israel-gadi-eisenkot-tells-president-he-can-form-government/a-80110414?maca=en-rss-en-all-1573-rdf)
@@ -1718,7 +1760,7 @@
 - 12-05 20:49 [Human remains found after shark attack on surfer in Australia](https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf)
   A surfboard was also found by the search and rescue operation launched after the reported shark attack.
 
-## 日韩（148）
+## 日韩（149）
 ### KBS
 - 12-06 00:26 [Judges' Meetings to Continue Nationwide Over Chief Justice Impeachment Push](https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206055)
   [Politics] : Judges are stepping up discussions over efforts to impeach Supreme Court Chief Justice Jo Hee-de, with meetings scheduled at courts across the country through the end of this month. Seoul Central District Court, the country's largest court, will hold separate meetings of single-panel judges at 1 p.m. ... [more...]
@@ -1731,6 +1773,12 @@
 - 12-05 22:44 [Weekend Downpours and Strong Winds Cause Widespread Damage Nationwide](https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206051)
   [Domestic] : Heavy rain and strong winds swept across the country over the weekend, causing widespread damage, traffic accidents and travel disruptions, with rainfall exceeding 100 millimeters in some areas. According to police and fire authorities Sunday, three camper vans were stranded by rising river waters in ... [more...]
 ### The Japan Times
+- 12-06 17:49 [Another American aircraft brought down U.S. F-16 jet near Strait of Hormuz, U.S. military says](https://www.japantimes.co.jp/news/2026/12/07/world/us-f16-jet-strait-of-hormuz/)
+  The pilot was rescued and was "in good condition," according to the U.S. military.
+- 12-06 17:24 [U.S. NSA weighing restrictions on AI-powered cryptography work](https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/)
+  Alphabet's Google, OpenAI and Anthropic already have paused AI-powered cryptography research at the request of the NSA.
+- 12-06 17:19 [Eisenkot says he’s clinched a coalition to topple Netanyahu](https://www.japantimes.co.jp/news/2026/12/07/world/politics/israel-eisenkot-coalition-netanyahu/)
+  The son of Moroccan Jewish immigrants, Eisenkot differs greatly from the Tel Aviv-born, telegenic and English-fluent Netanyahu, a former commando officer and MIT graduate.
 - 12-06 17:00 [Japan’s growing ranks of Afghan refugees still seeking stability](https://www.japantimes.co.jp/community/2026/12/07/issues/afghanistan-refugees-japan/)
   While some Afghans with Japan ties are still seeking a way into the country, the ones who have settled here continue to strive for stability.
 - 12-06 07:26 [U.S. Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT](https://www.japantimes.co.jp/news/2026/12/06/world/politics/chuck-schumer-to-retire/)
@@ -1777,12 +1825,6 @@
   The day began for United with the team effectively trapped inside their training HQ by around 100 protesters wearing black masks and face coverings.
 - 12-05 19:00 [Woods shows improvement by firing 73 in golf comeback](https://www.japantimes.co.jp/sports/2026/12/06/more-sports/woods-improvement-golf-comeback/)
   The PGA Tour's Hero World Challenge marks Tiger Woods first tournament since missing the cut at the 2024 British Open.
-- 12-05 18:50 [Venezuela opposition leader’s convoy attacked during pilgrimage to basilica](https://www.japantimes.co.jp/news/2026/12/06/world/politics/venezuela-opposition-chief-convoy-attacked/)
-  No one was hurt after pro-government protesters, known locally as chavistas, damaged vehicles in the convoy, the National Press Workers' Union said.
-- 12-05 18:44 [Hegseth says U.S. expects Japan spending hike as senior defense official heads to Tokyo](https://www.japantimes.co.jp/news/2026/12/06/japan/politics/us-hegseth-japan-defense-spending/)
-  A senior Pentagon official will travel to Tokyo for talks on the issue this week as the Japanese government weighs a new five-year budget.
-- 12-05 18:36 [The hypermasculine world of sumo and the women who hold its secrets](https://www.japantimes.co.jp/sports/2026/12/06/sumo/secret-world-sumo-okamisan/)
-  The wives of the stablemasters are the only woman in the hypermasculine world of sumo, where rank determines everything.
 ### The Korea Herald
 - 12-06 18:00 [[Graphic News] S. Korea’s rice production falls for 5th year in 2026](https://www.koreaherald.com/article/10960596)
   South Korea’s rice output declined for the fifth consecutive year in 2026 amid changing dietary habits, data showed, with the cultivation area also reaching a new low. Rice production decreased 0.9 percent on-year to 3.5 million tons this year, according to data compiled by the Ministry of Data and Statistics. It marked the fourth-lowest level since the government began compiling the data in 1965.…
@@ -1936,6 +1978,8 @@
 - 12-06 18:16 [South Korea's rise poses a question: Can Japan accept an equal partner?](https://asia.nikkei.com/spotlight/comment/south-korea-s-rise-poses-a-question-can-japan-accept-an-equal-partner)
 - 12-06 18:16 [China's carbide cutting tool exports to Japan double amid tungsten curbs](https://asia.nikkei.com/spotlight/supply-chain/china-s-carbide-cutting-tool-exports-to-japan-double-amid-tungsten-curbs)
 ### 韩联社
+- 12-06 18:14 ['White Blast' breaks 1 mln, tops weekend box office for 3rd week](https://en.yna.co.kr/view/AEN20261207001200315)
+  SEOUL, Dec. 7 (Yonhap) -- The Korean film "White Blast" topped the local box off...
 - 12-06 17:53 [Asset managers' Q3 net sharply down on fall in investment gains](https://en.yna.co.kr/view/AEN20261207000900320)
   SEOUL, Dec. 7 (Yonhap) -- Asset management firms in South Korea saw their combin...
 - 12-06 16:58 [(EDITORIAL from Korea JoongAng Daily on Dec. 7)](https://en.yna.co.kr/view/AEN20261207000600315)
@@ -1971,13 +2015,3 @@
 - 12-05 20:13 [2 of 5 major banks exceed annual household loan growth targets](https://en.yna.co.kr/view/AEN20261206000500320)
   SEOUL, Dec. 6 (Yonhap) -- Growth in household loans at two of South Korea's five...
 
-## 本次没抓到的源
-- National Post · https://nationalpost.com/feed · <unknown>:2:0: syntax error
-- Financial Post · https://financialpost.com/feed · <unknown>:2:0: syntax error
-- USA Today · https://rssfeeds.usatoday.com/UsatodaycomNation-TopStories · <unknown>:2:0: syntax error
-- USA Today · https://rssfeeds.usatoday.com/UsatodaycomWorld-TopStories · <unknown>:2:0: syntax error
-- 中国日报 · https://www.chinadaily.com.cn/rss/china_rss.xml · HTTP 404
-- 中国日报 · https://www.chinadaily.com.cn/rss/world_rss.xml · HTTP 404
-- 中国日报 · https://www.chinadaily.com.cn/rss/bizchina_rss.xml · HTTP 404
-- 共同社 · https://english.kyodonews.net/rss/news.xml · HTTP 404
-- 共同社 · https://english.kyodonews.net/feed/ · HTTP 404

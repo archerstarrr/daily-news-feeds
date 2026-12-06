@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T23:17:57.747774+00:00",
- "feeds_ok": 83,
- "feeds_total": 92,
- "items_48h": 1362,
+ "updated": "2026-12-06T23:50:21.971749+00:00",
+ "feeds_ok": 72,
+ "feeds_total": 72,
+ "items_48h": 1393,
  "feeds": [
   {
    "source": "CBC",
@@ -13,7 +13,7 @@
    "count": 20,
    "error": null,
    "newest": "2026-12-06T23:03:49+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "CBC",
@@ -24,7 +24,7 @@
    "count": 20,
    "error": null,
    "newest": "2026-12-06T23:01:37+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "CBC",
@@ -35,7 +35,7 @@
    "count": 20,
    "error": null,
    "newest": "2026-12-06T23:03:49+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "CBC",
@@ -46,7 +46,7 @@
    "count": 20,
    "error": null,
    "newest": "2026-12-06T19:26:34+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "CBC",
@@ -57,7 +57,7 @@
    "count": 20,
    "error": null,
    "newest": "2026-12-06T22:45:46+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Radio-Canada",
@@ -67,8 +67,8 @@
    "http": 200,
    "count": 14,
    "error": null,
-   "newest": "2026-12-06T22:32:06+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-06T23:34:41+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "CTV News",
@@ -78,8 +78,8 @@
    "http": 200,
    "count": 100,
    "error": null,
-   "newest": "2026-12-07T03:10:06+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-07T03:42:05+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "CTV News",
@@ -90,7 +90,7 @@
    "count": 22,
    "error": null,
    "newest": "2026-12-07T02:15:48+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Global News",
@@ -100,8 +100,8 @@
    "http": 200,
    "count": 10,
    "error": null,
-   "newest": "2026-12-06T22:37:13+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-06T23:42:42+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "The Globe and Mail",
@@ -112,7 +112,7 @@
    "count": 100,
    "error": null,
    "newest": "2026-12-06T21:45:33+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "The Globe and Mail",
@@ -123,7 +123,7 @@
    "count": 100,
    "error": null,
    "newest": "2026-12-06T20:26:55+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "The Globe and Mail",
@@ -134,7 +134,7 @@
    "count": 100,
    "error": null,
    "newest": "2026-12-06T22:13:26+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Toronto Star",
@@ -145,29 +145,7 @@
    "count": 50,
    "error": null,
    "newest": "2026-12-06T22:53:34+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
-  },
-  {
-   "source": "National Post",
-   "region": "加拿大",
-   "url": "https://nationalpost.com/feed",
-   "ok": false,
-   "http": 200,
-   "count": 0,
-   "error": "<unknown>:2:0: syntax error",
-   "newest": null,
-   "last_ok": null
-  },
-  {
-   "source": "Financial Post",
-   "region": "加拿大",
-   "url": "https://financialpost.com/feed",
-   "ok": false,
-   "http": 200,
-   "count": 0,
-   "error": "<unknown>:2:0: syntax error",
-   "newest": null,
-   "last_ok": null
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "CityNews",
@@ -177,8 +155,8 @@
    "http": 200,
    "count": 15,
    "error": null,
-   "newest": "2026-12-06T21:28:42+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-06T23:19:38+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "NYT",
@@ -186,10 +164,10 @@
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
    "ok": true,
    "http": 200,
-   "count": 13,
+   "count": 15,
    "error": null,
-   "newest": "2026-12-06T22:42:13+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-06T23:34:57+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "NYT",
@@ -199,8 +177,8 @@
    "http": 200,
    "count": 57,
    "error": null,
-   "newest": "2026-12-06T23:09:18+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-06T23:34:57+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "NYT",
@@ -211,7 +189,7 @@
    "count": 50,
    "error": null,
    "newest": "2026-12-06T20:30:16+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "NYT",
@@ -222,7 +200,7 @@
    "count": 24,
    "error": null,
    "newest": "2026-12-06T16:46:39+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Washington Post",
@@ -232,8 +210,8 @@
    "http": 200,
    "count": 11,
    "error": null,
-   "newest": "2026-12-06T22:00:00+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-06T23:32:14+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Washington Post",
@@ -244,7 +222,7 @@
    "count": 16,
    "error": null,
    "newest": "2026-12-06T11:00:01+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Washington Post",
@@ -255,62 +233,7 @@
    "count": 28,
    "error": null,
    "newest": "2026-12-06T23:11:33+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
-  },
-  {
-   "source": "WSJ",
-   "region": "美国",
-   "url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml",
-   "ok": true,
-   "http": 200,
-   "count": 20,
-   "error": null,
-   "newest": "2025-01-27T19:23:00+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
-  },
-  {
-   "source": "WSJ",
-   "region": "美国",
-   "url": "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml",
-   "ok": true,
-   "http": 200,
-   "count": 20,
-   "error": null,
-   "newest": "2025-01-24T20:37:00+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
-  },
-  {
-   "source": "WSJ",
-   "region": "美国",
-   "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
-   "ok": true,
-   "http": 200,
-   "count": 20,
-   "error": null,
-   "newest": "2025-01-27T19:26:00+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
-  },
-  {
-   "source": "USA Today",
-   "region": "美国",
-   "url": "https://rssfeeds.usatoday.com/UsatodaycomNation-TopStories",
-   "ok": false,
-   "http": 200,
-   "count": 0,
-   "error": "<unknown>:2:0: syntax error",
-   "newest": null,
-   "last_ok": null
-  },
-  {
-   "source": "USA Today",
-   "region": "美国",
-   "url": "https://rssfeeds.usatoday.com/UsatodaycomWorld-TopStories",
-   "ok": false,
-   "http": 200,
-   "count": 0,
-   "error": "<unknown>:2:0: syntax error",
-   "newest": null,
-   "last_ok": null
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Bloomberg",
@@ -320,8 +243,8 @@
    "http": 200,
    "count": 20,
    "error": null,
-   "newest": "2026-12-06T23:07:48+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-06T23:41:11+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Bloomberg",
@@ -332,7 +255,7 @@
    "count": 20,
    "error": null,
    "newest": "2026-12-06T22:30:00+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Bloomberg",
@@ -343,7 +266,7 @@
    "count": 12,
    "error": null,
    "newest": "2026-12-06T23:15:01+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "CNN",
@@ -354,7 +277,7 @@
    "count": 50,
    "error": null,
    "newest": "2024-04-09T15:25:18+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "CNN",
@@ -365,7 +288,7 @@
    "count": 29,
    "error": null,
    "newest": "2023-09-18T02:57:08+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "NBC",
@@ -375,8 +298,8 @@
    "http": 200,
    "count": 25,
    "error": null,
-   "newest": "2026-12-06T23:00:43+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-06T23:16:21+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "ABC",
@@ -387,7 +310,7 @@
    "count": 25,
    "error": null,
    "newest": "2026-12-06T19:38:43+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "ABC",
@@ -398,7 +321,7 @@
    "count": 25,
    "error": null,
    "newest": "2026-12-06T22:02:15+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "CBS",
@@ -408,8 +331,8 @@
    "http": 200,
    "count": 30,
    "error": null,
-   "newest": "2026-12-06T22:43:07+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-06T23:30:05+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "CBS",
@@ -420,7 +343,7 @@
    "count": 30,
    "error": null,
    "newest": "2026-12-06T21:06:49+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Fox News",
@@ -431,7 +354,7 @@
    "count": 25,
    "error": null,
    "newest": "2026-12-07T10:00:38+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Fox News",
@@ -441,8 +364,8 @@
    "http": 200,
    "count": 25,
    "error": null,
-   "newest": "2026-12-06T22:43:43+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-06T23:17:39+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "NPR",
@@ -453,7 +376,7 @@
    "count": 10,
    "error": null,
    "newest": "2026-12-06T20:46:57+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "NPR",
@@ -464,7 +387,7 @@
    "count": 10,
    "error": null,
    "newest": "2026-12-06T22:49:07+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "NPR",
@@ -475,7 +398,7 @@
    "count": 10,
    "error": null,
    "newest": "2026-12-06T10:00:00+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "PBS NewsHour",
@@ -485,8 +408,8 @@
    "http": 200,
    "count": 20,
    "error": null,
-   "newest": "2026-12-06T21:49:24+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-06T23:14:59+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "CNBC",
@@ -497,7 +420,7 @@
    "count": 30,
    "error": null,
    "newest": "2026-12-06T22:50:16+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "CNBC",
@@ -508,7 +431,7 @@
    "count": 30,
    "error": null,
    "newest": "2026-12-06T22:50:16+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "CNBC",
@@ -519,7 +442,7 @@
    "count": 30,
    "error": null,
    "newest": "2026-12-06T20:23:06+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Los Angeles Times",
@@ -530,7 +453,7 @@
    "count": 92,
    "error": null,
    "newest": "2026-12-06T11:00:00+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Politico",
@@ -541,7 +464,7 @@
    "count": 30,
    "error": null,
    "newest": "2026-12-06T15:38:12+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Axios",
@@ -552,62 +475,7 @@
    "count": 100,
    "error": null,
    "newest": "2026-12-06T22:50:08+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
-  },
-  {
-   "source": "新华社",
-   "region": "中国",
-   "url": "https://english.news.cn/rss/worldrss.xml",
-   "ok": true,
-   "http": 200,
-   "count": 20,
-   "error": null,
-   "newest": "2018-01-24T00:00:00+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
-  },
-  {
-   "source": "新华社",
-   "region": "中国",
-   "url": "https://english.news.cn/rss/chinarss.xml",
-   "ok": true,
-   "http": 200,
-   "count": 20,
-   "error": null,
-   "newest": "2017-05-07T00:00:00+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
-  },
-  {
-   "source": "人民日报",
-   "region": "中国",
-   "url": "http://www.people.com.cn/rss/politics.xml",
-   "ok": true,
-   "http": 200,
-   "count": 100,
-   "error": null,
-   "newest": "2025-06-05T00:00:00+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
-  },
-  {
-   "source": "人民日报",
-   "region": "中国",
-   "url": "http://www.people.com.cn/rss/world.xml",
-   "ok": true,
-   "http": 200,
-   "count": 100,
-   "error": null,
-   "newest": "2025-06-05T00:00:00+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
-  },
-  {
-   "source": "人民日报",
-   "region": "中国",
-   "url": "http://www.people.com.cn/rss/finance.xml",
-   "ok": true,
-   "http": 200,
-   "count": 100,
-   "error": null,
-   "newest": "2025-06-05T00:00:00+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "CGTN",
@@ -618,7 +486,7 @@
    "count": 50,
    "error": null,
    "newest": "2026-12-06T02:26:38+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "CGTN",
@@ -629,40 +497,7 @@
    "count": 50,
    "error": null,
    "newest": "2026-12-06T02:24:51+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
-  },
-  {
-   "source": "中国日报",
-   "region": "中国",
-   "url": "https://www.chinadaily.com.cn/rss/china_rss.xml",
-   "ok": false,
-   "http": 404,
-   "count": 0,
-   "error": "HTTP 404",
-   "newest": null,
-   "last_ok": null
-  },
-  {
-   "source": "中国日报",
-   "region": "中国",
-   "url": "https://www.chinadaily.com.cn/rss/world_rss.xml",
-   "ok": false,
-   "http": 404,
-   "count": 0,
-   "error": "HTTP 404",
-   "newest": null,
-   "last_ok": null
-  },
-  {
-   "source": "中国日报",
-   "region": "中国",
-   "url": "https://www.chinadaily.com.cn/rss/bizchina_rss.xml",
-   "ok": false,
-   "http": 404,
-   "count": 0,
-   "error": "HTTP 404",
-   "newest": null,
-   "last_ok": null
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "中新社",
@@ -672,8 +507,8 @@
    "http": 200,
    "count": 30,
    "error": null,
-   "newest": "2026-12-06T23:00:25+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-06T23:18:36+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "中新社",
@@ -683,19 +518,8 @@
    "http": 200,
    "count": 30,
    "error": null,
-   "newest": "2026-12-06T23:00:25+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
-  },
-  {
-   "source": "环球时报",
-   "region": "中国",
-   "url": "https://www.globaltimes.cn/rss/outbrain.xml",
-   "ok": true,
-   "http": 200,
-   "count": 50,
-   "error": null,
-   "newest": "2026-10-09T14:14:28+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-06T23:18:36+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "南华早报",
@@ -706,7 +530,7 @@
    "count": 50,
    "error": null,
    "newest": "2026-12-06T21:30:06+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "南华早报",
@@ -717,7 +541,7 @@
    "count": 50,
    "error": null,
    "newest": "2026-12-06T23:00:17+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "南华早报",
@@ -728,7 +552,7 @@
    "count": 50,
    "error": null,
    "newest": "2026-12-06T23:00:17+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "BBC",
@@ -736,10 +560,10 @@
    "url": "https://feeds.bbci.co.uk/news/rss.xml",
    "ok": true,
    "http": 200,
-   "count": 31,
+   "count": 33,
    "error": null,
-   "newest": "2026-12-06T21:45:56+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-06T23:27:20+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "BBC",
@@ -750,7 +574,7 @@
    "count": 34,
    "error": null,
    "newest": "2026-12-06T22:51:59+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "BBC",
@@ -761,7 +585,7 @@
    "count": 55,
    "error": null,
    "newest": "2026-12-06T18:46:09+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "BBC",
@@ -772,7 +596,7 @@
    "count": 42,
    "error": null,
    "newest": "2026-12-06T09:49:06+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "BBC 中文",
@@ -783,7 +607,7 @@
    "count": 38,
    "error": null,
    "newest": "2026-12-06T08:38:09+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Guardian",
@@ -793,8 +617,8 @@
    "http": 200,
    "count": 45,
    "error": null,
-   "newest": "2026-12-06T23:04:10+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-06T23:24:58+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Guardian",
@@ -802,10 +626,10 @@
    "url": "https://www.theguardian.com/international/rss",
    "ok": true,
    "http": 200,
-   "count": 113,
+   "count": 111,
    "error": null,
-   "newest": "2026-12-06T23:00:50+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-06T23:41:50+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Guardian",
@@ -816,7 +640,7 @@
    "count": 20,
    "error": null,
    "newest": "2026-12-06T14:39:33+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Guardian",
@@ -827,7 +651,7 @@
    "count": 27,
    "error": null,
    "newest": "2026-12-06T15:00:57+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Financial Times",
@@ -838,7 +662,7 @@
    "count": 10,
    "error": null,
    "newest": "2026-12-06T21:30:14+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Financial Times",
@@ -849,7 +673,7 @@
    "count": 25,
    "error": null,
    "newest": "2026-12-06T21:30:14+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "The Economist",
@@ -860,7 +684,7 @@
    "count": 300,
    "error": null,
    "newest": "2026-12-03T13:57:54+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "The Economist",
@@ -871,7 +695,7 @@
    "count": 300,
    "error": null,
    "newest": "2026-12-03T10:09:55+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "德国之声",
@@ -881,8 +705,8 @@
    "http": 200,
    "count": 149,
    "error": null,
-   "newest": "2026-12-06T19:30:00+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-06T23:26:00+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "德国之声",
@@ -893,7 +717,7 @@
    "count": 58,
    "error": null,
    "newest": "2026-12-06T15:34:00+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "France 24",
@@ -904,7 +728,7 @@
    "count": 24,
    "error": null,
    "newest": "2026-12-06T21:46:25+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "Euronews",
@@ -915,51 +739,7 @@
    "count": 50,
    "error": null,
    "newest": "2026-12-06T22:49:31+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
-  },
-  {
-   "source": "NHK",
-   "region": "日韩",
-   "url": "https://www3.nhk.or.jp/rss/news/cat0.xml",
-   "ok": true,
-   "http": 200,
-   "count": 7,
-   "error": null,
-   "newest": "2026-08-08T14:17:32+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
-  },
-  {
-   "source": "NHK",
-   "region": "日韩",
-   "url": "https://www3.nhk.or.jp/rss/news/cat6.xml",
-   "ok": true,
-   "http": 200,
-   "count": 98,
-   "error": null,
-   "newest": "2026-08-08T11:55:50+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
-  },
-  {
-   "source": "共同社",
-   "region": "日韩",
-   "url": "https://english.kyodonews.net/rss/news.xml",
-   "ok": false,
-   "http": 404,
-   "count": 0,
-   "error": "HTTP 404",
-   "newest": null,
-   "last_ok": null
-  },
-  {
-   "source": "共同社",
-   "region": "日韩",
-   "url": "https://english.kyodonews.net/feed/",
-   "ok": false,
-   "http": 404,
-   "count": 0,
-   "error": "HTTP 404",
-   "newest": null,
-   "last_ok": null
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "日经亚洲",
@@ -970,7 +750,7 @@
    "count": 50,
    "error": null,
    "newest": null,
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "The Japan Times",
@@ -980,8 +760,8 @@
    "http": 200,
    "count": 30,
    "error": null,
-   "newest": "2026-12-06T22:00:00+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-06T22:49:00+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "韩联社",
@@ -991,8 +771,8 @@
    "http": 200,
    "count": 97,
    "error": null,
-   "newest": "2026-12-06T22:53:29+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "newest": "2026-12-06T23:14:34+00:00",
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "The Korea Herald",
@@ -1003,7 +783,7 @@
    "count": 50,
    "error": null,
    "newest": "2026-12-06T23:00:00+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   },
   {
    "source": "KBS",
@@ -1014,7 +794,7 @@
    "count": 30,
    "error": null,
    "newest": "2026-12-06T05:26:20+00:00",
-   "last_ok": "2026-12-06T23:17:57.747774+00:00"
+   "last_ok": "2026-12-06T23:50:21.971749+00:00"
   }
  ]
 }

@@ -12,6 +12,56 @@
  {
   "source": "CTV News",
   "region": "加拿大",
+  "title": "U-Haul truck blasts through Barrie jewelry store. Here’s what we know",
+  "link": "https://www.ctvnews.ca/barrie/article/u-haul-truck-blasts-through-barrie-jewelry-store-heres-what-we-know/",
+  "summary": "A U-Haul smashed through a jewelry store in Barrie’s north end in broad daylight.",
+  "published": "2026-12-07T03:42:05+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"
+ },
+ {
+  "source": "CTV News",
+  "region": "加拿大",
+  "title": "Saskatchewan child shot and killed in Esterhazy",
+  "link": "https://www.ctvnews.ca/regina/article/saskatchewan-child-shot-and-killed-in-esterhazy/",
+  "summary": "A young child has been shot and killed by their relative in Esterhazy, according to Saskatchewan RCMP.",
+  "published": "2026-12-07T03:34:41+00:00",
+  "first_seen": "2026-12-06T23:17:57.747774+00:00",
+  "feed": "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"
+ },
+ {
+  "source": "CTV News",
+  "region": "加拿大",
+  "title": "‘Good luck, Houston’: Edmonton teen codes game inspired by Canada’s first spacewalk",
+  "link": "https://www.ctvnews.ca/edmonton/article/good-luck-houston-edmonton-teen-codes-game-inspired-by-canadas-first-spacewalk/",
+  "summary": "An Edmonton teenager has coded an out-of-this-world game as a tribute to Canada’s first-ever spacewalker.",
+  "published": "2026-12-07T03:32:26+00:00",
+  "first_seen": "2026-12-06T23:17:57.747774+00:00",
+  "feed": "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"
+ },
+ {
+  "source": "CTV News",
+  "region": "加拿大",
+  "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
+  "link": "https://www.ctvnews.ca/climate-and-environment/article/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south/",
+  "summary": "A tornado whipped through a small city in northwestern Arkansas early Sunday, tearing apart buildings, knocking down power lines and leaving more than two dozen people injured.",
+  "published": "2026-12-07T03:26:19+00:00",
+  "first_seen": "2026-12-06T23:17:57.747774+00:00",
+  "feed": "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"
+ },
+ {
+  "source": "CTV News",
+  "region": "加拿大",
+  "title": "Scottie Scheffler ends the year with another win in the Bahamas as Tiger finishes last",
+  "link": "https://www.ctvnews.ca/sports/article/scottie-scheffler-ends-the-year-with-another-win-in-the-bahamas-as-tiger-finishes-last/",
+  "summary": "The return of Tiger Woods ended with a reminder that Scottie Scheffler never goes away. Scheffler was better than ever Sunday in the Hero World Challenge when he closed with an 8-under 64 for a two-shot victory in the Bahamas.",
+  "published": "2026-12-07T03:23:00+00:00",
+  "first_seen": "2026-12-06T23:17:57.747774+00:00",
+  "feed": "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"
+ },
+ {
+  "source": "CTV News",
+  "region": "加拿大",
   "title": "‘We’re here for the team’: Ottawa Charge fans embrace new home at Canadian Tire Centre",
   "link": "https://www.ctvnews.ca/ottawa/article/were-here-for-the-team-ottawa-charge-fans-embrace-new-home-at-canadian-tire-centre/",
   "summary": "The Charge opened their fourth Professional Women’s Hockey League (PWHL) season Sunday afternoon in front of a franchise-record home opener crowd of 10,608 fans at the Canadian Tire Centre, falling 3-2 in overtime to the Toronto Sceptres.",
@@ -26,16 +76,6 @@
   "link": "https://www.ctvnews.ca/vancouver/article/holiday-portrait-event-returns-to-downtown-eastside/",
   "summary": "The inside of Union Gospel Mission was lit up by camera flashes Saturday when residents of the Downtown Eastside gathered for an annual holiday portrait event.",
   "published": "2026-12-07T02:57:58+00:00",
-  "first_seen": "2026-12-06T23:17:57.747774+00:00",
-  "feed": "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"
- },
- {
-  "source": "CTV News",
-  "region": "加拿大",
-  "title": "Scottie Scheffler ends the year with another win in the Bahamas as Tiger finishes last",
-  "link": "https://www.ctvnews.ca/sports/article/scottie-scheffler-ends-the-year-with-another-win-in-the-bahamas-as-tiger-finishes-last/",
-  "summary": "The return of Tiger Woods ended with a reminder that Scottie Scheffler never goes away. Scheffler was better than ever Sunday in the Hero World Challenge when he closed with an 8-under 64 for a two-shot victory in the Bahamas.",
-  "published": "2026-12-07T02:56:41+00:00",
   "first_seen": "2026-12-06T23:17:57.747774+00:00",
   "feed": "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"
  },
@@ -232,26 +272,6 @@
  {
   "source": "CTV News",
   "region": "加拿大",
-  "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
-  "link": "https://www.ctvnews.ca/climate-and-environment/article/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south/",
-  "summary": "A tornado whipped through a small city in northwestern Arkansas early Sunday, tearing apart buildings, knocking down power lines and leaving more than two dozen people injured.",
-  "published": "2026-12-07T01:38:43+00:00",
-  "first_seen": "2026-12-06T23:17:57.747774+00:00",
-  "feed": "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"
- },
- {
-  "source": "CTV News",
-  "region": "加拿大",
-  "title": "Saskatchewan child shot and killed in Esterhazy",
-  "link": "https://www.ctvnews.ca/regina/article/saskatchewan-child-shot-and-killed-in-esterhazy/",
-  "summary": "A young child has been shot and killed by their relative in Esterhazy, according to Saskatchewan RCMP.",
-  "published": "2026-12-07T01:38:17+00:00",
-  "first_seen": "2026-12-06T23:17:57.747774+00:00",
-  "feed": "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"
- },
- {
-  "source": "CTV News",
-  "region": "加拿大",
   "title": "Bode Laylin fires the goal that triggers the final teddy bear toss at Saddledome",
   "link": "https://www.ctvnews.ca/calgary/article/bode-laylin-fires-the-goal-that-triggers-the-final-teddy-bear-toss-at-saddledome/",
   "summary": "It didn’t take long for the teddy bears to rain down on the ice one final time at the Saddledome Sunday afternoon.",
@@ -262,7 +282,7 @@
  {
   "source": "CTV News",
   "region": "加拿大",
-  "title": "‘Strong wind gusts’ expected in Niagara Region starting Sunday evening and into Monday morning: Environment Canada",
+  "title": "Special weather statement issued for parts of Niagara Region due to expected ‘strong wind gusts’",
   "link": "https://www.ctvnews.ca/toronto/local/niagara/article/strong-wind-gusts-expected-in-niagara-region-starting-sunday-evening-and-into-monday-morning-environment-canada/",
   "summary": "Parts of Niagara Region are under a special weather statement amid reports of “strong wind gusts” starting tonight and heading into Monday morning, Environment Canada says.",
   "published": "2026-12-07T01:24:12+00:00",
@@ -432,7 +452,7 @@
  {
   "source": "CTV News",
   "region": "加拿大",
-  "title": "1 person critical following crash in Vaughan",
+  "title": "Male fighting for his life following Vaughan collision",
   "link": "https://www.ctvnews.ca/toronto/article/1-person-critical-following-crash-in-vaughan/",
   "summary": "One person is fighting for their life following a collision on Sunday afternoon in Vaughan.",
   "published": "2026-12-07T00:16:04+00:00",
@@ -520,6 +540,76 @@
   "feed": "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"
  },
  {
+  "source": "Global News",
+  "region": "加拿大",
+  "title": "Canadiens’ Ivan Demidov out against Senators",
+  "link": "https://globalnews.ca/news/12181390/canadiens-ivan-demidov-out-against-senators/",
+  "summary": "Montreal Canadiens forward Ivan Demidov will miss Sunday night's game against the Ottawa Senators.",
+  "published": "2026-12-06T23:42:42+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://globalnews.ca/feed/"
+ },
+ {
+  "source": "Guardian",
+  "region": "欧洲",
+  "title": "NFL week 13: Bills v Patriots, Panthers v Vikings and more – live",
+  "link": "https://www.theguardian.com/sport/live/2026/dec/06/nfl-week-13-bengals-v-browns-49ers-v-giants-and-more-live",
+  "summary": "Lions hit by injuries in win, Bears fightback floors Jags NFL investigate handling of Hurts’ clots | Mail Graham It’s GOOD! 49ers 0-3 Giants 11:57, 1st quarter D Zvada 31 yard field goal D Samson 17 yard rush Continue reading...",
+  "published": "2026-12-06T23:41:50+00:00",
+  "first_seen": "2026-12-06T23:16:57.492717+00:00",
+  "feed": "https://www.theguardian.com/international/rss"
+ },
+ {
+  "source": "Bloomberg",
+  "region": "美国",
+  "title": "Monex Group CEO on Opportunities in Crypto, AI",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-06/monex-group-ceo-on-opportunities-in-crypto-ai-video",
+  "summary": "Monex Group CEO Yuko Seimei says the company is leveraging AI-powered trading tools and integrating AI into its brokerage services, while pursuing growth opportunities in digital assets. Seimei spoke with Bloomberg News' Ryo Horiuchi on the sidelines of Bloomberg Invest Tokyo. (Source: Bloomberg)",
+  "published": "2026-12-06T23:41:11+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://feeds.bloomberg.com/markets/news.rss"
+ },
+ {
+  "source": "Fox News",
+  "region": "美国",
+  "title": "Ex-Raptors forward Jontay Porter admits betting $500 million, rigging his own NBA props for mafia creditors",
+  "link": "https://www.foxnews.com/outkick-sports/ex-raptors-forward-jontay-porter-admits-betting-500-million-rigging-nba-props-mafia-creditors",
+  "summary": "Jontay Porter told \"60 Minutes\" he bet roughly $500 million, fueling debts to mob creditors and a wire fraud conviction tied to fixed Raptors player props.",
+  "published": "2026-12-06T23:37:25+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://moxie.foxnews.com/google-publisher/latest.xml"
+ },
+ {
+  "source": "NYT",
+  "region": "美国",
+  "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+  "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+  "summary": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
+  "published": "2026-12-06T23:34:57+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+ },
+ {
+  "source": "Radio-Canada",
+  "region": "加拿大",
+  "title": "Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement",
+  "link": "https://ici.radio-canada.ca/article/info/2305361/israel-eisenkot-netanyahou-elections-gouvernement",
+  "summary": "Le chef du parti centriste Yashar travaille depuis des semaines à écarter du pouvoir Benyamin Nétanyahou.",
+  "published": "2026-12-06T23:34:41+00:00",
+  "first_seen": "2026-12-06T23:16:57.492717+00:00",
+  "feed": "https://ici.radio-canada.ca/rss/4159"
+ },
+ {
+  "source": "Washington Post",
+  "region": "美国",
+  "title": "Israel’s Eisenkot says he has votes to oust Netanyahu and form government",
+  "link": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/",
+  "summary": "The new government, announced by former military chief Gadi Eisenkot after weeks of tumultuous negotiations, must be approved by Israel’s parliament.",
+  "published": "2026-12-06T23:32:14+00:00",
+  "first_seen": "2026-12-06T23:16:57.492717+00:00",
+  "feed": "https://feeds.washingtonpost.com/rss/world"
+ },
+ {
   "source": "CTV News",
   "region": "加拿大",
   "title": "U.S. Senate Democratic leader Chuck Schumer won’t run in 2028, ending a career that’s shaped his party",
@@ -530,6 +620,76 @@
   "feed": "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"
  },
  {
+  "source": "Fox News",
+  "region": "美国",
+  "title": "Jesse Eisenberg slams Hollywood actor as a 'complete blowhard'",
+  "link": "https://www.foxnews.com/entertainment/jesse-eisenberg-slams-hollywood-actor-complete-blowhard",
+  "summary": "Jesse Eisenberg tells The New York Times he did a movie with a \"complete blowhard\" co-star, recalling a back injury and a telling chiropractor remark.",
+  "published": "2026-12-06T23:31:34+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://moxie.foxnews.com/google-publisher/latest.xml"
+ },
+ {
+  "source": "CBS",
+  "region": "美国",
+  "title": "DOJ investigating Alice Huang for potential foreign agent violations: sources",
+  "link": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/",
+  "summary": "The investigation is separate from a preexisting federal probe into possible violations of U.S. export control laws involving the transfer of artificial intelligence technology to China, the sources said.",
+  "published": "2026-12-06T23:30:05+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://www.cbsnews.com/latest/rss/main"
+ },
+ {
+  "source": "Guardian",
+  "region": "欧洲",
+  "title": "European football: Betis strike late to seal incredible 6-5 win over Atlético",
+  "link": "https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus",
+  "summary": "Atlético and Real Madrid drop points in pursuit of Barça Fan clashes mar Dortmund win, Lazio draw with Atalanta Ez Abde struck in the final seconds to earn Real Betis a sensational 6-5 victory at Atlético Madrid in one of the wildest matches in La Liga history. Marc Pubill and Giuliano Simeone fired the hosts into an early two-goal lead but Isco pulled one back for Betis before half-time. Abde lev…",
+  "published": "2026-12-06T23:27:30+00:00",
+  "first_seen": "2026-12-06T23:16:57.492717+00:00",
+  "feed": "https://www.theguardian.com/international/rss"
+ },
+ {
+  "source": "BBC",
+  "region": "欧洲",
+  "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
+  "link": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss",
+  "summary": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
+  "published": "2026-12-06T23:27:20+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://feeds.bbci.co.uk/news/rss.xml"
+ },
+ {
+  "source": "Fox News",
+  "region": "美国",
+  "title": "Joe Sweeny calls out media coverage of Chinese immigrant Brooklyn chef assaulted by teens",
+  "link": "https://www.foxnews.com/media/joe-sweeney-calls-out-media-coverage-chinese-immigrant-brooklyn-chef-assaulted-teens",
+  "summary": "Joe Sweeny accuses CNN and other media of gaslighting over its coverage of chef Jacky Liang's subway death, asking where the \"Stop Asian hate\" outrage went.",
+  "published": "2026-12-06T23:26:04+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://moxie.foxnews.com/google-publisher/latest.xml"
+ },
+ {
+  "source": "德国之声",
+  "region": "欧洲",
+  "title": "US says American aircraft mistakenly targeted F-16 downed near Iran",
+  "link": "https://www.dw.com/en/us-says-american-aircraft-mistakenly-targeted-f-16-downed-near-iran/a-80154172?maca=en-rss-en-all-1573-rdf",
+  "summary": "The US military says a preliminary assessment points to \"incorrect targeting\" by another American aircraft. Meanwhile, the Pentagon says it will no longer refer to such incidents as \"friendly fire.\"",
+  "published": "2026-12-06T23:26:00+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://rss.dw.com/rdf/rss-en-all"
+ },
+ {
+  "source": "Guardian",
+  "region": "欧洲",
+  "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+  "link": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
+  "summary": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025 The US military said on Sunday it blew up a boat accused of smuggling drugs in the Caribbean Sea, killing two people as the Trump administration wages a campaign against suspected drug traffickers in Latin America. The latest attack on Saturday brings the number of people who have been killed…",
+  "published": "2026-12-06T23:24:58+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://www.theguardian.com/world/rss"
+ },
+ {
   "source": "CTV News",
   "region": "加拿大",
   "title": "Ceremonies honour the memory of the 14 victims of the Polytechnique attack, 37 years later",
@@ -538,6 +698,16 @@
   "published": "2026-12-06T23:20:36+00:00",
   "first_seen": "2026-12-06T23:17:57.747774+00:00",
   "feed": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/canada/?outputType=xml"
+ },
+ {
+  "source": "CityNews",
+  "region": "加拿大",
+  "title": "Fresh faces set to take centre stage as Toronto city council meets this week",
+  "link": "https://toronto.citynews.ca/2026/12/06/fresh-faces-set-to-take-centre-stage-as-toronto-city-council-meets-this-week/",
+  "summary": "Toronto's new city council will gather to discuss new business for the first time since October's election with nearly a third of the wards sporting new councillors and a new speaker at the helm.",
+  "published": "2026-12-06T23:19:38+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://toronto.citynews.ca/feed/"
  },
  {
   "source": "CTV News",
@@ -558,6 +728,46 @@
   "published": "2026-12-06T23:18:47+00:00",
   "first_seen": "2026-12-06T23:17:57.747774+00:00",
   "feed": "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"
+ },
+ {
+  "source": "中新社",
+  "region": "中国",
+  "title": "妻子驾车撞伤2人 日本防卫大臣小泉进次郎道歉",
+  "link": "https://www.chinanews.com.cn/gj/2026/12-07/10743962.shtml",
+  "summary": "中新网12月7日电 据日本TBS电视台报道，当地时间6日晚，日本防卫大臣小泉进次郎就妻子驾车撞伤2人一事致歉。",
+  "published": "2026-12-06T23:18:36+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://www.chinanews.com.cn/rss/importnews.xml"
+ },
+ {
+  "source": "Fox News",
+  "region": "美国",
+  "title": "Browns gave Joe Burrow a bigger problem than the rain as his case for NFL MVP took another hit",
+  "link": "https://www.foxnews.com/outkick-sports/browns-gave-joe-burrow-bigger-problem-than-rain-his-case-nfl-mvp-took-another-hit",
+  "summary": "Joe Burrow and the Cincinnati Bengals fell 27-10 to the Cleveland Browns as the QB took five sacks and a career-most 18 hits, clouding his NFL MVP case.",
+  "published": "2026-12-06T23:18:22+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://moxie.foxnews.com/google-publisher/latest.xml"
+ },
+ {
+  "source": "Global News",
+  "region": "加拿大",
+  "title": "B.C. man details fighting croc that bit hand: ‘I’m a friggin’ beast’",
+  "link": "https://globalnews.ca/news/12181169/bc-man-crocodile-attack-mexico/",
+  "summary": "Roland Marcotte was scuba diving in Mexico when he got a gut instinct to get out of the water, seconds before he was then bitten by a crocodile.",
+  "published": "2026-12-06T23:17:59+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://globalnews.ca/feed/"
+ },
+ {
+  "source": "Fox News",
+  "region": "美国",
+  "title": "US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings",
+  "link": "https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings",
+  "summary": "U.S. forces disabled the Iran-linked tanker M/T Fogas in the Gulf of Oman after its crew ignored repeated warnings from American forces, CENTCOM said.",
+  "published": "2026-12-06T23:17:39+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://moxie.foxnews.com/google-publisher/world.xml"
  },
  {
   "source": "CNN",
@@ -1160,6 +1370,16 @@
   "feed": "https://asia.nikkei.com/rss/feed/nar"
  },
  {
+  "source": "NBC",
+  "region": "美国",
+  "title": "Shedeur Sanders helps keep the Cleveland Browns’ playoff hopes alive",
+  "link": "https://www.nbcnews.com/sports/nfl/shedeur-sanders-nfl-cleveland-browns-cincinnati-bengals-rcna613159",
+  "summary": "The Cleveland Browns’ rollercoaster season is making another climb.",
+  "published": "2026-12-06T23:16:21+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://feeds.nbcnews.com/nbcnews/public/news"
+ },
+ {
   "source": "CTV News",
   "region": "加拿大",
   "title": "Almost 7 years after his death, this World War II veteran now officially has a gravestone",
@@ -1180,11 +1400,41 @@
   "feed": "https://feeds.bloomberg.com/technology/news.rss"
  },
  {
+  "source": "PBS NewsHour",
+  "region": "美国",
+  "title": "Gambian President Adama Barrow secures third term",
+  "link": "https://www.pbs.org/newshour/world/gambian-president-adama-barrow-secures-third-term",
+  "summary": "Barrow had been criticized for seeking a third presidential term after he had pledged earlier to introduce a two-term limit.",
+  "published": "2026-12-06T23:14:59+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://www.pbs.org/newshour/feeds/rss/headlines"
+ },
+ {
+  "source": "韩联社",
+  "region": "日韩",
+  "title": "'White Blast' breaks 1 mln, tops weekend box office for 3rd week",
+  "link": "https://en.yna.co.kr/view/AEN20261207001200315",
+  "summary": "SEOUL, Dec. 7 (Yonhap) -- The Korean film \"White Blast\" topped the local box off...",
+  "published": "2026-12-06T23:14:34+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://en.yna.co.kr/RSS/news.xml"
+ },
+ {
+  "source": "Guardian",
+  "region": "欧洲",
+  "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+  "link": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+  "summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft. US Central Command (Centcom) said on social media on Sunday that the downing on Friday followed multiple “aerial drone and missile threats launched …",
+  "published": "2026-12-06T23:12:36+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://www.theguardian.com/international/rss"
+ },
+ {
   "source": "Washington Post",
   "region": "美国",
-  "title": "Officials tap $300M TikTok settlement to pay for Trump’s arch",
+  "title": "Officials plan to tap $300M TikTok settlement to pay for Trump’s arch",
   "link": "https://www.washingtonpost.com/politics/2026/12/06/officials-tap-300m-tiktok-settlement-pay-trumps-arch/",
-  "summary": "The move comes as President Donald Trump tries to rapidly remake Washington without seeking approval or money from the current Congress — which he has touted as a boon to taxpayers.",
+  "summary": "The plan comes as President Donald Trump tries to rapidly remake Washington without seeking approval or money from the current Congress — which he has touted as a boon to taxpayers.",
   "published": "2026-12-06T23:11:33+00:00",
   "first_seen": "2026-12-06T23:16:57.492717+00:00",
   "feed": "https://feeds.washingtonpost.com/rss/politics"
@@ -1232,7 +1482,7 @@
  {
   "source": "Guardian",
   "region": "欧洲",
-  "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
+  "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
   "link": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
   "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister The American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a statement : “Earlier today, Gadi Eisenkot took the next step toward forming a new Israeli governing coalition, announcing that he has the votes needed to be swor…",
   "published": "2026-12-06T23:04:10+00:00",
@@ -1318,16 +1568,6 @@
   "published": "2026-12-06T23:01:14+00:00",
   "first_seen": "2026-12-06T23:16:57.492717+00:00",
   "feed": "https://feeds.bloomberg.com/technology/news.rss"
- },
- {
-  "source": "Guardian",
-  "region": "欧洲",
-  "title": "NFL week 13: Bills v Patriots, Panthers v Vikings and more – live",
-  "link": "https://www.theguardian.com/sport/live/2026/dec/06/nfl-week-13-bengals-v-browns-49ers-v-giants-and-more-live",
-  "summary": "Lions hit by injuries in win, Bears fightback floors Jags NFL investigate handling of Hurts’ clots | Mail Graham It’s GOOD! 49ers 0-3 Giants 11:57, 1st quarter D Zvada 31 yard field goal D Samson 17 yard rush Continue reading...",
-  "published": "2026-12-06T23:00:50+00:00",
-  "first_seen": "2026-12-06T23:16:57.492717+00:00",
-  "feed": "https://www.theguardian.com/international/rss"
  },
  {
   "source": "NBC",
@@ -1510,11 +1750,21 @@
   "feed": "https://feeds.npr.org/1004/rss.xml"
  },
  {
+  "source": "The Japan Times",
+  "region": "日韩",
+  "title": "Another American aircraft brought down U.S. F-16 jet near Strait of Hormuz, U.S. military says",
+  "link": "https://www.japantimes.co.jp/news/2026/12/07/world/us-f16-jet-strait-of-hormuz/",
+  "summary": "The pilot was rescued and was \"in good condition,\" according to the U.S. military.",
+  "published": "2026-12-06T22:49:00+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://www.japantimes.co.jp/feed/"
+ },
+ {
   "source": "Bloomberg",
   "region": "美国",
-  "title": "Warburg Pincus Drops Out of Ingenia Takeover as AVID Bid Remains",
+  "title": "Ingenia Shares Sink as Warburg Pincus Drops Takeover Plan",
   "link": "https://www.bloomberg.com/news/articles/2026-12-06/warburg-pincus-drops-out-of-ingenia-takeover-as-avid-bid-remains",
-  "summary": "Ingenia Communities Group said Warburg Pincus decided not to progress its earlier takeover bid, leaving a A$2.3 billion ($1.5 billion) offer from AVID Property Group Holdings on the table.",
+  "summary": "Ingenia Communities Group shares sank as much 13% after Warburg Pincus’s decision not to proceed with its earlier takeover bid sowed uncertainty around the firm’s future.",
   "published": "2026-12-06T22:46:08+00:00",
   "first_seen": "2026-12-06T23:16:57.492717+00:00",
   "feed": "https://feeds.bloomberg.com/markets/news.rss"
@@ -1720,6 +1970,16 @@
   "feed": "https://moxie.foxnews.com/google-publisher/latest.xml"
  },
  {
+  "source": "The Japan Times",
+  "region": "日韩",
+  "title": "U.S. NSA weighing restrictions on AI-powered cryptography work",
+  "link": "https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/",
+  "summary": "Alphabet's Google, OpenAI and Anthropic already have paused AI-powered cryptography research at the request of the NSA.",
+  "published": "2026-12-06T22:24:00+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://www.japantimes.co.jp/feed/"
+ },
+ {
   "source": "CTV News",
   "region": "加拿大",
   "title": "Man charged with impaired driving after pickup lands in ditch in rural south Ottawa",
@@ -1728,6 +1988,16 @@
   "published": "2026-12-06T22:21:33+00:00",
   "first_seen": "2026-12-06T23:17:57.747774+00:00",
   "feed": "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"
+ },
+ {
+  "source": "The Japan Times",
+  "region": "日韩",
+  "title": "Eisenkot says he’s clinched a coalition to topple Netanyahu",
+  "link": "https://www.japantimes.co.jp/news/2026/12/07/world/politics/israel-eisenkot-coalition-netanyahu/",
+  "summary": "The son of Moroccan Jewish immigrants, Eisenkot differs greatly from the Tel Aviv-born, telegenic and English-fluent Netanyahu, a former commando officer and MIT graduate.",
+  "published": "2026-12-06T22:19:00+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://www.japantimes.co.jp/feed/"
  },
  {
   "source": "Fox News",
@@ -1752,9 +2022,9 @@
  {
   "source": "Bloomberg",
   "region": "美国",
-  "title": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap",
+  "title": "US Stock Futures Edge Higher, Bitcoin Fluctuates: Markets Wrap",
   "link": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
-  "summary": "Asian stocks may open lower Monday, tracking losses in US peers as weak jobs data and renewed concerns over the artificial-intelligence trade dimmed hopes for a year-end rally.",
+  "summary": "US equity-index futures edged higher in early Asian trading, suggesting a steadier start for stocks after renewed concerns about the artificial intelligence trade triggered a selloff on Wall Street Friday. Bitcoin fluctuated over the weekend.",
   "published": "2026-12-06T22:12:43+00:00",
   "first_seen": "2026-12-06T23:16:57.492717+00:00",
   "feed": "https://feeds.bloomberg.com/markets/news.rss"
@@ -1770,6 +2040,16 @@
   "feed": "https://www.scmp.com/rss/91/feed"
  },
  {
+  "source": "BBC",
+  "region": "欧洲",
+  "title": "Who has made Troy's Premier League team of the week?",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss",
+  "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+  "published": "2026-12-06T22:06:07+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://feeds.bbci.co.uk/news/rss.xml"
+ },
+ {
   "source": "中新社",
   "region": "中国",
   "title": "伊朗外长：若美国满足伊方要求 霍尔木兹海峡将立即开放",
@@ -1782,9 +2062,9 @@
  {
   "source": "Guardian",
   "region": "欧洲",
-  "title": "NSW resident isolating as possible first Ebola case in Australia",
+  "title": "NSW man isolating as possible first Ebola case in Australia",
   "link": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
-  "summary": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast New South Wales health authorities say they are supporting a person who could have Ebola after recently returning from the Democratic Republic of the Congo, which has a current outbreak of the disease. NSW Health said …",
+  "summary": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast A New South Wales man with a possible Ebola infection has undergone testing at a biocontainment facility in Sydney after returning from the epicentre of a deadly outbreak. The man had recently returned from a work trip…",
   "published": "2026-12-06T22:03:52+00:00",
   "first_seen": "2026-12-06T23:16:57.492717+00:00",
   "feed": "https://www.theguardian.com/international/rss"
@@ -1808,6 +2088,16 @@
   "published": "2026-12-06T22:02:15+00:00",
   "first_seen": "2026-12-06T23:16:57.492717+00:00",
   "feed": "https://abcnews.go.com/abcnews/internationalheadlines"
+ },
+ {
+  "source": "Toronto Star",
+  "region": "加拿大",
+  "title": "Heavy rain expected in Toronto on Sunday into Monday",
+  "link": "https://www.thestar.com/news/gta/heavy-rain-expected-in-toronto-on-sunday-into-monday/article_a28b19cf-be03-49ac-8279-27960c2c28fe.html",
+  "summary": "Environment Canada's forecast calls for 15 to 25 mm of rain on Sunday evening, with winds gusting between 30 and 50 kilometres per hour and a night time high of 6 C.",
+  "published": "2026-12-06T22:02:00+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://www.thestar.com/search/?f=rss&t=article&c=news*&l=50&s=start_time&sd=desc"
  },
  {
   "source": "Toronto Star",
@@ -2160,6 +2450,16 @@
   "feed": "https://www.thestar.com/search/?f=rss&t=article&c=news*&l=50&s=start_time&sd=desc"
  },
  {
+  "source": "CityNews",
+  "region": "加拿大",
+  "title": "US stock markets to launch overnight trading late Sunday",
+  "link": "https://toronto.citynews.ca/2026/12/06/us-stock-markets-to-launch-overnight-trading-late-sunday/",
+  "summary": "WASHINGTON (AP) — Major U.S. financial exchanges will extend trading to overnight hours starting late Sunday in a move mostly intended to serve overseas investors.",
+  "published": "2026-12-06T21:36:24+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://toronto.citynews.ca/feed/"
+ },
+ {
   "source": "NYT",
   "region": "美国",
   "title": "U.S. to Buy Delaney Hall Detention Center in Newark, Records Show",
@@ -2168,16 +2468,6 @@
   "published": "2026-12-06T21:34:20+00:00",
   "first_seen": "2026-12-06T23:16:57.492717+00:00",
   "feed": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
- },
- {
-  "source": "Washington Post",
-  "region": "美国",
-  "title": "Israel’s Gadi Eisenkot announces plan for new government that would oust Netanyahu",
-  "link": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/",
-  "summary": "The new government, announced by former military chief Gadi Eisenkot after weeks of tumultuous negotiations, must be approved by Israel’s parliament.",
-  "published": "2026-12-06T21:33:33+00:00",
-  "first_seen": "2026-12-06T23:16:57.492717+00:00",
-  "feed": "https://feeds.washingtonpost.com/rss/world"
  },
  {
   "source": "CTV News",
@@ -2624,7 +2914,7 @@
   "region": "美国",
   "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
   "link": "https://www.pbs.org/newshour/nation/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south",
-  "summary": "A radar-confirmed tornado destroyed multiple buildings early Sunday in the city of Siloam Springs, Arkansas, near the state line with Oklahoma. Other twisters were reported in Alabama, Louisiana, Texas and Mississippi on Sunday.",
+  "summary": "A radar-confirmed tornado destroyed or damaged more than 200 buildings early Sunday in Siloam Springs, a city of fewer than 25,000 people near the Arkansas line with Oklahoma. Other twisters were reported in Alabama, Louisiana, Texas and Mississippi.",
   "published": "2026-12-06T20:45:04+00:00",
   "first_seen": "2026-12-06T23:16:57.492717+00:00",
   "feed": "https://www.pbs.org/newshour/feeds/rss/headlines"
@@ -2728,16 +3018,6 @@
   "published": "2026-12-06T20:33:37+00:00",
   "first_seen": "2026-12-06T23:16:57.492717+00:00",
   "feed": "https://www.scmp.com/rss/91/feed"
- },
- {
-  "source": "Radio-Canada",
-  "region": "加拿大",
-  "title": "Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement",
-  "link": "https://ici.radio-canada.ca/article/info/2305361/israel-eisenkot-netanyahou-elections-gouvernement",
-  "summary": "Il travaille depuis des semaines à écarter du pouvoir Benyamin Nétanyahou.",
-  "published": "2026-12-06T20:32:17+00:00",
-  "first_seen": "2026-12-06T23:16:57.492717+00:00",
-  "feed": "https://ici.radio-canada.ca/rss/4159"
  },
  {
   "source": "Bloomberg",
@@ -3144,7 +3424,7 @@
   "region": "欧洲",
   "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
   "link": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
-  "summary": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Israel politics live – latest updates Benjamin Netanyahu looks set to be ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary just yet – let alone declaring the end of the Netanyahu era. He has dominated Isra…",
+  "summary": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Benjamin Netanyahu looks set to be ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary just yet – let alone declaring the end of the Netanyahu era. He has dominated Israeli politics for three decades, but ha…",
   "published": "2026-12-06T19:34:09+00:00",
   "first_seen": "2026-12-06T23:16:57.492717+00:00",
   "feed": "https://www.theguardian.com/international/rss"
@@ -3294,7 +3574,7 @@
   "region": "欧洲",
   "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
   "link": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
-  "summary": "Confidence vote expected within days to determine whether opposition leader can unseat current PM After three decades and two comebacks, is this the end of Netanyahu’s political career? Israel politics live – latest updates Gadi Eisenkot announced late on Sunday that he had formed an “emergency government” to oust Benjamin Netanyahu, which he will put to a vote in the Knesset this week. If it pass…",
+  "summary": "Confidence vote expected within days to determine whether opposition leader can unseat current PM Is this the end of Netanyahu’s political career? Gadi Eisenkot announced late on Sunday that he had formed an “emergency government” to oust Benjamin Netanyahu, which he will put to a vote in the Knesset this week. If it passes, the former head of Israel’s military will become its 15th prime minister,…",
   "published": "2026-12-06T19:22:11+00:00",
   "first_seen": "2026-12-06T23:16:57.492717+00:00",
   "feed": "https://www.theguardian.com/international/rss"
@@ -3367,7 +3647,7 @@
   "summary": "Footage shows officer asking woman to amend ‘I support Palestine Action’ sign at demonstration against group’s proscription A protester was advised by police to add a full stop between the words “Palestine” and “Action” on her sign to avoid being arrested. The footage was posted online by the activist group Defend Our Juries after a demonstration on Saturday in Truro, Cornwall, against the UK’s pr…",
   "published": "2026-12-06T19:10:44+00:00",
   "first_seen": "2026-12-06T23:16:57.492717+00:00",
-  "feed": "https://www.theguardian.com/world/rss"
+  "feed": "https://www.theguardian.com/international/rss"
  },
  {
   "source": "南华早报",
@@ -3690,16 +3970,6 @@
   "feed": "https://abcnews.go.com/abcnews/topstories"
  },
  {
-  "source": "CTV News",
-  "region": "加拿大",
-  "title": "‘Good luck, Houston’: Edmonton teen codes game inspired by Canada’s first spacewalk",
-  "link": "https://www.ctvnews.ca/edmonton/article/good-luck-houston-edmonton-teen-codes-game-inspired-by-canadas-first-spacewalk/",
-  "summary": "An Edmonton teenager has coded an out-of-this-world game as a tribute to Canada’s first-ever spacewalker.",
-  "published": "2026-12-06T18:30:00+00:00",
-  "first_seen": "2026-12-06T23:17:57.747774+00:00",
-  "feed": "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"
- },
- {
   "source": "Guardian",
   "region": "欧洲",
   "title": "Fire, fog and a samba train: photos of the weekend",
@@ -3728,16 +3998,6 @@
   "published": "2026-12-06T18:26:25+00:00",
   "first_seen": "2026-12-06T23:16:57.492717+00:00",
   "feed": "https://abcnews.go.com/abcnews/internationalheadlines"
- },
- {
-  "source": "Guardian",
-  "region": "欧洲",
-  "title": "European football: Real Madrid held at Athletic Club after Tchouaméni sees red",
-  "link": "https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus",
-  "summary": "Madrid trail Barça by eight points after 1-1 Bilbao draw Dortmund’s derby win at Schalke marred by fan clashes Ez Abde struck in the final seconds to earn Real Betis a sensational 6-5 victory at Atlético Madrid in one of the wildest matches in La Liga history. Marc Pubill and Giuliano Simeone fired the hosts into an early two-goal lead but Isco pulled one back for Betis before half-time. Abde leve…",
-  "published": "2026-12-06T18:24:13+00:00",
-  "first_seen": "2026-12-06T23:16:57.492717+00:00",
-  "feed": "https://www.theguardian.com/international/rss"
  },
  {
   "source": "CTV News",
@@ -3858,6 +4118,16 @@
   "published": "2026-12-06T18:11:00+00:00",
   "first_seen": "2026-12-06T23:17:57.747774+00:00",
   "feed": "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"
+ },
+ {
+  "source": "ABC",
+  "region": "美国",
+  "title": "5 children killed as heavy rains in Ecuador unleash landslide and floods",
+  "link": "https://abcnews.com/International/wireStory/5-children-killed-heavy-rains-ecuador-unleash-landslide-138706425",
+  "summary": "Authorities say a landslide in northwest Ecuador has killed at least five children from the same family as heavy rains pelt the area",
+  "published": "2026-12-06T18:10:52+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://abcnews.go.com/abcnews/internationalheadlines"
  },
  {
   "source": "Guardian",
@@ -4248,6 +4518,16 @@
   "published": "2026-12-06T17:10:06+00:00",
   "first_seen": "2026-12-06T23:16:57.492717+00:00",
   "feed": "https://www.ft.com/world?format=rss"
+ },
+ {
+  "source": "ABC",
+  "region": "美国",
+  "title": "Le Pen meets Meloni in Rome as Europe's conservatives and far-right weigh their next moves",
+  "link": "https://abcnews.com/International/wireStory/le-pen-meets-meloni-rome-europes-conservatives-weigh-138703927",
+  "summary": "Italian Prime Minister Giorgia Meloni and French presidential candidate Marine Le Pen have met in Rome as Europe’s emboldened conservative and far-right parties look to build their influence and explore possible alliances",
+  "published": "2026-12-06T17:09:55+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://abcnews.go.com/abcnews/internationalheadlines"
  },
  {
   "source": "南华早报",
@@ -5392,7 +5672,7 @@
  {
   "source": "NBC",
   "region": "美国",
-  "title": "Sen. Chris van Hollen says he’s prepared to withhold Commerce funding over Nvidia scandal",
+  "title": "Sen. Chris van Hollen says he’s prepared to withhold funding over Nvidia scandal",
   "link": "https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074",
   "summary": "Sen. Chris van Hollen said he is prepared to withhold funding from the Commerce Department over Secretary Howard Lutnick’s handling of the Nvidia chips scandal.",
   "published": "2026-12-06T14:53:09+00:00",
@@ -6308,6 +6588,16 @@
   "published": "2026-12-06T12:45:25+00:00",
   "first_seen": "2026-12-06T23:16:57.492717+00:00",
   "feed": "https://www.france24.com/en/rss"
+ },
+ {
+  "source": "ABC",
+  "region": "美国",
+  "title": "Fighting for control of Somalia’s Baidoa city flares again and wounds 8 people",
+  "link": "https://abcnews.com/International/wireStory/fighting-control-somalias-baidoa-city-flares-wounds-8-138700671",
+  "summary": "Gunfire and explosions have rattled Baidoa, Somalia, as fighting erupted over control of South West state",
+  "published": "2026-12-06T12:42:25+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://abcnews.go.com/abcnews/internationalheadlines"
  },
  {
   "source": "ABC",
@@ -10877,7 +11167,7 @@
   "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
   "published": "2026-12-05T16:58:33+00:00",
   "first_seen": "2026-12-06T23:16:57.492717+00:00",
-  "feed": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100727362"
+  "feed": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
  },
  {
   "source": "CTV News",
@@ -10968,6 +11258,16 @@
   "published": "2026-12-05T16:18:46+00:00",
   "first_seen": "2026-12-06T23:16:57.492717+00:00",
   "feed": "https://moxie.foxnews.com/google-publisher/world.xml"
+ },
+ {
+  "source": "ABC",
+  "region": "美国",
+  "title": "Nepal flood survivors seethe as aid lags 100 days after thousands killed",
+  "link": "https://abcnews.com/International/wireStory/nepal-flood-survivors-seethe-aid-lags-100-days-138687093",
+  "summary": "Survivors in Nepal are still waiting to rebuild their homes 100 days after devastating floods killed thousands",
+  "published": "2026-12-05T16:15:48+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://abcnews.go.com/abcnews/internationalheadlines"
  },
  {
   "source": "ABC",
@@ -12412,6 +12712,16 @@
  {
   "source": "CTV News",
   "region": "加拿大",
+  "title": "Greyhounds seek city support for $8.4M arena upgrades",
+  "link": "https://www.ctvnews.ca/northern-ontario/article/greyhounds-seek-city-support-for-84m-arena-upgrades/",
+  "summary": "Next week at city council in Sault Ste. Marie councillors will hear a pitch from the Soo Greyhounds seeking support for an $8.4 million upgrade to Memorial Gardens.",
+  "published": "2026-12-05T08:37:00+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml"
+ },
+ {
+  "source": "CTV News",
+  "region": "加拿大",
   "title": "Sault budget for 2026 on track to end in the red by $1.6M-$2.2M",
   "link": "https://www.ctvnews.ca/northern-ontario/article/sault-budget-for-2026-on-track-to-end-in-the-red-by-16m-22m/",
   "summary": "Snow removal costs, soaring fuel prices and lawsuits will likely leave the city budget in Sault Ste. Marie in the red by as much as $2.2 million for 2026.",
@@ -13170,6 +13480,16 @@
   "feed": "https://world.kbs.co.kr/rss/rss_news.htm?lang=e"
  },
  {
+  "source": "NBC",
+  "region": "美国",
+  "title": "Trump fires back with executive actions after John Wayne’s name removed from airport",
+  "link": "https://www.nbcnews.com/politics/trump-administration/president-san-bernardino-national-forest-john-wayne-airport-santiago-p-rcna612928",
+  "summary": "The president signed an executive order renaming San Bernardino National Forest after the late film star, and said the FAA would still call it John Wayne Airport.",
+  "published": "2026-12-05T03:22:06+00:00",
+  "first_seen": "2026-12-06T23:50:21.971749+00:00",
+  "feed": "https://feeds.nbcnews.com/nbcnews/public/news"
+ },
+ {
   "source": "Washington Post",
   "region": "美国",
   "title": "Man in critical condition after shooting by ICE officer in San Antonio",
@@ -13608,15 +13928,5 @@
   "published": "2026-12-04T23:53:43+00:00",
   "first_seen": "2026-12-06T23:16:57.492717+00:00",
   "feed": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/"
- },
- {
-  "source": "CBS",
-  "region": "美国",
-  "title": "12/4: CBS Evening News",
-  "link": "https://www.cbsnews.com/video/120426-cbs-evening-news/",
-  "summary": "Severe weather slams Southeast; Two U.S. police departments rocked by shootings.",
-  "published": "2026-12-04T23:30:00+00:00",
-  "first_seen": "2026-12-06T23:16:57.492717+00:00",
-  "feed": "https://www.cbsnews.com/latest/rss/world"
  }
 ]
