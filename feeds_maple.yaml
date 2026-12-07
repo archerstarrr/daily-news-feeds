@@ -4,7 +4,7 @@
 # 没有官方 RSS 的来源由每周选题任务用网页搜索补充（清单见 README「枫下生活」一节）。
 
 title: 枫下生活 · 最近 7 天政府公告与本地新闻
-regions: [联邦, 安省, 多伦多和 GTA, 本地媒体]
+regions: [联邦, 安省, 本地媒体]
 
 feeds:
   # ---------- 联邦（加拿大新闻中心各部门 Atom 源，地址取自 canada.ca/en/news/subscribe-emails.html） ----------
@@ -19,17 +19,14 @@ feeds:
   - {source: 联邦 · 安省相关, region: 联邦, url: "https://api.io.canada.ca/io-server/gc/news/en/v2?location=on35&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-10-25&pick=100&format=atom&atomtitle=Ontario"}
   - {source: 加拿大央行, region: 联邦, url: "https://www.bankofcanada.ca/content_type/press-releases/feed/"}
 
-  # ---------- 安省（Ontario Newsroom；全部新闻的地址是推测的，第一次运行后按结果保留） ----------
+  # ---------- 安省（Ontario Newsroom，2026-12-07 首次运行全部可用） ----------
   - {source: 安省 · 全部新闻, region: 安省, url: "https://news.ontario.ca/newsroom/en/rss/allnews.rss"}
-  - {source: 安省 · 全部新闻, region: 安省, url: "https://news.ontario.ca/en/rss/allnews.rss"}
   - {source: 安省 · 财政厅, region: 安省, url: "https://news.ontario.ca/mof/en/rss/news.rss"}
   - {source: 安省 · 市政和住房厅, region: 安省, url: "https://news.ontario.ca/mmah/en/rss/news.rss"}
   - {source: 安省 · 劳工移民培训厅, region: 安省, url: "https://news.ontario.ca/mlitsd/en/rss/news.rss"}
   - {source: 安省 · 交通厅, region: 安省, url: "https://news.ontario.ca/mto/en/rss/news.rss"}
 
-  # ---------- 多伦多和 GTA（多伦多市、约克、皮尔、荷顿没找到官方 RSS；达勒姆的地址是推测的） ----------
-  - {source: 达勒姆区, region: 多伦多和 GTA, url: "https://www.durham.ca/Modules/News/rss.aspx"}
-  - {source: 达勒姆区, region: 多伦多和 GTA, url: "https://www.durham.ca/Modules/News/en/rss"}
+  # ---------- 多伦多和 GTA：多伦多市、约克、皮尔、荷顿、达勒姆都没有可用的官方 RSS（达勒姆两个推测地址 2026-12-07 均 404），靠网页搜索补 ----------
 
   # ---------- 本地媒体（只当线索，数字回官网核对） ----------
   - {source: CBC Toronto, region: 本地媒体, url: "https://www.cbc.ca/webfeed/rss/rss-canada-toronto"}
