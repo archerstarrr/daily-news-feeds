@@ -1,0 +1,54 @@
+name: Fetch RSS feeds (枫下生活)
+
+# 枫下生活的政府公告和本地新闻。程序和源清单在 main 分支；
+# 抓到的数据只放在 maple-data 分支，每次运行用一个全新提交覆盖，不留历史，也不碰每日新闻的 data 分支。
+
+on:
+  schedule:
+    - cron: "23 10 * * *"   # 每天 10:23 UTC（多伦多 05:23，冬令时）
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:                   # 清单或程序改了就马上跑一次，方便检查新加的源
+      - feeds_maple.yaml
+      - fetch_feeds.py
+      - .github/workflows/fetch_maple.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-maple
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: 取上一次的数据（用于累积 10 天）
+        run: |
+          if git fetch --depth 1 origin maple-data; then
+            git checkout FETCH_HEAD -- data_maple/ || true
+          fi
+
+      - run: python fetch_feeds.py --feeds feeds_maple.yaml --data data_maple --keep-hours 240 --latest-hours 168
+
+      - name: 用新数据覆盖 maple-data 分支
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan maple-new
+          git rm -r -q -f --cached .
+          git add -f data_maple/items.json data_maple/latest.md data_maple/status.json
+          git commit -q -m "maple data: $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push -f origin maple-new:maple-data

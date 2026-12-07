@@ -22,3 +22,18 @@
 - 中国：新华社、人民日报、中国日报、光明日报、经济日报、环球时报、澎湃新闻、财新、第一财经、21世纪经济报道
 - 欧洲：Reuters、AFP
 - 日韩：NHK、共同社
+
+## 枫下生活（听花看云的加拿大生活政策系列）
+
+和每日新闻分开跑，互不影响：
+
+- `feeds_maple.yaml`：源清单。以政府官网为主（联邦各部门、加拿大央行、安省政府新闻室、GTA 区域政府），另加两家本地媒体当线索；还有 `topics` 关键词表，用来给条目标主题。
+- `.github/workflows/fetch_maple.yml`：每天 10:23 UTC（多伦多 05:23，冬令时）跑一次；改了清单或程序会马上再跑一次；也可以在 Actions 页面手动运行。
+- 数据只放在 **`maple-data` 分支**的 `data_maple/` 目录，同样每次覆盖、不留历史：
+  - `items.json`：过去 10 天全部条目，命中关键词的带 `tags`。
+  - `latest.md`：最近 7 天，按「联邦 / 安省 / 多伦多和 GTA / 本地媒体」分组，命中关键词的标【主题】。直接打开 `https://raw.githubusercontent.com/archerstarrr/daily-news-feeds/maple-data/data_maple/latest.md`。
+  - `status.json`：每个源这次抓到没有。
+
+清单只是候选：每周选题时仍要打开官方原文核对数字和日期。
+
+没有官方 RSS、由每周选题任务用网页搜索补充的来源：多伦多市政府新闻稿（toronto.ca/news）、约克区、皮尔区、荷顿区的新闻稿、总理府（pm.gc.ca）、加拿大房贷和住房公司（CMHC），以及 GTA 各市政府（按选题逐个查，网址见城市月历规划文档的 19 市清单）。

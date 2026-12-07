@@ -1,0 +1,49 @@
+# 枫下生活 · RSS 源清单（听花看云的加拿大生活政策系列）
+# 以政府官网为主，媒体只当线索。每天抓一次，保留 10 天，latest 看最近 7 天。
+# 每条：source 机构名，region 分组，url 地址。抓不到的源记在 data_maple/status.json，修好或删掉即可。
+# 没有官方 RSS 的来源由每周选题任务用网页搜索补充（清单见 README「枫下生活」一节）。
+
+title: 枫下生活 · 最近 7 天政府公告与本地新闻
+regions: [联邦, 安省, 多伦多和 GTA, 本地媒体]
+
+feeds:
+  # ---------- 联邦（加拿大新闻中心各部门 Atom 源，地址取自 canada.ca/en/news/subscribe-emails.html） ----------
+  - {source: 财政部, region: 联邦, url: "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentfinance&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Department%20of%20Finance%20Canada"}
+  - {source: 税务局 CRA, region: 联邦, url: "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=revenueagency&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canada%20Revenue%20Agency"}
+  - {source: 移民部 IRCC, region: 联邦, url: "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofcitizenshipandimmigration&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Immigration,%20Refugees%20and%20Citizenship%20Canada"}
+  - {source: 就业和社会发展部 ESDC, region: 联邦, url: "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofemploymentandsocialdevelopment&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Employment%20and%20Social%20Development%20Canada"}
+  - {source: 卫生部, region: 联邦, url: "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofhealth&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Health%20Canada"}
+  - {source: 住房基建和社区部, region: 联邦, url: "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=officeinfrastructure&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Housing%20Infrastructure%2c%20and%20Communities%20Canada"}
+  - {source: 交通部, region: 联邦, url: "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentoftransport&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Transport%20Canada"}
+  - {source: 统计局, region: 联邦, url: "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=statisticscanada&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-10-25&pick=100&format=atom&atomtitle=Statistics%20Canada"}
+  - {source: 联邦 · 安省相关, region: 联邦, url: "https://api.io.canada.ca/io-server/gc/news/en/v2?location=on35&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-10-25&pick=100&format=atom&atomtitle=Ontario"}
+  - {source: 加拿大央行, region: 联邦, url: "https://www.bankofcanada.ca/content_type/press-releases/feed/"}
+
+  # ---------- 安省（Ontario Newsroom；全部新闻的地址是推测的，第一次运行后按结果保留） ----------
+  - {source: 安省 · 全部新闻, region: 安省, url: "https://news.ontario.ca/newsroom/en/rss/allnews.rss"}
+  - {source: 安省 · 全部新闻, region: 安省, url: "https://news.ontario.ca/en/rss/allnews.rss"}
+  - {source: 安省 · 财政厅, region: 安省, url: "https://news.ontario.ca/mof/en/rss/news.rss"}
+  - {source: 安省 · 市政和住房厅, region: 安省, url: "https://news.ontario.ca/mmah/en/rss/news.rss"}
+  - {source: 安省 · 劳工移民培训厅, region: 安省, url: "https://news.ontario.ca/mlitsd/en/rss/news.rss"}
+  - {source: 安省 · 交通厅, region: 安省, url: "https://news.ontario.ca/mto/en/rss/news.rss"}
+
+  # ---------- 多伦多和 GTA（多伦多市、约克、皮尔、荷顿没找到官方 RSS；达勒姆的地址是推测的） ----------
+  - {source: 达勒姆区, region: 多伦多和 GTA, url: "https://www.durham.ca/Modules/News/rss.aspx"}
+  - {source: 达勒姆区, region: 多伦多和 GTA, url: "https://www.durham.ca/Modules/News/en/rss"}
+
+  # ---------- 本地媒体（只当线索，数字回官网核对） ----------
+  - {source: CBC Toronto, region: 本地媒体, url: "https://www.cbc.ca/webfeed/rss/rss-canada-toronto"}
+  - {source: CityNews Toronto, region: 本地媒体, url: "https://toronto.citynews.ca/feed/"}
+
+# 关键词标签：命中的条目在 latest.md 里标【主题】。整词匹配、不区分大小写；末尾带 * 的按前缀匹配。
+topics:
+  钱包: [benefit*, rebate*, tax, taxes, GST, HST, "Canada Child Benefit", CCB, "minimum wage", carbon, grocer*, afford*, payment*, "cost of living"]
+  住房: [housing, rent, rental, renter*, tenant*, landlord*, mortgage*, homebuyer*, homeless*, FHSA, "property tax"]
+  移民: [immigra*, "permanent resident*", citizenship, "study permit*", "work permit*", "international student*", "Express Entry", visa*]
+  医疗家庭: [dental, pharmacare, "child care", childcare, OHIP, "health card", OAS, CPP, GIS, senior*, caregiver*, famil*]
+  就业: ["Employment Insurance", EI, worker*, labour, employment, wage*, job, jobs]
+  理财: [TFSA, RRSP, RESP, "interest rate*", "policy rate", "overnight rate", inflation, CPI]
+  出行证件: [transit, TTC, highway*, driver*, "driver's licence", passport*, "air passenger*", airline*, travel*]
+  防骗: [scam*, fraud*, phishing]
+  教育: [school*, student*, tuition, OSAP, education]
+  公民生活: [election*, vote, voting, "statutory holiday", "jury"]
