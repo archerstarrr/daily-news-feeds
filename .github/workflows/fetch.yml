@@ -1,5 +1,8 @@
 name: Fetch RSS feeds
 
+# 程序和源清单在 main 分支；抓到的数据只放在 data 分支，
+# 每次运行都用一个全新的提交覆盖 data 分支（force push），不留历史，仓库不会越来越大。
+
 on:
   schedule:
     - cron: "17 * * * *"   # 每小时第 17 分钟（UTC），整点高峰会被 GitHub 推迟
@@ -26,17 +29,20 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: 取上一次的数据（用于累积 48 小时）
+        run: |
+          if git fetch --depth 1 origin data; then
+            git checkout FETCH_HEAD -- data/ || true
+          fi
+
       - run: python fetch_feeds.py
 
-      - name: Commit data
+      - name: 用新数据覆盖 data 分支
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
-          if git diff --cached --quiet; then
-            echo "没有变化"
-          else
-            git commit -m "data: $(date -u +'%Y-%m-%d %H:%M') UTC"
-            git pull --rebase -X theirs || true
-            git push
-          fi
+          git checkout --orphan data-new
+          git rm -r -q -f --cached .
+          git add -f data/items.json data/latest.md data/status.json
+          git commit -q -m "data: $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push -f origin data-new:data
