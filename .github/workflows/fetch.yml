@@ -5,7 +5,9 @@ name: Fetch RSS feeds
 
 on:
   schedule:
-    - cron: "17 * * * *"   # 每小时第 17 分钟（UTC），整点高峰会被 GitHub 推迟
+    # GitHub 的定时运行不保证准时，高峰期常被推迟甚至跳过（2026-12-07 一天只跑了 2 次），
+    # 所以每 15 分钟安排一次，避开整点；公开仓库运行免费，data 分支每次覆盖，不会变大。
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch: {}     # 允许手动运行
 
 permissions:
