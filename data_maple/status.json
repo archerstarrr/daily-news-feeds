@@ -1,0 +1,196 @@
+{
+ "updated": "2026-12-12T03:27:10.247085+00:00",
+ "feeds_ok": 17,
+ "feeds_total": 17,
+ "items_48h": 270,
+ "keep_hours": 240,
+ "feeds": [
+  {
+   "source": "财政部",
+   "region": "联邦",
+   "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentfinance&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Department%20of%20Finance%20Canada",
+   "ok": true,
+   "http": 200,
+   "count": 50,
+   "error": null,
+   "newest": "2026-12-11T15:00:46+00:00",
+   "last_ok": "2026-12-12T03:27:10.247085+00:00"
+  },
+  {
+   "source": "税务局 CRA",
+   "region": "联邦",
+   "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=revenueagency&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Canada%20Revenue%20Agency",
+   "ok": true,
+   "http": 200,
+   "count": 50,
+   "error": null,
+   "newest": "2026-12-04T19:56:11+00:00",
+   "last_ok": "2026-12-12T03:27:10.247085+00:00"
+  },
+  {
+   "source": "移民部 IRCC",
+   "region": "联邦",
+   "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofcitizenshipandimmigration&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Immigration,%20Refugees%20and%20Citizenship%20Canada",
+   "ok": true,
+   "http": 200,
+   "count": 50,
+   "error": null,
+   "newest": "2026-11-05T21:30:00+00:00",
+   "last_ok": "2026-12-12T03:27:10.247085+00:00"
+  },
+  {
+   "source": "就业和社会发展部 ESDC",
+   "region": "联邦",
+   "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofemploymentandsocialdevelopment&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Employment%20and%20Social%20Development%20Canada",
+   "ok": true,
+   "http": 200,
+   "count": 50,
+   "error": null,
+   "newest": "2026-12-10T14:48:21+00:00",
+   "last_ok": "2026-12-12T03:27:10.247085+00:00"
+  },
+  {
+   "source": "卫生部",
+   "region": "联邦",
+   "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofhealth&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Health%20Canada",
+   "ok": true,
+   "http": 200,
+   "count": 50,
+   "error": null,
+   "newest": "2026-12-04T15:20:00+00:00",
+   "last_ok": "2026-12-12T03:27:10.247085+00:00"
+  },
+  {
+   "source": "住房基建和社区部",
+   "region": "联邦",
+   "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=officeinfrastructure&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Housing%20Infrastructure%2c%20and%20Communities%20Canada",
+   "ok": true,
+   "http": 200,
+   "count": 50,
+   "error": null,
+   "newest": "2026-12-11T21:29:25+00:00",
+   "last_ok": "2026-12-12T03:27:10.247085+00:00"
+  },
+  {
+   "source": "交通部",
+   "region": "联邦",
+   "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentoftransport&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Transport%20Canada",
+   "ok": true,
+   "http": 200,
+   "count": 50,
+   "error": null,
+   "newest": "2026-12-07T15:00:26+00:00",
+   "last_ok": "2026-12-12T03:27:10.247085+00:00"
+  },
+  {
+   "source": "统计局",
+   "region": "联邦",
+   "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=statisticscanada&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-10-25&pick=100&format=atom&atomtitle=Statistics%20Canada",
+   "ok": true,
+   "http": 200,
+   "count": 7,
+   "error": null,
+   "newest": "2026-09-14T12:30:00+00:00",
+   "last_ok": "2026-12-12T03:27:10.247085+00:00"
+  },
+  {
+   "source": "联邦 · 安省相关",
+   "region": "联邦",
+   "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?location=on35&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-10-25&pick=100&format=atom&atomtitle=Ontario",
+   "ok": true,
+   "http": 200,
+   "count": 100,
+   "error": null,
+   "newest": "2026-12-11T19:00:03+00:00",
+   "last_ok": "2026-12-12T03:27:10.247085+00:00"
+  },
+  {
+   "source": "加拿大央行",
+   "region": "联邦",
+   "url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
+   "ok": true,
+   "http": 200,
+   "count": 10,
+   "error": null,
+   "newest": "2026-12-09T09:47:11+00:00",
+   "last_ok": "2026-12-12T03:27:10.247085+00:00"
+  },
+  {
+   "source": "安省 · 全部新闻",
+   "region": "安省",
+   "url": "https://news.ontario.ca/newsroom/en/rss/allnews.rss",
+   "ok": true,
+   "http": 200,
+   "count": 15,
+   "error": null,
+   "newest": "2026-12-11T20:30:00+00:00",
+   "last_ok": "2026-12-12T03:27:10.247085+00:00"
+  },
+  {
+   "source": "安省 · 财政厅",
+   "region": "安省",
+   "url": "https://news.ontario.ca/mof/en/rss/news.rss",
+   "ok": true,
+   "http": 200,
+   "count": 15,
+   "error": null,
+   "newest": "2026-12-01T19:00:00+00:00",
+   "last_ok": "2026-12-12T03:27:10.247085+00:00"
+  },
+  {
+   "source": "安省 · 市政和住房厅",
+   "region": "安省",
+   "url": "https://news.ontario.ca/mmah/en/rss/news.rss",
+   "ok": true,
+   "http": 200,
+   "count": 15,
+   "error": null,
+   "newest": "2026-12-04T21:30:00+00:00",
+   "last_ok": "2026-12-12T03:27:10.247085+00:00"
+  },
+  {
+   "source": "安省 · 劳工移民培训厅",
+   "region": "安省",
+   "url": "https://news.ontario.ca/mlitsd/en/rss/news.rss",
+   "ok": true,
+   "http": 200,
+   "count": 15,
+   "error": null,
+   "newest": "2026-12-03T14:00:00+00:00",
+   "last_ok": "2026-12-12T03:27:10.247085+00:00"
+  },
+  {
+   "source": "安省 · 交通厅",
+   "region": "安省",
+   "url": "https://news.ontario.ca/mto/en/rss/news.rss",
+   "ok": true,
+   "http": 200,
+   "count": 15,
+   "error": null,
+   "newest": "2026-12-11T19:00:00+00:00",
+   "last_ok": "2026-12-12T03:27:10.247085+00:00"
+  },
+  {
+   "source": "CBC Toronto",
+   "region": "本地媒体",
+   "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
+   "ok": true,
+   "http": 200,
+   "count": 20,
+   "error": null,
+   "newest": "2026-12-12T00:13:16+00:00",
+   "last_ok": "2026-12-12T03:27:10.247085+00:00"
+  },
+  {
+   "source": "CityNews Toronto",
+   "region": "本地媒体",
+   "url": "https://toronto.citynews.ca/feed/",
+   "ok": true,
+   "http": 200,
+   "count": 15,
+   "error": null,
+   "newest": "2026-12-12T01:24:30+00:00",
+   "last_ok": "2026-12-12T03:27:10.247085+00:00"
+  }
+ ]
+}
